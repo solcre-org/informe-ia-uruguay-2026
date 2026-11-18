@@ -66,3 +66,12 @@ Se quita del sitio toda marca del trabajo interno y se corrigen cinco datos:
 Control final sobre lo publicado: las 15 cadenas prohibidas dan 0.
 Prueba: `bash tools/verificar.sh` y el control de cadenas del script `correcciones-sitio.py`.
 Pendiente: regenerar el PDF (vive fuera de este repo, en la máquina de trabajo).
+
+## 2026-11-18 · Filtros y buscador de la matriz (Anexo A)
+
+Los cinco botones de estado y el buscador no hacían nada: no había ningún manejador en el JS.
+Se agrega un script que filtra las 54 fichas por `data-estado` y por texto, sincroniza
+`aria-pressed` y la clase `.activo`, y muestra «No hay afirmaciones que coincidan» cuando no queda
+ninguna. El buscador además pasa a 340 px (antes 211) para que el texto de ayuda no se corte.
+Verificado en el navegador: Confirmado 33 · Verificado 15 · Parcial 5 · No verificable 1 · Todas 54,
+y buscar «dLocal» deja 1.

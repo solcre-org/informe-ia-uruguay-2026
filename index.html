@@ -678,9 +678,11 @@ tbody tr:hover{background:rgba(255,102,20,.04)}
 .chip.activo i{background:rgba(255,255,255,.16);color:#fff}
 .punto{width:8px;height:8px;border-radius:50%}
 .punto.b-ok{background:#2E7D4F}.punto.b-new{background:#3F5366}.punto.b-mix{background:#E08A1E}.punto.b-bad{background:var(--bordo)}
-.buscar input{font:inherit;font-size:14px;width:min(300px,100%);padding:10px 16px 10px 38px;border-radius:30px;border:0;box-shadow:inset 0 0 0 1.5px var(--linea);
+.buscar{flex:1 1 300px;min-width:250px}
+.buscar input{font:inherit;font-size:14px;width:min(340px,100%);padding:10px 16px 10px 38px;border-radius:30px;border:0;box-shadow:inset 0 0 0 1.5px var(--linea);
   background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%238c8585' stroke-width='2'%3E%3Ccircle cx='7' cy='7' r='5'/%3E%3Cpath d='m11 11 3.5 3.5'/%3E%3C/svg%3E") 14px 50% no-repeat}
 .buscar input:focus{outline:none;box-shadow:inset 0 0 0 2px var(--naranja-vivo)}
+.matriz-vacio{padding:26px 0;color:var(--tinta-3);text-align:center}
 .matriz-grilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
 .evid{background:#fff;border-radius:12px;padding:18px 20px;box-shadow:0 0 0 1px var(--linea);display:flex;flex-direction:column;gap:10px;
   transition:box-shadow .25s,transform .25s var(--suave),opacity .3s}
@@ -2520,6 +2522,54 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
   };
   addEventListener('hashchange', desdeHash);
   if (location.hash) addEventListener('load', desdeHash);
+})();
+</script>
+<script>
+/* Matriz del Anexo A: filtros por estado y búsqueda de texto */
+(() => {
+  const raiz = document.getElementById('anexo-a');
+  if (!raiz) return;
+  const chips = [...raiz.querySelectorAll('.chip[data-filtro]')];
+  const arts  = [...raiz.querySelectorAll('article.evid')];
+  const input = raiz.querySelector('.buscar input');
+  let estado = 'todos';
+  let aviso = null;
+
+  function cajaAviso() {
+    if (aviso) return aviso;
+    aviso = document.createElement('p');
+    aviso.className = 'matriz-vacio';
+    aviso.textContent = 'No hay afirmaciones que coincidan con ese filtro.';
+    const g = raiz.querySelector('.matriz-grilla');
+    if (g) g.after(aviso);
+    return aviso;
+  }
+
+  function aplicar() {
+    const q = (input ? input.value : '').trim().toLowerCase();
+    let n = 0;
+    for (const a of arts) {
+      const okEstado = estado === 'todos' || a.dataset.estado === estado;
+      const okTexto  = !q || a.textContent.toLowerCase().includes(q);
+      const ver = okEstado && okTexto;
+      a.style.display = ver ? '' : 'none';
+      if (ver) n++;
+    }
+    const av = cajaAviso();
+    if (av) av.style.display = n ? 'none' : '';
+    for (const c of chips) {
+      const act = (c.dataset.filtro || 'todos') === estado;
+      c.classList.toggle('activo', act);
+      c.setAttribute('aria-pressed', act ? 'true' : 'false');
+    }
+  }
+
+  chips.forEach(c => c.addEventListener('click', () => { estado = c.dataset.filtro || 'todos'; aplicar(); }));
+  if (input) {
+    input.addEventListener('input', aplicar);
+    input.addEventListener('search', aplicar);
+  }
+  aplicar();
 })();
 </script>
 </body>
