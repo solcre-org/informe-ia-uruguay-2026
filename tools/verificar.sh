@@ -26,6 +26,16 @@ done
 for s in "Antel US\$ 78M" "compromiso vinculante" "Brasil 66,75" "multiplica por seis"; do
   n=$(grep -c "$s" /tmp/verif-index.html); [ "$n" -eq 0 ] || { echo "FALLA: quedó '$s'"; fallas=1; }
 done
+# tarjeta al compartir: og:image debe ser absoluta y la imagen debe existir
+OG=$(grep -o 'property="og:image" content="[^"]*"' "$AQUI/index.html" | sed 's/.*content="//;s/"//')
+case "$OG" in
+  https://*) code=$(curl -s -o /dev/null -w '%{http_code}' "$OG"); echo "og:image $OG -> HTTP $code"
+             [ "$code" = "200" ] || { echo "FALLA: la imagen de la tarjeta no responde"; fallas=1; } ;;
+  *) echo "FALLA: og:image no es absoluta ($OG)"; fallas=1 ;;
+esac
+# la imagen también tiene que estar versionada en el repo
+[ -f "$AQUI/$(basename "$OG")" ] || { echo "FALLA: $(basename "$OG") no está en el repo"; fallas=1; }
+
 # assets referenciados por la página
 for a in $(grep -o 'img/[a-z0-9-]*\.\(mp4\|jpg\|svg\|png\)' "$AQUI/index.html" | sort -u); do
   code=$(curl -s -o /dev/null -w '%{http_code}' "$URL/$a")
