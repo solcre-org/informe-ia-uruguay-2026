@@ -52,3 +52,17 @@ El isotipo de Solcre no se veía en pestañas con tema oscuro. Se reemplaza por 
 naranja (#FF6614) con fondo transparente**: `img/favicon-uruguay.svg` (silueta simplificada a 49
 puntos, generada desde el contorno real del país), más `favicon-uruguay-32.png` y
 `favicon-uruguay-180.png` para navegadores sin SVG y para el icono de iOS.
+
+## 2026-11-18 · Limpieza del proceso interno y cinco datos
+
+Se quita del sitio toda marca del trabajo interno y se corrigen cinco datos:
+
+- **Fuera los 7 recuadros «Cómo se validó»** del Anexo B y las fuentes «s/d» (ahora «Elaboración propia»).
+- **Fuera «Validado 2ª ronda», «N de 5 relevamientos», ✅, fechas de verificación y «NO VERIFICABLE»**: las 10 filas se suman a «Confirmado» (33) y el contador queda `Confirmado 33 · Verificado 15 · Parcial 5 · No verificable 1`.
+- Se reescribe el párrafo de método del Anexo B y se borra la referencia «Solcre (2026a)» (la 2026b pasa a 2026).
+- **30 notas al pasar el mouse** limpiadas una por una; «CONFIRMADO» → «Confirmado», «La re-verificación web» → «Otras fuentes», «Sección 3.x» → «capítulo 2.x».
+- **Datos**: «meta oficial del 1%» → **meta histórica**; Mordecki **renunció** (no fue destituido); en la Cumbre de BRICS **Uruguay asistió como invitado**; el Convenio del Consejo de Europa **será vinculante cuando se ratifique**.
+
+Control final sobre lo publicado: las 15 cadenas prohibidas dan 0.
+Prueba: `bash tools/verificar.sh` y el control de cadenas del script `correcciones-sitio.py`.
+Pendiente: regenerar el PDF (vive fuera de este repo, en la máquina de trabajo).
