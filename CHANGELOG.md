@@ -45,3 +45,10 @@ El tooltip de fuente de las celdas aparecía **arriba** del dato y en la primera
 de la tabla («Tabla 2. Rondas de inversión verificadas…»). En `.table-wrap` ahora se abre **debajo** de
 la celda, alineado a su izquierda y con ancho máximo 300 px, así que el título queda libre y el globo
 no se sale por el borde. Verificado en el navegador con hover real sobre la primera y la última celda.
+
+## 2026-11-18 · Favicon
+
+El isotipo de Solcre no se veía en pestañas con tema oscuro. Se reemplaza por el **mapa de Uruguay en
+naranja (#FF6614) con fondo transparente**: `img/favicon-uruguay.svg` (silueta simplificada a 49
+puntos, generada desde el contorno real del país), más `favicon-uruguay-32.png` y
+`favicon-uruguay-180.png` para navegadores sin SVG y para el icono de iOS.
