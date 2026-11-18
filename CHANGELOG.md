@@ -75,3 +75,19 @@ Se agrega un script que filtra las 54 fichas por `data-estado` y por texto, sinc
 ninguna. El buscador además pasa a 340 px (antes 211) para que el texto de ayuda no se corte.
 Verificado en el navegador: Confirmado 33 · Verificado 15 · Parcial 5 · No verificable 1 · Todas 54,
 y buscar «dLocal» deja 1.
+
+## 2026-11-18 · Tooltip único para toda la página
+
+Los 76 elementos con `data-source` dibujaban su propio globo con `::after`. Eso producía dos problemas:
+tapaba el contenido de arriba (el título de la Tabla 2 y el título del bloque B.1) y generaba hasta
+103 px de scroll horizontal. Se reemplaza por **un solo globo flotante** (`.tip-src`, `position:fixed`)
+que posiciona un script:
+
+- se abre **arriba** del elemento si hay lugar y **abajo** si no;
+- se aparta del **bloque que contiene la cita** (título, párrafo, celda), no sólo del span, así que
+  nunca tapa el texto;
+- se limita al ancho de la pantalla (8 px de margen) y, en ≤640 px, va fijo abajo como antes;
+- escucha hover y foco (teclado) y se reubica al scrollear o redimensionar.
+
+Verificado en el navegador: sin solapamiento con el elemento **ni con su bloque** en el título de B.1,
+en un párrafo y en una celda de la Tabla 2; scroll horizontal **0**.

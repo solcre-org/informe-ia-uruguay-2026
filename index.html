@@ -682,6 +682,22 @@ tbody tr:hover{background:rgba(255,102,20,.04)}
 .buscar input{font:inherit;font-size:14px;width:min(340px,100%);padding:10px 16px 10px 38px;border-radius:30px;border:0;box-shadow:inset 0 0 0 1.5px var(--linea);
   background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%238c8585' stroke-width='2'%3E%3Ccircle cx='7' cy='7' r='5'/%3E%3Cpath d='m11 11 3.5 3.5'/%3E%3C/svg%3E") 14px 50% no-repeat}
 .buscar input:focus{outline:none;box-shadow:inset 0 0 0 2px var(--naranja-vivo)}
+
+/* ── Tooltip único de fuentes ────────────────────────────────────────────────
+   Antes cada [data-source] dibujaba su propio ::after, que se superponía a los
+   títulos (tablas del 2.3 y Anexo B) y generaba scroll horizontal. Ahora hay un
+   solo elemento flotante, posicionado por JS: nunca tapa el elemento que lo abre
+   ni se sale de la pantalla. */
+[data-source]::after{content:none!important;display:none!important}
+.tip-src{position:fixed;left:0;top:0;z-index:120;max-width:min(340px,86vw);
+  background:var(--tinta);color:#fff;font-family:var(--f-body);font-size:12.5px;font-weight:400;
+  line-height:1.5;padding:10px 14px;border-radius:8px;text-align:left;white-space:normal;
+  border-left:3px solid var(--naranja-vivo);box-shadow:0 12px 34px rgba(39,37,37,.28);
+  pointer-events:none;opacity:0;transform:translateY(4px);
+  transition:opacity .16s ease,transform .16s ease}
+.tip-src.ver{opacity:1;transform:translateY(0)}
+@media (max-width:640px){.tip-src{left:12px!important;right:12px;top:auto!important;bottom:12px;
+  max-width:none;transform:translateY(8px)}.tip-src.ver{transform:translateY(0)}}
 .matriz-vacio{padding:26px 0;color:var(--tinta-3);text-align:center}
 .matriz-grilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
 .evid{background:#fff;border-radius:12px;padding:18px 20px;box-shadow:0 0 0 1px var(--linea);display:flex;flex-direction:column;gap:10px;
@@ -2570,6 +2586,61 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
     input.addEventListener('search', aplicar);
   }
   aplicar();
+})();
+</script>
+<script>
+/* Tooltip único: un solo globo para los 76 elementos con data-source. */
+(() => {
+  const tip = document.createElement('div');
+  tip.className = 'tip-src'; tip.id = 'tip-src'; tip.setAttribute('role', 'tooltip');
+  document.body.appendChild(tip);
+  let actual = null;
+
+  function posicionar(el) {
+    /* El globo se aparta del BLOQUE que contiene la cita (título, párrafo, celda),
+       no sólo del span: si el data-source está dentro de un h2, el globo va por
+       encima o por debajo del h2 entero para no taparlo. */
+    const ancla = el.getBoundingClientRect();
+    const bloque = (el.closest('h1,h2,h3,h4,p,li,td,th,figcaption,blockquote') || el);
+    const r = bloque.getBoundingClientRect();
+    const pad = 8, margen = 12;
+    tip.style.left = '0px'; tip.style.top = '0px';
+    tip.style.maxWidth = Math.min(340, window.innerWidth - 2 * pad) + 'px';
+    const tw = tip.offsetWidth, th = tip.offsetHeight;
+    if (window.innerWidth <= 640) return;            /* en móvil lo fija el CSS abajo */
+    let y = r.top - th - margen;
+    if (y < pad) y = r.bottom + margen;
+    if (y + th > window.innerHeight - pad) y = Math.max(pad, r.top - th - margen);
+    let x = ancla.left + ancla.width / 2 - tw / 2;
+    x = Math.max(pad, Math.min(x, window.innerWidth - tw - pad));
+    tip.style.left = x + 'px';
+    tip.style.top = y + 'px';
+  }
+
+  function mostrar(el) {
+    if (!el || !el.dataset.source) return;
+    actual = el;
+    tip.textContent = el.dataset.source;
+    tip.classList.add('ver');
+    posicionar(el);
+    el.setAttribute('aria-describedby', 'tip-src');
+  }
+
+  function ocultar() {
+    actual = null;
+    tip.classList.remove('ver');
+  }
+
+  const de = (n) => (n && n.closest) ? n.closest('[data-source]') : null;
+  document.addEventListener('mouseover', (e) => { const el = de(e.target); if (el) mostrar(el); });
+  document.addEventListener('mouseout', (e) => {
+    const el = de(e.target);
+    if (el && (!e.relatedTarget || !el.contains(e.relatedTarget))) ocultar();
+  });
+  document.addEventListener('focusin', (e) => { const el = de(e.target); if (el) mostrar(el); });
+  document.addEventListener('focusout', ocultar);
+  addEventListener('scroll', () => { if (actual) posicionar(actual); }, { passive: true });
+  addEventListener('resize', () => { if (actual) posicionar(actual); });
 })();
 </script>
 </body>
