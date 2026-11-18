@@ -1,0 +1,209 @@
+{
+  "archivo": "/root/auditoria-informe-ia/diseno/hallazgos-A2-datos.md",
+  "conteo": {
+    "total": 22,
+    "alta": 2,
+    "media": 6,
+    "baja": 8,
+    "no-verificado": 6,
+    "defectos_nuevos": 16,
+    "cifras_barridas": 375,
+    "datos_distintos_aprox": 155,
+    "cifras_verificadas_ok": 17,
+    "ya_cubiertas_auditoria_previa": [
+      "E-1",
+      "E-2",
+      "E-3",
+      "E-4",
+      "E-5",
+      "E-6",
+      "E-7",
+      "E-8",
+      "E-9",
+      "E-10",
+      "M-1",
+      "M-2",
+      "M-3",
+      "M-4",
+      "M-5"
+    ]
+  },
+  "hallazgos": [
+    {
+      "id": "H-01",
+      "dato_en_pagina": "«la infraestructura tecnológica subió de 65,27 a 70,46 (aunque perdiendo el primer puesto regional)» (2.1, texto-landing.txt:287) y, en el Anexo A: «Infraestructura: 65,27 → 70,46; pierde el 1° regional (Brasil 71,43)», estado «Confirmado» (:911).",
+      "que_esta_mal": "Uruguay nunca fue 1° regional en esa subdimensión: en ILIA 2024 Chile puntuaba 67,19 y Uruguay 65,27, es decir Uruguay era 2°. Pasó de 2° (2024) a 2° (2025, detrás de Brasil 71,43). No hubo pérdida de primer puesto; el informe certifica como «Confirmado» un hecho que la fuente contradice.",
+      "fuente_y_cita": "fuentes/ilia2024.txt:1538 — «Países con alta capacidad de Infraestructura (sobre 50 puntos): Chile (67,19), Uruguay (65,27), Brasil (59,65), Costa Rica (53,09), México (50,96) y Argentina (50,57)». Ficha Uruguay, fuentes/ilia2024.txt:16793 — «Puntaje Infraestructura 65,27 / 43,12 / 2» (tercera columna = puesto: Uruguay era 2°). fuentes/ilia2025.txt:1748 — «Son los casos de Brasil (71,43), Uruguay (70,46) y Chile (63,81)»; el ILIA 2025 no afirma en ningún pasaje que Uruguay haya perdido el primer puesto.",
+      "severidad": "alta",
+      "correccion_propuesta": "«…subió de 65,27 a 70,46 y se mantuvo 2ª de la región (Brasil pasó al 1° con 71,43)». Corregir también la ficha del Anexo A."
+    },
+    {
+      "id": "H-02",
+      "dato_en_pagina": "Tarjeta «Adopción ciudadana»: «22,5% · De la población usó IA generativa» (Microsoft, :193-196). Anexo A, estado «Confirmado»: «69,6% apoya regulación por ley (Nómade); 41,8% usa IA generativa (CEPE/UTDT)» (:1015).",
+      "que_esta_mal": "Dos porcentajes incompatibles para el mismo universo («la población») en el mismo informe, con 19,3 puntos de diferencia y sin nota que los reconcilie. El 41,8% no aparece en el cuerpo: el lector de la página sólo ve 22,5%. El Anexo B.3 además usa la encuesta CEPE/UTDT como evidencia textual sin mencionar su 41,8%.",
+      "fuente_y_cita": "informe.txt:1282-1283 (matriz del PDF) — «69,6% apoya regulación por ley (Nómade); 41,8% usa IA generativa (CEPE/UTDT) — CONFIRMADO — Montevideo Portal; Búsqueda (Nómade, 2025; CEPE/UTDT/Fundar, 2025)».",
+      "severidad": "alta",
+      "correccion_propuesta": "Declarar en ambas fichas universo y pregunta exacta de cada encuesta (p. ej. «usó alguna herramienta de IA generativa en los últimos 6 meses» vs «usa IA generativa»), o retirar el 41,8% de la matriz."
+    },
+    {
+      "id": "H-03",
+      "dato_en_pagina": "«6% · De los CEOs facturó algo gracias a la IA — PwC Uruguay, enero de 2026» (:182-190); la cifra se repite 16 veces en la página y sostiene la tesis central («seis de cada cien»).",
+      "que_esta_mal": "No se declara n, marco muestral ni sector de la encuesta local, que no está publicada; se compara con un 30% global que sí tiene ficha (4.454 CEOs, 95 países). Un 6% sobre n desconocido no admite comparación con un 30% sobre n=4.454, y sin n el titular no es auditable.",
+      "fuente_y_cita": "texto-landing.txt:1352 (Anexo B.3) — «(PwC Uruguay, 2026) CONFIRMADO (30% global corroborado en la 29th PwC Global CEO Survey; el 6% uruguayo proviene de la encuesta local no publicada en abierto)». :1923-1925 — «29th Annual Global CEO Survey. Enero 2026. Encuesta a 4.454 CEOs de 95 países».",
+      "severidad": "media",
+      "correccion_propuesta": "Poner n y marco muestral en la tarjeta («PwC Uruguay, encuesta anual de CEOs, n=__») o degradar la tarjeta a dato no publicado / parcial."
+    },
+    {
+      "id": "H-04",
+      "dato_en_pagina": "Anexo B.5: «El BID amplió la Estrategia de País 2026-2030 a ~US$ 5.000M … superando la proyección original de US$ 4.200M (agregación: soberano US$ 1.850–2.678M + BID Invest ~US$ 1.500M + BID Lab hasta US$ 60M)» (:1428).",
+      "que_esta_mal": "La suma de sus propios componentes da US$ 3.410M–4.238M: faltan entre 762 y 1.590 millones para llegar a 5.000. Peor: el máximo de la agregación (4.238) coincide con la cifra «original» (4.200), de modo que la «ampliación» no aparece en ningún componente del desglose.",
+      "fuente_y_cita": "texto-landing.txt:1428. Aritmética: 1.850+1.500+60 = 3.410; 2.678+1.500+60 = 4.238; 5.000 − 4.238 = 762.",
+      "severidad": "media",
+      "correccion_propuesta": "Corregir la agregación (falta una línea de ~US$ 800–1.600M) o bajar el total a «~US$ 4.200M»."
+    },
+    {
+      "id": "H-05",
+      "dato_en_pagina": "Figura 3 (:544) y B.4 (:1366): «La suma de montos declarados es US$ 57,6M; con la cifra pública de metaBIX (~US$ 1M en lugar de 2,3M) el total verificable es ~US$ 56,3M». Y «las seis restantes, ~US$ 11,3M» (:1376).",
+      "que_esta_mal": "La Tabla 2 y la Figura 3 ya publican metaBIX con ~1M, así que la columna suma US$ 56,3M, no 57,6M: el 57,6M sólo existe si metaBIX vale 2,3M, valor que la tabla no muestra (quedó de una versión anterior). El error se propaga al residual: sobre 57,6 son 11,3M; sobre la tabla son 10,0M. Además «nueve rondas» cuenta filas: la fila Zapia dice «Múltiple» y la nota admite que incluye otra ronda (BrainLogic AI, ~US$ 5M), así que son ≥10 operaciones.",
+      "fuente_y_cita": "texto-landing.txt:498 — «metaBIX Biotech · Seed + ext. · ~1M»; :544 — «La suma de montos declarados es US$ 57,6M». Aritmética: 19,3+13,5+13,5+3,5+2,0+1,5+1,0+1,0+1,0 = 56,3; 56,3 − 46,3 = 10,0.",
+      "severidad": "media",
+      "correccion_propuesta": "«La tabla suma US$ 56,3M; las seis rondas menores, US$ 10,0M»; y precisar cuántas operaciones hay además de las nueve filas."
+    },
+    {
+      "id": "H-06",
+      "dato_en_pagina": "Tarjeta «Investigación» con el rótulo «Meta oficial 1%» (:211); y cinco menciones más como «meta oficial del 1%» (:144, :216, :655, :756, :815).",
+      "que_esta_mal": "El propio informe declara esa meta NO VERIFICABLE y no cita ningún instrumento uruguayo que la fije: «Meta del 1% del PIB: contexto del paper, no re-verificada en web (NO VERIFICABLE en esta pasada)». Una cifra marcada internamente como no verificable no puede salir en una tarjeta rotulada «oficial».",
+      "fuente_y_cita": "texto-landing.txt:211 («Meta oficial 1%») vs texto-landing.txt:1296 (Anexo B.2, «NO VERIFICABLE en esta pasada»).",
+      "severidad": "media",
+      "correccion_propuesta": "Citar el documento que fija la meta (PENT, Estrategia Nacional de IA, ley de presupuesto) o rotular «meta declarada por el sector científico» y bajarla a parcial."
+    },
+    {
+      "id": "H-07",
+      "dato_en_pagina": "2.7: «Los generadores privados incorporaron cerca de 2.000 MW de capacidad instalada, alrededor del 40% de la generación nacional» (:659-660).",
+      "que_esta_mal": "Error de unidad: MW es potencia, no generación (GWh). El 40% sólo tiene sentido contra la potencia instalada, y así lo dice la propia matriz del informe. Comparar potencia con generación anual según el factor de planta cambia la participación real.",
+      "fuente_y_cita": "texto-landing.txt:660 («40% de la generación nacional») frente a texto-landing.txt:1071 («Generación privada: ~2.000 MW instalados (~40% del total nacional)»).",
+      "severidad": "media",
+      "correccion_propuesta": "«~2.000 MW instalados, cerca del 40% de la potencia instalada del país»."
+    },
+    {
+      "id": "H-08",
+      "dato_en_pagina": "Anexo B.5: «ALC invierte 0,56% de su PIB (promedio regional); Brasil 1,19%, Uruguay 0,71%; Israel 6,35%, Corea 4,96%, EE.UU. 3,45%» (:1438).",
+      "que_esta_mal": "El ILIA 2026 —que el mismo párrafo usa para el 1,19% de Brasil— fija el promedio regional en 0,31% del PIB, y lo dice dos veces. El 0,56% no lleva fuente y la diferencia (0,25 pp, +80%) cambia la lectura de cuán lejos está Uruguay del promedio.",
+      "fuente_y_cita": "fuentes/ilia2026.txt:906-907 — «El esfuerzo en investigación y desarrollo sigue siendo reducido: el gasto regional promedio se sitúa en el 0,31% del PIB y Brasil registra el valor más elevado, con un 1,19%». Y :5548 — «el promedio regional de gasto en I+D se mantuvo constante en 0,31% en esta versión».",
+      "severidad": "media",
+      "correccion_propuesta": "Usar 0,31% (ILIA 2026) o declarar la fuente del 0,56% (probablemente UNESCO/RICYT, con otra cobertura de países)."
+    },
+    {
+      "id": "H-09",
+      "dato_en_pagina": "2.7: «la inversión nacional en I+D permanece en 0,71% del PIB (2023)» (:654); la tarjeta lo presenta como «el máximo de la serie».",
+      "que_esta_mal": "El ILIA 2024, fuente que el informe usa para toda la serie 2024 (64,98 / 65,27 / 62,11 / 69,43), consigna para Uruguay «% del PIB destinado a I+D: 0,45%». El informe no reconcilia 0,45% (ILIA 2024), 0,63% (ILIA 2025) y 0,7%/0,71% (ILIA 2026 y ANII) para el mismo indicador medido por las mismas instituciones.",
+      "fuente_y_cita": "fuentes/ilia2024.txt:16459 — «% del PIB destinado a I+D: 0,45%». fuentes/ilia2026.txt:5551 — «destaca el incremento de Uruguay, desde 0,63% a 0,7%».",
+      "severidad": "baja",
+      "correccion_propuesta": "Nota al pie con año y cobertura de cada medición (ANII vs ILIA) antes de afirmar «máximo de la serie»."
+    },
+    {
+      "id": "H-10",
+      "dato_en_pagina": "2.1: «La Figura 1 muestra la evolución 2024-2025, la última con desglose oficial por dimensión» (:296).",
+      "que_esta_mal": "Falso: el ILIA 2026 publica el desglose por dimensión y subdimensión de los 20 países. Lo que cambió es el número de dimensiones (4 → 3: Factores Habilitantes / I+D+A / Gobernanza), no la existencia del desglose. La frase justifica con un argumento falso no graficar 2026 en la misma serie.",
+      "fuente_y_cita": "fuentes/ilia2026.txt:767-771 — «Gráfico 1 — ILIA 2026: puntaje total por dimensión y subdimensiones — ILIA | Factores habilitantes | Investigación, desarrollo y adopción | Gobernanza».",
+      "severidad": "baja",
+      "correccion_propuesta": "«La Figura 1 usa las cuatro dimensiones de 2024-2025; en 2026 el índice pasó a tres dimensiones, por eso no se grafica en la misma serie»."
+    },
+    {
+      "id": "H-11",
+      "dato_en_pagina": "2.1: «con 79,4 puntos en gobernanza y 67,5 en infraestructura» (:293).",
+      "que_esta_mal": "Mezcla una dimensión (gobernanza) con una subdimensión de otra dimensión (infraestructura cuelga de Factores Habilitantes en 2026) y las presenta como pares. Deja al lector con tres valores para el mismo nombre —65,27 (2024), 70,46 (2025), 67,5 (2026)— sin explicar que la última mide otra cosa; el ILIA dice que en esa subdimensión Uruguay mantiene su posición relativa (2°).",
+      "fuente_y_cita": "fuentes/ilia2026.txt:1650 — «Son los casos de Brasil (72,2), Uruguay (67,5) y Chile (64,5), los que mantienen sus posiciones relativas respecto a la edición anterior del ILIA en esta subdimensión». :776 — «Uruguay 67,0 | 61,0 | 65,1 | 79,4».",
+      "severidad": "baja",
+      "correccion_propuesta": "«…con 79,4 en gobernanza (dimensión) y 67,5 en la subdimensión de infraestructura, que no es comparable con la dimensión de 2025»."
+    },
+    {
+      "id": "H-12",
+      "dato_en_pagina": "«54 afirmaciones verificadas — Confirmado 33 · Verificado 15 · Parcial 5 · No verificable 1» (:881-889). Leyenda: «Confirmado = al menos dos fuentes independientes; Validado 2ª ronda = contrastado en agosto de 2026».",
+      "que_esta_mal": "En el HTML sólo 23 fichas dicen «Confirmado»; 10 dicen «Validado 2ª ronda», que la propia leyenda define como estado distinto. El contador 33 agrupa dos etiquetas bajo el nombre de una sola y no hay filtro para «Validado 2ª ronda». Además, rotular las 54 como «verificadas» incluye 1 no verificable y 5 parciales.",
+      "fuente_y_cita": "index.html — recuento de article.evid[data-estado]: b-ok 33 (23 «Confirmado» + 10 «Validado 2ª ronda»), b-new 15 (7 «Verificado 27-ago» + 7 «Verificado nov-2026» + 1 «Verificado 26-ago»), b-mix 5, b-bad 1; total 54.",
+      "severidad": "baja",
+      "correccion_propuesta": "Contador «Confirmado 23 · Validado 2ª ronda 10 · Verificado 15 · Parcial 5 · No verificable 1» y titular «54 afirmaciones con estado de validación»."
+    },
+    {
+      "id": "H-13",
+      "dato_en_pagina": "Anexo B: «Los siete bloques se produjeron … por separado … Que seis análisis separados converjan en el mismo diagnóstico no prueba que sea correcto, porque los seis parten del mismo cuerpo de datos» (:1172).",
+      "que_esta_mal": "El anexo tiene siete bloques (B.1 a B.7) y el párrafo los cuenta como seis dos veces. Es un error de conteo justo en el párrafo que argumenta sobre la independencia de los análisis.",
+      "fuente_y_cita": "texto-landing.txt:1172; el índice del propio anexo lista «7 análisis» y B.1…B.7 (:1131-1149).",
+      "severidad": "baja",
+      "correccion_propuesta": "«Los siete bloques … Que siete análisis separados converjan…»."
+    },
+    {
+      "id": "H-14",
+      "dato_en_pagina": "Anexo B.3: «Cascada de conversión decreciente: 22,5% (uso semestral de la población) → 20% (uso frecuente en el trabajo) → 6% (CEOs con ingresos por IA): cada transición pierde masa» (:1320).",
+      "que_esta_mal": "Contradice el aviso del cuerpo del mismo informe: «Las tres cifras miden poblaciones distintas (toda la población, los trabajadores ocupados, las empresas) y por eso no forman una serie». Una «cascada» implica una misma población que se filtra; acá son tres universos y tres definiciones distintas (uso semestral / uso frecuente / ingreso).",
+      "fuente_y_cita": "texto-landing.txt:1320 vs texto-landing.txt:369.",
+      "severidad": "baja",
+      "correccion_propuesta": "Eliminar «cascada» o rotular «tres mediciones de poblaciones distintas, en orden decreciente»."
+    },
+    {
+      "id": "H-15",
+      "dato_en_pagina": "2.7: «Multiplica por seis la inversión de Google» (:668).",
+      "que_esta_mal": "5.700 / 850 = 6,7. El redondeo a 6 subestima el propio argumento del párrafo (la escala de Solaria).",
+      "fuente_y_cita": "texto-landing.txt:665 (US$ 5.700M) y :639 (~US$ 850M).",
+      "severidad": "baja",
+      "correccion_propuesta": "«casi siete veces» o «multiplica por 6,7»."
+    },
+    {
+      "id": "H-16",
+      "dato_en_pagina": "2.8: «aproximadamente 4.000 deepfakes publicitarios entre enero y julio de 2026 … de 33 anuncios mensuales detectados en enero a 1.244 en junio» (:681-682).",
+      "que_esta_mal": "Con 33 en enero y 1.244 en junio, una progresión monótona suma ~2.400-2.600 en enero-junio; para llegar a 4.000 en siete meses julio tendría que superar largamente a junio, y el texto no lo dice. O el total está inflado, o la serie no es monótona, o el período no es el que se declara. No cierra con los números que la propia página publica (y el informe de Revelum no es público).",
+      "fuente_y_cita": "texto-landing.txt:681-682 (los dos datos de la misma frase). Fuente primaria (Revelum 2026): no publicada — no verificado.",
+      "severidad": "baja",
+      "correccion_propuesta": "Publicar la serie mensual completa o decir «más de 2.500 entre enero y junio y ~4.000 hasta julio»."
+    },
+    {
+      "id": "N-01",
+      "dato_en_pagina": "Microsoft AI Economy Index: 22,5% Uruguay, Colombia 22,0%, Chile 20,8%, mundo 16,3%, Argentina 19,6% (tarjeta «Adopción ciudadana», :193-197; B.3 :1310).",
+      "que_esta_mal": "No verificado: el índice no expone el corte por país en abierto (web_extract sobre la página oficial no devuelve datos de Uruguay) y la página no declara n ni definición. Es el dato que sostiene «la usa más que en cualquier país de Sudamérica».",
+      "fuente_y_cita": "Fuente citada: Microsoft. (2025). AI Economy Index, segundo semestre 2025 — sin PDF ni tabla pública localizada al 18-nov-2026.",
+      "severidad": "no-verificado",
+      "correccion_propuesta": "Declarar la fuente con n y metodología, o rotular el dato como no verificado en la página."
+    },
+    {
+      "id": "N-02",
+      "dato_en_pagina": "Nómade: 69,6% respalda una regulación por ley por IA (tarjeta «Regulación», :203; 2.8 :679).",
+      "que_esta_mal": "No verificado: no se localizó PDF, ficha metodológica ni n. Aparece como «Confirmado» en el Anexo A.",
+      "fuente_y_cita": "Fuente citada: Nómade. (2025). Encuesta sobre regulación de IA. Agosto 2025 — sin documento público localizado.",
+      "severidad": "no-verificado",
+      "correccion_propuesta": "Declarar la fuente con n y metodología, o rotular el dato como no verificado en la página."
+    },
+    {
+      "id": "N-03",
+      "dato_en_pagina": "GARI/Oxford 2025: 55° global, 58,47 pts; pilares 84,50 / 83,22 / 31,19; Brasil 22°, Chile 50°, Argentina 56°; edición 2024: 62,21 y 47° (2.1 :282-284; Anexo A :923-925; nota :1121-1124).",
+      "que_esta_mal": "No verificado: el PDF está detrás de un formulario y la página del índice no expone la tabla por país. La propia nota de la página admite dos versiones del índice con cifras distintas (52°/56,77 y 55°/58,47), lo que refuerza la necesidad de citar la tabla exacta.",
+      "fuente_y_cita": "Fuente citada: Oxford Insights (2025), Government AI Readiness Index 2025 — página accesible sin datos por país.",
+      "severidad": "no-verificado",
+      "correccion_propuesta": "Declarar la fuente con n y metodología, o rotular el dato como no verificado en la página."
+    },
+    {
+      "id": "N-04",
+      "dato_en_pagina": "Revelum: ~4.000 deepfakes ene-jul 2026; 38×; 33→1.244 por mes; 19 con la imagen de Orsi (2.8 :680-682; Tabla 1 :405).",
+      "que_esta_mal": "No verificado contra la fuente (informe no publicado) y, además, la aritmética interna no cierra (H-16).",
+      "fuente_y_cita": "Fuente citada: Revelum. (2026). Informe de deepfakes publicitarios en Uruguay, enero-julio 2026 — no público.",
+      "severidad": "no-verificado",
+      "correccion_propuesta": "Declarar la fuente con n y metodología, o rotular el dato como no verificado en la página."
+    },
+    {
+      "id": "N-05",
+      "dato_en_pagina": "ANII: US$ 548M y 0,71% del PIB 2023; serie 0,42% (2018) / 0,62% (2022); Israel 6,35%, Corea 4,96%, EE.UU. 3,45% (tarjeta :207-216; 2.7 :654; B.5 :1430).",
+      "que_esta_mal": "No verificado: el informe ANII 2023 no es accesible desde este entorno. El orden de magnitud sí está respaldado por el ILIA 2026, que da 0,7% para Uruguay y 1,19% para Brasil, pero el monto en dólares y la serie histórica no.",
+      "fuente_y_cita": "Fuente citada: ANII (2023), Indicadores de inversión en I+D: Uruguay 2023 — no descargado. Contraste parcial: fuentes/ilia2026.txt:5549 («Uruguay (0,7%)»).",
+      "severidad": "no-verificado",
+      "correccion_propuesta": "Declarar la fuente con n y metodología, o rotular el dato como no verificado en la página."
+    },
+    {
+      "id": "N-06",
+      "dato_en_pagina": "Advice/CUTI: +192% (2024), +174% (2025), −5,8% vacantes Q1 2026 (:612); Ceibal: 6.500 alumnos, 12→25%, ~30%, ~60%, 3 de 4 docentes, 96%/70% de escuelas, 8.700 en «IA desde Cero» (:611, :571, :599, :624-628); brecha de género 33/24/22/30% (:614-615).",
+      "que_esta_mal": "No verificado: todas descansan en una sola fuente pública cada una, sin n publicado (el propio Anexo A admite «una sola fuente pública» para Ceibal). La página las presenta sin esa advertencia.",
+      "fuente_y_cita": "Fuente citada: Advice/CUTI (2026), Monitor Laboral TI 1T-2026; Ceibal (2025) datos preliminares difundidos por El Observador; Ceibal (2026) — sin documentos con n localizados.",
+      "severidad": "no-verificado",
+      "correccion_propuesta": "Declarar la fuente con n y metodología, o rotular el dato como no verificado en la página."
+    }
+  ]
+}

@@ -1,0 +1,360 @@
+[
+ {
+  "ratio": 1.0,
+  "need": 4.5,
+  "fg": "#FFFFFF",
+  "bg": "#FFFFFF",
+  "fs": 12.5,
+  "fw": 400,
+  "n": 1,
+  "sample": [
+   "IA en Uruguay · Edición 2026 @#cabecera>div.donde>span.doc:nth-of-type(1)"
+  ]
+ },
+ {
+  "ratio": 1.0,
+  "need": 4.5,
+  "fg": "#FFFFFF",
+  "bg": "#FFFFFF",
+  "fs": 13,
+  "fw": 600,
+  "n": 5,
+  "sample": [
+   "Portada @#actual>span",
+   "En cifras @cera>nav.acciones>a.solo-ancho:nth-of-type(1)"
+  ]
+ },
+ {
+  "ratio": 2.15,
+  "need": 4.5,
+  "fg": "#FFA44F",
+  "bg": "#FFFFFF",
+  "fs": 13,
+  "fw": 600,
+  "n": 8,
+  "sample": [
+   "2.1 @e(1)>ol.indice>li.sub:nth-of-type(5)>a>span.n",
+   "2.2 @e(1)>ol.indice>li.sub:nth-of-type(6)>a>span.n"
+  ]
+ },
+ {
+  "ratio": 2.15,
+  "need": 4.5,
+  "fg": "#FFA44F",
+  "bg": "#FFFFFF",
+  "fs": 15,
+  "fw": 800,
+  "n": 7,
+  "sample": [
+   "01 @h-of-type(1)>header>span.i-num:nth-of-type(1)",
+   "02 @h-of-type(2)>header>span.i-num:nth-of-type(1)"
+  ]
+ },
+ {
+  "ratio": 2.15,
+  "need": 4.5,
+  "fg": "#FFA44F",
+  "bg": "#FFFFFF",
+  "fs": 13.5,
+  "fw": 700,
+  "n": 7,
+  "sample": [
+   "B.1 @do-pin>div.dg>nav.dg-capas>a:nth-of-type(1)>i",
+   "B.2 @do-pin>div.dg>nav.dg-capas>a:nth-of-type(2)>i"
+  ]
+ },
+ {
+  "ratio": 2.15,
+  "need": 3.0,
+  "fg": "#FFA44F",
+  "bg": "#FFFFFF",
+  "fs": 51.2,
+  "fw": 800,
+  "n": 7,
+  "sample": [
+   "B.1 @#b1>header>span.capa-num",
+   "B.2 @#b2>header>span.capa-num"
+  ]
+ },
+ {
+  "ratio": 3.14,
+  "need": 4.5,
+  "fg": "#FF6614",
+  "bg": "#FFF4EF",
+  "fs": 13,
+  "fw": 700,
+  "n": 12,
+  "sample": [
+   "1 @:nth-of-type(2)>header.cap-tit.entra>span.num",
+   "2 @do>div.lado-pin>header.cap-tit.entra>span.num"
+  ]
+ },
+ {
+  "ratio": 3.16,
+  "need": 4.5,
+  "fg": "#FF6614",
+  "bg": "#FAF6F3",
+  "fs": 11.5,
+  "fw": 700,
+  "n": 1,
+  "sample": [
+   "En cifras @pe(1)>div.hs-intro>span.hs-eti:nth-of-type(1)"
+  ]
+ },
+ {
+  "ratio": 3.16,
+  "need": 4.5,
+  "fg": "#FF6614",
+  "bg": "#FAF6F3",
+  "fs": 20,
+  "fw": 400,
+  "n": 1,
+  "sample": [
+   "→ @1)>div.hs-intro>span.hs-flecha:nth-of-type(2)"
+  ]
+ },
+ {
+  "ratio": 3.16,
+  "need": 4.5,
+  "fg": "#FF6614",
+  "bg": "#FAF6F3",
+  "fs": 11.5,
+  "fw": 600,
+  "n": 31,
+  "sample": [
+   "Siguiente → @:nth-of-type(2)>nav.cap-nav.entra>a.next>span",
+   "← Anterior @>nav.cap-nav.entra>a.prev:nth-of-type(1)>span"
+  ]
+ },
+ {
+  "ratio": 3.16,
+  "need": 4.5,
+  "fg": "#FF6614",
+  "bg": "#FAF6F3",
+  "fs": 13,
+  "fw": 800,
+  "n": 4,
+  "sample": [
+   "01 @th-of-type(4)>div.ac-tension:nth-of-type(1)>i",
+   "02 @th-of-type(4)>div.ac-tension:nth-of-type(2)>i"
+  ]
+ },
+ {
+  "ratio": 3.42,
+  "need": 4.5,
+  "fg": "#FFFFFF",
+  "bg": "#FF6614",
+  "fs": 14,
+  "fw": 600,
+  "n": 1,
+  "sample": [
+   "Leer el informe ↓ @aparece:nth-of-type(3)>a.boton:nth-of-type(1)"
+  ]
+ },
+ {
+  "ratio": 3.42,
+  "need": 4.5,
+  "fg": "#FF6614",
+  "bg": "#FFFFFF",
+  "fs": 13,
+  "fw": 700,
+  "n": 11,
+  "sample": [
+   "1 @e(1)>ol.indice>li.cap:nth-of-type(3)>a>span.n",
+   "2 @e(1)>ol.indice>li.cap:nth-of-type(4)>a>span.n"
+  ]
+ },
+ {
+  "ratio": 3.42,
+  "need": 4.5,
+  "fg": "#FF6614",
+  "bg": "#FFFFFF",
+  "fs": 11,
+  "fw": 700,
+  "n": 10,
+  "sample": [
+   "Edición @-type(2)>dl.sobre-datos>div:nth-of-type(1)>dt",
+   "Período @-type(2)>dl.sobre-datos>div:nth-of-type(2)>dt"
+  ]
+ },
+ {
+  "ratio": 3.42,
+  "need": 4.5,
+  "fg": "#FF6614",
+  "bg": "#FFFFFF",
+  "fs": 11.5,
+  "fw": 700,
+  "n": 12,
+  "sample": [
+   "Posicionamiento regional @icle.hs-panel.cifra:nth-of-type(1)>span.c-eti",
+   "Adopción en empresas @icle.hs-panel.cifra:nth-of-type(2)>span.c-eti"
+  ]
+ },
+ {
+  "ratio": 3.42,
+  "need": 4.5,
+  "fg": "#FF6614",
+  "bg": "#FFFFFF",
+  "fs": 13.5,
+  "fw": 700,
+  "n": 5,
+  "sample": [
+   "67,0 @a.yo:nth-of-type(3)>span.b-val:nth-of-type(3)",
+   "50% @a.yo:nth-of-type(1)>span.b-val:nth-of-type(3)"
+  ]
+ },
+ {
+  "ratio": 3.42,
+  "need": 4.5,
+  "fg": "#FF6614",
+  "bg": "#FFFFFF",
+  "fs": 13,
+  "fw": 600,
+  "n": 7,
+  "sample": [
+   "Leer el capítulo → @type(1)>div.c-pie:nth-of-type(2)>div.c-base>a",
+   "Leer el capítulo → @type(2)>div.c-pie:nth-of-type(2)>div.c-base>a"
+  ]
+ },
+ {
+  "ratio": 3.42,
+  "need": 4.5,
+  "fg": "#FF6614",
+  "bg": "#FFFFFF",
+  "fs": 14.5,
+  "fw": 700,
+  "n": 8,
+  "sample": [
+   "2.1 @div.lado-pin>div.dg.dg-toc>a:nth-of-type(1)>i",
+   "2.2 @div.lado-pin>div.dg.dg-toc>a:nth-of-type(2)>i"
+  ]
+ },
+ {
+  "ratio": 3.42,
+  "need": 4.5,
+  "fg": "#FF6614",
+  "bg": "#FFFFFF",
+  "fs": 16,
+  "fw": 700,
+  "n": 11,
+  "sample": [
+   "22,5% @el:nth-of-type(1)>span.gap-val:nth-of-type(2)",
+   "6% @el:nth-of-type(1)>span.gap-val:nth-of-type(2)"
+  ]
+ },
+ {
+  "ratio": 3.42,
+  "need": 4.5,
+  "fg": "#FF6614",
+  "bg": "#FFFFFF",
+  "fs": 20,
+  "fw": 400,
+  "n": 2,
+  "sample": [
+   "→ @1)>div.hs-intro>span.hs-flecha:nth-of-type(2)",
+   "→ @1)>div.hs-intro>span.hs-flecha:nth-of-type(2)"
+  ]
+ },
+ {
+  "ratio": 3.42,
+  "need": 4.5,
+  "fg": "#FF6614",
+  "bg": "#FFFFFF",
+  "fs": 12,
+  "fw": 700,
+  "n": 8,
+  "sample": [
+   "Anexos y consulta @#anexos>span.pl-intro-eti",
+   "Síntesis @#b1>div.sintesis:nth-of-type(2)>b"
+  ]
+ },
+ {
+  "ratio": 3.42,
+  "need": 4.5,
+  "fg": "#FF6614",
+  "bg": "#FFFFFF",
+  "fs": 11.5,
+  "fw": 600,
+  "n": 4,
+  "sample": [
+   "← Anterior @>nav.cap-nav.entra>a.prev:nth-of-type(1)>span",
+   "Siguiente → @>nav.cap-nav.entra>a.next:nth-of-type(2)>span"
+  ]
+ },
+ {
+  "ratio": 4.28,
+  "need": 4.5,
+  "fg": "#8C8585",
+  "bg": "#FAF6F3",
+  "fs": 12,
+  "fw": 600,
+  "n": 2,
+  "sample": [
+   "1 / 7 @:nth-of-type(2)>span.hs-cuenta:nth-of-type(1)",
+   "Seguí bajando → @e:nth-of-type(2)>span.hs-ayuda:nth-of-type(3)"
+  ]
+ },
+ {
+  "ratio": 4.28,
+  "need": 4.5,
+  "fg": "#8C8585",
+  "bg": "#FAF6F3",
+  "fs": 11,
+  "fw": 600,
+  "n": 4,
+  "sample": [
+   "33 @ype(1)>div.chips>button.chip:nth-of-type(2)>i",
+   "15 @ype(1)>div.chips>button.chip:nth-of-type(3)>i"
+  ]
+ },
+ {
+  "ratio": 4.28,
+  "need": 4.5,
+  "fg": "#8C8585",
+  "bg": "#FAF6F3",
+  "fs": 11,
+  "fw": 700,
+  "n": 21,
+  "sample": [
+   "N2 @s-tabs:nth-of-type(1)>button:nth-of-type(2)>b",
+   "N3 @s-tabs:nth-of-type(1)>button:nth-of-type(3)>b"
+  ]
+ },
+ {
+  "ratio": 4.28,
+  "need": 4.5,
+  "fg": "#8C8585",
+  "bg": "#FAF6F3",
+  "fs": 11.5,
+  "fw": 700,
+  "n": 2,
+  "sample": [
+   "siglas que aparecen en el informe @iv.lado-pin>div.dg>span.dg-tit:nth-of-type(2)",
+   "fuentes citadas, en formato APA 7 @iv.lado-pin>div.dg>span.dg-tit:nth-of-type(2)"
+  ]
+ },
+ {
+  "ratio": 4.5,
+  "need": 4.5,
+  "fg": "#8C8585",
+  "bg": "#FFFBFA",
+  "fs": 12.5,
+  "fw": 400,
+  "n": 1,
+  "sample": [
+   "Una sola fuente secundaria (Medios Públi @:nth-of-type(45)>p.evid-fuente:nth-of-type(2)"
+  ]
+ },
+ {
+  "ratio": 4.5,
+  "need": 4.5,
+  "fg": "#8C8585",
+  "bg": "#FFFBFA",
+  "fs": 10,
+  "fw": 600,
+  "n": 1,
+  "sample": [
+   "Fuente @of-type(45)>p.evid-fuente:nth-of-type(2)>span"
+  ]
+ }
+]

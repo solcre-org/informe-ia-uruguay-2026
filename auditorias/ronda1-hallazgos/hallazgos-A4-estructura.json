@@ -1,0 +1,181 @@
+{
+  "archivo": "/root/auditoria-informe-ia/diseno/hallazgos-A4-estructura.json",
+  "objeto": "https://tarsterminal.duckdns.org/informe-ia-2026/ + informe-ia-uruguay-2026.pdf (56 pág.)",
+  "fecha": "2026-11-18",
+  "conteo": {
+    "alta": 3,
+    "media": 9,
+    "baja": 8,
+    "total": 20
+  },
+  "verificados_ok": [
+    "132 enlaces internos (href=\"#…\"): 132/132 resuelven a un id existente; 0 anclas huérfanas, 0 ids duplicados (80 ids).",
+    "Header fijo 64 px (escritorio 1440x900) y scroll-padding-top 72 px: el destino aterriza en top=72, con 8 px de aire bajo el header. En 390x844: header 52 px, scroll-padding 60 px, destino en top=60. No hay destino tapado.",
+    "og:image absoluta, responde 200 image/jpeg y mide 1200x630 (JPEG SOF). favicon img/logo-solcre.svg responde 200 image/svg+xml.",
+    "lang=\"es\", charset, viewport, color-scheme, og:url, og:type, og:site_name, og:locale=es_UY, og:image:alt, twitter:card=summary_large_image presentes.",
+    "Un solo h1. Índice de la portada: 20 entradas, 20/20 apuntan a secciones existentes y el orden coincide con el DOM.",
+    "Los 4 enlaces externos responden 200 (salvo redirección de solcre.tech, ver A4-16)."
+  ],
+  "hallazgos": [
+    {
+      "id": "A4-01",
+      "que_esta_mal": "Las ocho subsecciones del capítulo 2 (2.1 a 2.8) están marcadas como <h2>, al mismo nivel que \"Resultados\" y que los capítulos 1, 3, 4 y 5, en lugar de ser <h3> dependientes del capítulo 2. El outline del documento no refleja la numeración que el propio sitio muestra en el menú (2.1 es \"m-sub\") ni en el índice.",
+      "prueba": "Extracción de encabezados (bs4): 001 h1 \"Inteligencia Artificial en Uruguay\"; 008 h2 \"Resultados\"; 010 h2 \"Posicionamiento regional\"; 011 h2 \"Marco institucional y regulatorio\" … 017 h2 \"Percepción pública y ética\". El índice los rotula 2.1–2.8 con class=\"sub\" y el menú con class=\"m-sub\", pero el HTML los pone al mismo nivel que \"2 Resultados\".",
+      "severidad": "alta",
+      "donde": "index.html, secciones #posicionamiento-regional … #percepcion-publica-y-etica (h2)",
+      "correccion_propuesta": "Bajar a <h3> los títulos de las ocho subsecciones (o anidar cada una dentro de <section id=\"resultados\">), dejando \"Resultados\" como único h2 del capítulo 2."
+    },
+    {
+      "id": "A4-02",
+      "que_esta_mal": "El capítulo 2 no contiene su contenido: #resultados es una apertura de 1.602 caracteres (título + lead + \"Cómo leer las cifras\") y las ocho subsecciones son secciones hermanas directamente bajo <main>. Quien llega a \"2 Resultados\" desde el índice o el menú aterriza en una portadilla sin los datos del capítulo; el capítulo real empieza en la sección siguiente.",
+      "prueba": "bs4: section#resultados → padre main, 1.602 caracteres, hijos directos [div.cap-grid], h2/h3 = [h2 Resultados, h3 Cómo leer las cifras]. En el navegador: #resultados mide 843 px de alto frente a 3.409 px de #posicionamiento-regional y 2.868 px de #los-estudiantes…; las ocho 2.x son hermanas con padre main.",
+      "severidad": "alta",
+      "donde": "index.html, section#resultados y las ocho secciones 2.x",
+      "correccion_propuesta": "Envolver las ocho subsecciones dentro de la sección del capítulo 2 (o convertir #resultados en un ancla al primer apartado) para que el destino \"Resultados\" contenga el capítulo."
+    },
+    {
+      "id": "A4-03",
+      "que_esta_mal": "El contenido de los cinco bloques plegables (Anexo A, B, C, Glosario, Referencias) sigue siendo enfocable con el acordeón cerrado: aria-expanded=\"false\" y altura 0 px, pero 78 elementos reciben foco y el tabulador entra en contenido invisible.",
+      "prueba": "Navegador (1440x900): 5 plegables cerrados → #anexo-a 8 enfocables, #anexo-b 44, #anexo-c 4, #glosario-de-siglas 2, #referencias 20 = 78, todos con getClientRects().length>0; .pl-cuerpo con grid-template-rows:0px y overflow:visible. Al hacer focus() en el primer enlace, document.activeElement queda dentro de #anexo-a .pl-cuerpo y su texto es \"← Anterior Conclusión\".",
+      "severidad": "alta",
+      "donde": "index.html, .pl-cuerpo de las 5 secciones .cap--plegable (CSS líneas 606-608)",
+      "correccion_propuesta": "Añadir inert/visibility:hidden (o hidden) al .pl-cuerpo cerrado y retirarlo al abrir, de modo que el contenido colapsado no entre en el orden de tabulación."
+    },
+    {
+      "id": "A4-04",
+      "que_esta_mal": "La sección \"Equipo a cargo del informe\" no tiene h2: su único encabezado es un h3, aunque en el índice y en el menú figura como entrada de primer nivel, al mismo rango que \"En pocas palabras\" o los capítulos. Es la única sección del recorrido sin h2.",
+      "prueba": "bs4: section#equipo → primer encabezado h3 :: \"Equipo a cargo del informe\"; h2 dentro de la sección = 0. El índice la lista como primera entrada (<li><a href=\"#equipo\">Equipo a cargo del informe</a></li>) sin número.",
+      "severidad": "media",
+      "donde": "index.html, section#equipo (div.hs--equipo)",
+      "correccion_propuesta": "Promover el título de la sección a h2 y dejar el h3 para el subtítulo interno, o sacar \"Equipo\" del índice de contenidos y tratarlo como bloque de la portadilla."
+    },
+    {
+      "id": "A4-05",
+      "que_esta_mal": "En los cinco apéndices el encabezado visible es un <h2 class=\"pl-h\"> que envuelve un <button> y cuyo texto incluye título + descripción + contador. El encabezado de \"Anexo A\" se lee entero como \"Anexo A Matriz de evidencia y validación Cada afirmación del informe con su fuente y su estado de validación. 54 afirmaciones\", y lo mismo en B, C, Glosario y Referencias.",
+      "prueba": "bs4: h2 :: \"Anexo A Matriz de evidencia y validación Cada afirmación del informe con su fuente y su estado de validación. 54 afirmaciones\"; \"Glosario de siglas Las siglas de instituciones, índices y programas que aparecen en el texto. 16 siglas\"; \"Referencias Las fuentes citadas, en formato APA 7, con enlace cuando está disponible. 71 fuentes\".",
+      "severidad": "media",
+      "donde": "index.html, h2.pl-h de #anexo-a, #anexo-b, #anexo-c, #glosario-de-siglas, #referencias",
+      "correccion_propuesta": "Dejar en el h2 solo el título (con la descripción y el contador fuera del encabezado, como texto del botón), para que el outline y los lectores de pantalla anuncien títulos cortos."
+    },
+    {
+      "id": "A4-06",
+      "que_esta_mal": "Cada apéndice tiene dos h2 con el mismo texto: el del botón plegable y otro dentro del cuerpo, oculto por .cap--plegable .cap-tit{display:none}. Duplica el encabezado en el DOM y en el HTML servido (SEO, extracción de texto, impressión).",
+      "prueba": "bs4: dentro de #anexo-a hay h2 \"Anexo A Matriz…\" (pl-h) y h2 \"Matriz de evidencia y validación\" (header.cap-tit); en el navegador el segundo tiene display:none. Recuento global de encabezados: 64 (h1 1, h2 29, h3 30, h4 4).",
+      "severidad": "baja",
+      "donde": "index.html, header.cap-tit dentro de .pl-int de los 5 apéndices",
+      "correccion_propuesta": "Eliminar el h2 interno de .cap-tit en los bloques plegables (o dejarlo como <p class=\"cap-tit\">), ya que su título ya está en el botón."
+    },
+    {
+      "id": "A4-07",
+      "que_esta_mal": "La sección \"Conclusión\" contiene dos h2 con el mismo texto: uno en la apertura fija (div.apertura-fija) y otro en la columna lateral (aside.cap-lado .cap-tit). En escritorio el segundo se oculta por CSS, pero ambos viajan en el HTML y el texto de la sección arranca con \"5 Conclusión 5 Conclusión\".",
+      "prueba": "bs4: dos h2 \"Conclusión\", padres [div.apertura-tit > div.apertura-texto > div.apertura-fija] y [header.cap-tit > div.lado-pin > aside.cap-lado]; get_text de section#conclusion empieza \"5 Conclusión 5 Conclusión La vía rápida…\". Navegador: el segundo h2 tiene display:none (regla .cap:has(.apertura) .cap-lado .cap-tit).",
+      "severidad": "baja",
+      "donde": "index.html, section#conclusion",
+      "correccion_propuesta": "Quitar el h2 de .cap-tit en los capítulos con apertura en video (la regla CSS ya lo oculta; conviene no emitirlo)."
+    },
+    {
+      "id": "A4-08",
+      "que_esta_mal": "No hay enlace de salto al contenido y <main> no tiene id, con un header fijo de 64 px y 21 <nav>. Un usuario de teclado o lector de pantalla debe atravesar la cabecera y el menú en cada carga.",
+      "prueba": "bs4: <main> sin atributos (mainId=null); 0 enlaces cuyo texto contenga \"saltar\"/\"skip\" (navegador: skipLinks: 0). Header: 21 <nav> (todos con aria-label) y 3 accesos + botón de menú antes del contenido.",
+      "severidad": "media",
+      "donde": "index.html, <body> / <header id=\"cabecera\"> / <main>",
+      "correccion_propuesta": "Añadir <a class=\"sr\" href=\"#contenido\">Saltar al contenido</a> como primer elemento del body y <main id=\"contenido\" tabindex=\"-1\">."
+    },
+    {
+      "id": "A4-09",
+      "que_esta_mal": "Las seis tablas de datos no tienen <caption> ni <th scope>, de modo que no se anuncian como tabla titulada y la relación encabezado-celda depende solo del orden visual (agravado porque en móvil las tablas se desplazan en horizontal).",
+      "prueba": "bs4: 6 <table>, caption=False en las 6, scope=None en todos los th (th por tabla: 4, 5, 3, 2, 2, 3). La única etiqueta es un div externo: role=\"region\" aria-label=\"Tabla 4. Indicadores de seguimiento…\".",
+      "severidad": "media",
+      "donde": "index.html, las 6 tablas de #panorama, #ecosistema-emprendedor, #que-observar…, #anexo-a",
+      "correccion_propuesta": "Añadir <caption> (visible u .sr) con el número y título que ya usan los divs, y scope=\"col\"/\"row\" en los th."
+    },
+    {
+      "id": "A4-10",
+      "que_esta_mal": "La sección Referencias se presenta como \"las fuentes citadas, en formato APA 7, con enlace cuando está disponible\", pero las 71 entradas no tienen ni un solo enlace: las 29 URL están escritas como texto plano y no son clicables.",
+      "prueba": "bs4 sobre #referencias: 71 <p> de entrada, 0 <a href> dentro de la lista (los únicos 20 enlaces son los saltos por letra #ref-a…), 29 apariciones de \"http\" en texto. Ejemplo: ref-a termina en \"https://www.global-index.ai/\" sin etiqueta <a>.",
+      "severidad": "media",
+      "donde": "index.html, section#referencias (div.refs)",
+      "correccion_propuesta": "Envolver cada URL (y los DOI) en <a href> con rel=\"noopener\" y target=\"_blank\", o cambiar la promesa del encabezado si se decide no enlazar."
+    },
+    {
+      "id": "A4-11",
+      "que_esta_mal": "El PDF de 56 páginas no tiene índice navegable: la página 2 lista los capítulos sin números de página, sin enlaces internos y sin marcadores/outline en el archivo. El índice del PDF no permite llegar a ninguna sección.",
+      "prueba": "pdftotext de la p.2: \"Índice de contenidos … 1 Introducción / 2 Resultados / 2.1 Posicionamiento regional …\" sin folios; ninguna línea termina en número. pypdf: outline items = 0; page 2 /Annots = none; solo 2 de 56 páginas tienen anotaciones (los enlaces del cuerpo).",
+      "severidad": "media",
+      "donde": "informe-ia-uruguay-2026.pdf, página 2 (Índice de contenidos)",
+      "correccion_propuesta": "Generar el índice con números de página reales y enlaces internos (o marcadores PDF) al exportar; hoy el PDF se produce con Chrome headless, que no añade outline."
+    },
+    {
+      "id": "A4-12",
+      "que_esta_mal": "Entre \"Conclusión\" y \"Anexo A\" hay un bloque con h2 propio, \"Para profundizar\" (id=\"anexos\"), que no figura en el índice de contenidos ni tiene entrada en el rail: el índice salta de 5 Conclusión a Anexo A. El lector no puede volver a él desde el índice.",
+      "prueba": "bs4: div#anexos class=\"pl-intro\" contiene <span class=\"pl-intro-eti\">Anexos y consulta</span><h2>Para profundizar</h2>; el <ol class=\"indice\"> no tiene ningún href=\"#anexos\" (0 coincidencias entre los 132 enlaces internos); #riel tampoco lo incluye.",
+      "severidad": "media",
+      "donde": "index.html, div#anexos (\"Para profundizar\") antes de #anexo-a",
+      "correccion_propuesta": "Añadir la entrada \"Anexos y consulta\" al índice y al rail, con id en el h2 y href=\"#anexos\"."
+    },
+    {
+      "id": "A4-13",
+      "que_esta_mal": "\"Sobre este informe\" es un segundo h2 dentro de la misma sección del índice (#indice), sin entrada propia en el índice ni en el rail. Una sección con dos temas (índice + ficha del informe) y un encabezado que no está listado en ninguna navegación.",
+      "prueba": "bs4: section#indice contiene h2 \"Índice de contenidos\" y h2 \"Sobre este informe\" (div.equipo.sobre); el <ol class=\"indice\"> tiene 20 entradas y ninguna dice \"Sobre este informe\"; 0 enlaces href=\"#\" hacia ese bloque.",
+      "severidad": "media",
+      "donde": "index.html, section#indice",
+      "correccion_propuesta": "Separar \"Sobre este informe\" en su propia sección con id y entrada de índice, o bajarlo a h3 dentro del bloque del índice."
+    },
+    {
+      "id": "A4-14",
+      "que_esta_mal": "Falta <link rel=\"canonical\">. La página se sirve igual en /informe-ia-2026 y /informe-ia-2026/ y no declara cuál es la URL canónica, aunque og:url sí está definida.",
+      "prueba": "grep -o '<link rel=\"canonical\"[^>]*>' index.html → 0 resultados. En <head> solo hay 5 <link>: 2 preconnect, 1 stylesheet de Google Fonts, 1 icon, 1 preload. curl a /informe-ia-2026/ responde 200.",
+      "severidad": "media",
+      "donde": "index.html, <head>",
+      "correccion_propuesta": "Añadir <link rel=\"canonical\" href=\"https://tarsterminal.duckdns.org/informe-ia-2026/\">."
+    },
+    {
+      "id": "A4-15",
+      "que_esta_mal": "Las etiquetas de Twitter/X están incompletas: hay twitter:card y twitter:image, pero no twitter:title ni twitter:description, así que la tarjeta depende de que el rastreador deduzca el texto.",
+      "prueba": "grep -o '<meta name=\"twitter:[^>]*>' index.html → solo 2: twitter:card=summary_large_image y twitter:image=…/og-mapa.jpg. No existen twitter:title ni twitter:description.",
+      "severidad": "baja",
+      "donde": "index.html, <head>",
+      "correccion_propuesta": "Añadir <meta name=\"twitter:title\"> y <meta name=\"twitter:description\"> con los mismos textos de og:title/og:description."
+    },
+    {
+      "id": "A4-16",
+      "que_esta_mal": "Los dos enlaces a solcre.tech (portada y pie) redirigen a la versión en inglés del sitio: el informe en español manda al lector a /en/. Es una redirección a contenido distinto, no solo a otra URL.",
+      "prueba": "curl -sSL -o /dev/null -w '%{http_code} %{num_redirects} %{url_effective}' https://www.solcre.tech → 200, 1 redirección, final https://www.solcre.tech/en/. Los otros 3 externos responden 200 sin redirección de idioma.",
+      "severidad": "baja",
+      "donde": "index.html, div.autor (portada) y pie \"www.solcre.tech\"",
+      "correccion_propuesta": "Enlazar https://www.solcre.tech/es/ (o la URL en español que corresponda) y verificar que exista."
+    },
+    {
+      "id": "A4-17",
+      "que_esta_mal": "14 de las 56 páginas del PDF no llevan folio, y son justamente las aperturas de capítulo y de anexo (más la portada). Como el índice tampoco tiene números de página, no hay forma de citar dónde empieza cada capítulo.",
+      "prueba": "Recuento del pie \"Inteligencia Artificial en Uruguay · Segunda edición · 2026 N\": aparece en 42 de 56 páginas. Sin folio: 1, 4, 7, 10, 12, 15, 17, 19, 21, 23, 25, 30, 32, 47 (portada y páginas divisoras de capítulo/anexo).",
+      "severidad": "baja",
+      "donde": "informe-ia-uruguay-2026.pdf, pies de página",
+      "correccion_propuesta": "Añadir el folio también en las páginas de apertura (aunque sea discreto) para que la numeración sea continua de 1 a 56."
+    },
+    {
+      "id": "A4-18",
+      "que_esta_mal": "El índice del PDF y el de la web no coinciden: el PDF no lista \"Equipo a cargo del informe\" (que en la web es la primera entrada) y la web no lista \"Sobre este informe\" (que en el PDF comparte la página 2). Las dos tablas de contenidos describen documentos distintos.",
+      "prueba": "pdftotext p.2: entradas = En pocas palabras, 1, 2, 2.1-2.8, 3, 4, 5, Anexo A/B/C, Glosario, Referencias (19); no aparece \"Equipo\". Índice web: 20 entradas, la primera es \"Equipo a cargo del informe\", y no hay ninguna \"Sobre este informe\".",
+      "severidad": "baja",
+      "donde": "informe-ia-uruguay-2026.pdf p.2 vs index.html section#indice",
+      "correccion_propuesta": "Unificar la lista de entradas entre web y PDF (misma taxonomía, mismos títulos), añadiendo Equipo al PDF y Sobre este informe a la web."
+    },
+    {
+      "id": "A4-19",
+      "que_esta_mal": "El primer encabezado del documento es un h2 (\"Capítulos\", del menú modal) y aparece antes del h1 en el orden del DOM, porque el menú se emite al principio del body y fuera de <main>. Los rastreadores y la navegación por encabezados leen el h2 antes del título del informe.",
+      "prueba": "bs4 (orden de aparición): 000 h2 \"Capítulos\" → 001 h1 \"Inteligencia Artificial en Uruguay\". El h2 vive en div#menu[role=dialog], cuyo padre es body (fuera de <main>); el menú está oculto en reposo con visibility:hidden.",
+      "severidad": "baja",
+      "donde": "index.html, div#menu antes de <main>",
+      "correccion_propuesta": "Mover el menú al final del body (antes de </body>) para que el h1 sea el primer encabezado del documento."
+    },
+    {
+      "id": "A4-20",
+      "que_esta_mal": "El id del apartado 2.6 está cortado a mitad de palabra: `los-estudiantes-uso-real-y-efecto-sobre-la-evalu` (48 caracteres, termina en \"evalu\", sin \"ación\"). Lo usan 6 enlaces (menú, índice, tarjeta \"Leer el capítulo\", anterior y siguiente), así que un cambio de título rompe esos enlaces y el hash compartido no es legible.",
+      "prueba": "bs4 y conteo directo sobre el HTML: <section id=\"los-estudiantes-uso-real-y-efecto-sobre-la-evalu\"> (id de 48 caracteres). El href aparece 6 veces: menú (a.m-sub), índice (<li class=\"sub\">), tarjeta \"Leer el capítulo\" del resumen, nav anterior/siguiente del capítulo y un segundo cap-nav. Los 6 resuelven hoy (132/132 anclas válidas), pero el slug está truncado.",
+      "severidad": "baja",
+      "donde": "index.html, section#los-estudiantes-uso-real-y-efecto-sobre-la-evalu",
+      "correccion_propuesta": "Acortar el slug de forma deliberada y legible (p. ej. #estudiantes-evaluacion) y actualizar los 6 href, o subir el límite de truncado si el slug se genera."
+    }
+  ]
+}

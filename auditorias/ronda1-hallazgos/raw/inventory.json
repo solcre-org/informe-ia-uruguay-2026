@@ -1,0 +1,1189 @@
+{
+ "readyState": "complete",
+ "counts": {
+  "h1": 1,
+  "h2": 29,
+  "h3": 30,
+  "h4": 4,
+  "h5": 0,
+  "h6": 0,
+  "p": 339,
+  "a": 138,
+  "img": 27,
+  "video": 8,
+  "svg": 15,
+  "table": 6,
+  "button": 41,
+  "input": 1,
+  "select": 0,
+  "iframe": 0,
+  "section": 22,
+  "nav": 21,
+  "details": 7,
+  "styleSheets": 2
+ },
+ "doc": {
+  "w": 1265,
+  "sw": 1305,
+  "h": 41863,
+  "bodySW": 1305,
+  "bodyW": 1265
+ },
+ "headings": [
+  {
+   "tag": "H2",
+   "text": "Capítulos",
+   "sel": "#menu>div.menu-int>div.menu-cab:nth-of-type(1)>h2",
+   "fs": "28px",
+   "fw": "700",
+   "lh": "45.36px",
+   "ff": "Poppins",
+   "top": 28
+  },
+  {
+   "tag": "H1",
+   "text": "InteligenciaArtificialen Uruguay",
+   "sel": "#inicio>div.portada-fija>div.portada-texto:nth-of-type(3)>h1",
+   "fs": "81.92px",
+   "fw": "800",
+   "lh": "81.92px",
+   "ff": "Poppins",
+   "top": -72
+  },
+  {
+   "tag": "H2",
+   "text": "Índice de contenidos",
+   "sel": "#indice>div.entra:nth-of-type(1)>h2.titulo",
+   "fs": "40px",
+   "fw": "700",
+   "lh": "44.8px",
+   "ff": "Poppins",
+   "top": 1228
+  },
+  {
+   "tag": "H2",
+   "text": "Sobre este informe",
+   "sel": "#indice>div.equipo.sobre.entra:nth-of-type(2)>h2.titulo",
+   "fs": "40px",
+   "fw": "700",
+   "lh": "44.8px",
+   "ff": "Poppins",
+   "top": 1228
+  },
+  {
+   "tag": "H3",
+   "text": "Equipo a cargo del informe",
+   "sel": "div.hs.hs--equipo.hs-fijo>div.hs-pin>div.hs-pista:nth-of-type(1)>div.hs-intro>h3",
+   "fs": "46.08px",
+   "fw": "700",
+   "lh": "47.9232px",
+   "ff": "Poppins",
+   "top": 2502
+  },
+  {
+   "tag": "H2",
+   "text": "En pocas palabras",
+   "sel": "#panorama>div.hoja:nth-of-type(1)>h2.titulo.entra",
+   "fs": "40px",
+   "fw": "700",
+   "lh": "44.8px",
+   "ff": "Poppins",
+   "top": 4221
+  },
+  {
+   "tag": "H3",
+   "text": "El informe en siete cifras",
+   "sel": "div.hs.hs--cifras.hs-fijo:nth-of-type(2)>div.hs-pin>div.hs-pista:nth-of-type(1)>div.hs-intro>h3",
+   "fs": "46.08px",
+   "fw": "700",
+   "lh": "47.9232px",
+   "ff": "Poppins",
+   "top": 5124
+  },
+  {
+   "tag": "H2",
+   "text": "Introducción",
+   "sel": "#introduccion>div.cap-cuerpo:nth-of-type(2)>header.cap-tit.entra>h2",
+   "fs": "46px",
+   "fw": "700",
+   "lh": "49.68px",
+   "ff": "Poppins",
+   "top": 9400
+  },
+  {
+   "tag": "H2",
+   "text": "Resultados",
+   "sel": "div.cap-grid>aside.cap-lado>div.lado-pin>header.cap-tit.entra>h2",
+   "fs": "34.56px",
+   "fw": "700",
+   "lh": "37.3248px",
+   "ff": "Poppins",
+   "top": 10354
+  },
+  {
+   "tag": "H3",
+   "text": "Cómo leer las cifras de este informe",
+   "sel": "#resultados>div.cap-grid>div.cap-cuerpo>div.plain.entra>h3",
+   "fs": "17px",
+   "fw": "700",
+   "lh": "20.4px",
+   "ff": "Poppins",
+   "top": 10339
+  },
+  {
+   "tag": "H2",
+   "text": "Posicionamiento regional",
+   "sel": "#posicionamiento-regional>div.cap-cuerpo:nth-of-type(2)>header.cap-tit.entra>h2",
+   "fs": "46px",
+   "fw": "700",
+   "lh": "49.68px",
+   "ff": "Poppins",
+   "top": 11270
+  },
+  {
+   "tag": "H2",
+   "text": "Marco institucional y regulatorio",
+   "sel": "#marco-institucional-y-regulatorio>div.cap-cuerpo:nth-of-type(2)>header.cap-tit.entra>h2",
+   "fs": "46px",
+   "fw": "700",
+   "lh": "49.68px",
+   "ff": "Poppins",
+   "top": 14855
+  },
+  {
+   "tag": "H2",
+   "text": "Ecosistema emprendedor",
+   "sel": "#ecosistema-emprendedor>div.cap-cuerpo:nth-of-type(2)>header.cap-tit.entra>h2",
+   "fs": "46px",
+   "fw": "700",
+   "lh": "49.68px",
+   "ff": "Poppins",
+   "top": 17264
+  },
+  {
+   "tag": "H2",
+   "text": "Casos de uso sectoriales",
+   "sel": "#casos-de-uso-sectoriales>div.cap-cuerpo:nth-of-type(2)>header.cap-tit.entra>h2",
+   "fs": "46px",
+   "fw": "700",
+   "lh": "49.68px",
+   "ff": "Poppins",
+   "top": 20663
+  },
+  {
+   "tag": "H2",
+   "text": "Formación de talento",
+   "sel": "#formacion-de-talento>div.cap-cuerpo:nth-of-type(2)>header.cap-tit.entra>h2",
+   "fs": "46px",
+   "fw": "700",
+   "lh": "49.68px",
+   "ff": "Poppins",
+   "top": 22613
+  },
+  {
+   "tag": "H2",
+   "text": "Los estudiantes: uso real y efecto sobre la evaluación",
+   "sel": "#los-estudiantes-uso-real-y-efecto-sobre-la-evalu>div.cap-cuerpo:nth-of-type(2)>header.cap-tit.entra>h2",
+   "fs": "46px",
+   "fw": "700",
+   "lh": "49.68px",
+   "ff": "Poppins",
+   "top": 23739
+  },
+  {
+   "tag": "H2",
+   "text": "Inversión en infraestructura",
+   "sel": "#inversion-en-infraestructura>div.cap-cuerpo:nth-of-type(2)>header.cap-tit.entra>h2",
+   "fs": "46px",
+   "fw": "700",
+   "lh": "49.68px",
+   "ff": "Poppins",
+   "top": 25328
+  },
+  {
+   "tag": "H2",
+   "text": "Percepción pública y ética",
+   "sel": "#percepcion-publica-y-etica>div.cap-cuerpo:nth-of-type(2)>header.cap-tit.entra>h2",
+   "fs": "46px",
+   "fw": "700",
+   "lh": "49.68px",
+   "ff": "Poppins",
+   "top": 27552
+  },
+  {
+   "tag": "H2",
+   "text": "Discusión",
+   "sel": "div.cap-grid:nth-of-type(2)>aside.cap-lado>div.lado-pin>header.cap-tit.entra>h2",
+   "fs": "34.56px",
+   "fw": "700",
+   "lh": "37.3248px",
+   "ff": "Poppins",
+   "top": 29225
+  },
+  {
+   "tag": "H3",
+   "text": "Tres tensiones",
+   "sel": "div.hs.hs--tensiones.hs-fijo:nth-of-type(3)>div.hs-pin>div.hs-pista:nth-of-type(1)>div.hs-intro>h3",
+   "fs": "46.08px",
+   "fw": "700",
+   "lh": "47.9232px",
+   "ff": "Poppins",
+   "top": 30008
+  },
+  {
+   "tag": "H3",
+   "text": "Preparación sin retorno",
+   "sel": "div.hs-pin>div.hs-pista:nth-of-type(1)>article.hs-panel.tension:nth-of-type(1)>div.t-cab:nth-of-type(1)>h3",
+   "fs": "28.16px",
+   "fw": "700",
+   "lh": "31.5392px",
+   "ff": "Poppins",
+   "top": 29988
+  },
+  {
+   "tag": "H3",
+   "text": "Regulación asincrónica",
+   "sel": "div.hs-pin>div.hs-pista:nth-of-type(1)>article.hs-panel.tension:nth-of-type(2)>div.t-cab:nth-of-type(1)>h3",
+   "fs": "28.16px",
+   "fw": "700",
+   "lh": "31.5392px",
+   "ff": "Poppins",
+   "top": 29988
+  },
+  {
+   "tag": "H3",
+   "text": "Infraestructura sin I+D",
+   "sel": "div.hs-pin>div.hs-pista:nth-of-type(1)>article.hs-panel.tension:nth-of-type(3)>div.t-cab:nth-of-type(1)>h3",
+   "fs": "28.16px",
+   "fw": "700",
+   "lh": "31.5392px",
+   "ff": "Poppins",
+   "top": 29988
+  },
+  {
+   "tag": "H2",
+   "text": "Qué observar en los próximos doce meses",
+   "sel": "div.cap-grid:nth-of-type(1)>aside.cap-lado>div.lado-pin>header.cap-tit.entra>h2",
+   "fs": "34.56px",
+   "fw": "700",
+   "lh": "37.3248px",
+   "ff": "Poppins",
+   "top": 34015
+  },
+  {
+   "tag": "H3",
+   "text": "Siete señales para seguir",
+   "sel": "div.hs.hs--indicadores.hs-fijo:nth-of-type(2)>div.hs-pin>div.hs-pista:nth-of-type(1)>div.hs-intro>h3",
+   "fs": "46.08px",
+   "fw": "700",
+   "lh": "47.9232px",
+   "ff": "Poppins",
+   "top": 34740
+  },
+  {
+   "tag": "H3",
+   "text": "CENDIA",
+   "sel": "div.hs.hs--indicadores.hs-fijo:nth-of-type(2)>div.hs-pin>div.hs-pista:nth-of-type(1)>article.hs-panel.indicador:nth-of-type(1)>h3",
+   "fs": "26px",
+   "fw": "700",
+   "lh": "31.2px",
+   "ff": "Poppins",
+   "top": 34733
+  },
+  {
+   "tag": "H3",
+   "text": "Ley marco de IA",
+   "sel": "div.hs.hs--indicadores.hs-fijo:nth-of-type(2)>div.hs-pin>div.hs-pista:nth-of-type(1)>article.hs-panel.indicador:nth-of-type(2)>h3",
+   "fs": "26px",
+   "fw": "700",
+   "lh": "31.2px",
+   "ff": "Poppins",
+   "top": 34733
+  },
+  {
+   "tag": "H3",
+   "text": "Capital local",
+   "sel": "div.hs.hs--indicadores.hs-fijo:nth-of-type(2)>div.hs-pin>div.hs-pista:nth-of-type(1)>article.hs-panel.indicador:nth-of-type(3)>h3",
+   "fs": "26px",
+   "fw": "700",
+   "lh": "31.2px",
+   "ff": "Poppins",
+   "top": 34733
+  },
+  {
+   "tag": "H3",
+   "text": "Inversión en I+D",
+   "sel": "div.hs.hs--indicadores.hs-fijo:nth-of-type(2)>div.hs-pin>div.hs-pista:nth-of-type(1)>article.hs-panel.indicador:nth-of-type(4)>h3",
+   "fs": "26px",
+   "fw": "700",
+   "lh": "31.2px",
+   "ff": "Poppins",
+   "top": 34733
+  },
+  {
+   "tag": "H3",
+   "text": "Energía",
+   "sel": "div.hs.hs--indicadores.hs-fijo:nth-of-type(2)>div.hs-pin>div.hs-pista:nth-of-type(1)>article.hs-panel.indicador:nth-of-type(5)>h3",
+   "fs": "26px",
+   "fw": "700",
+   "lh": "31.2px",
+   "ff": "Poppins",
+   "top": 34733
+  },
+  {
+   "tag": "H3",
+   "text": "Evaluación educativa",
+   "sel": "div.hs.hs--indicadores.hs-fijo:nth-of-type(2)>div.hs-pin>div.hs-pista:nth-of-type(1)>article.hs-panel.indicador:nth-of-type(6)>h3",
+   "fs": "26px",
+   "fw": "700",
+   "lh": "31.2px",
+   "ff": "Poppins",
+   "top": 34733
+  },
+  {
+   "tag": "H3",
+   "text": "Retorno empresarial",
+   "sel": "div.hs.hs--indicadores.hs-fijo:nth-of-type(2)>div.hs-pin>div.hs-pista:nth-of-type(1)>article.hs-panel.indicador:nth-of-type(7)>h3",
+   "fs": "26px",
+   "fw": "700",
+   "lh": "31.2px",
+   "ff": "Poppins",
+   "top": 34733
+  },
+  {
+   "tag": "H2",
+   "text": "Conclusión",
+   "sel": "div.apertura:nth-of-type(1)>div.apertura-fija>div.apertura-texto:nth-of-type(2)>div.apertura-tit>h2",
+   "fs": "89.6px",
+   "fw": "800",
+   "lh": "89.6px",
+   "ff": "Poppins",
+   "top": 38796
+  },
+  {
+   "tag": "H2",
+   "text": "Conclusión",
+   "sel": "div.cap-grid:nth-of-type(2)>aside.cap-lado>div.lado-pin>header.cap-tit.entra>h2",
+   "fs": "34.56px",
+   "fw": "700",
+   "lh": "37.3248px",
+   "ff": "Poppins",
+   "top": 0
+  },
+  {
+   "tag": "H2",
+   "text": "Para profundizar",
+   "sel": "#anexos>h2",
+   "fs": "43.52px",
+   "fw": "700",
+   "lh": "45.696px",
+   "ff": "Poppins",
+   "top": 41061
+  },
+  {
+   "tag": "H2",
+   "text": "Anexo A Matriz de evidencia y validaciónCada afirmación del informe con su fuente y su est",
+   "sel": "#anexo-a>h2.pl-h",
+   "fs": "46px",
+   "fw": "700",
+   "lh": "49.68px",
+   "ff": "Poppins",
+   "top": 41207
+  },
+  {
+   "tag": "H2",
+   "text": "Matriz de evidencia y validación",
+   "sel": "div.cap-grid>aside.cap-lado>div.lado-pin>header.cap-tit.entra>h2",
+   "fs": "34.56px",
+   "fw": "700",
+   "lh": "37.3248px",
+   "ff": "Poppins",
+   "top": 0
+  },
+  {
+   "tag": "H2",
+   "text": "Anexo B Análisis en cuatro nivelesSiete afirmaciones centrales leídas en capas, de lo visi",
+   "sel": "#anexo-b>h2.pl-h",
+   "fs": "46px",
+   "fw": "700",
+   "lh": "49.68px",
+   "ff": "Poppins",
+   "top": 41321
+  },
+  {
+   "tag": "H2",
+   "text": "Análisis en cuatro niveles",
+   "sel": "div.cap-grid>aside.cap-lado>div.lado-pin>header.cap-tit.entra>h2",
+   "fs": "34.56px",
+   "fw": "700",
+   "lh": "37.3248px",
+   "ff": "Poppins",
+   "top": 0
+  },
+  {
+   "tag": "H3",
+   "text": "Preparación regional: un país que lidera los rankings y no investiga",
+   "sel": "#b1>header>h3",
+   "fs": "26px",
+   "fw": "700",
+   "lh": "31.2px",
+   "ff": "Poppins",
+   "top": 42786
+  },
+  {
+   "tag": "H3",
+   "text": "Gobernanza que sube, talento que cae: la evolución asimétrica",
+   "sel": "#b2>header>h3",
+   "fs": "26px",
+   "fw": "700",
+   "lh": "31.2px",
+   "ff": "Poppins",
+   "top": 44712
+  },
+  {
+   "tag": "H3",
+   "text": "La brecha entre adopción y retorno: preparación sin monetización",
+   "sel": "#b3>header>h3",
+   "fs": "26px",
+   "fw": "700",
+   "lh": "31.2px",
+   "ff": "Poppins",
+   "top": 46794
+  },
+  {
+   "tag": "H3",
+   "text": "El capital que llega de afuera: nueve rondas y ningún fondo local",
+   "sel": "#b4>header>h3",
+   "fs": "26px",
+   "fw": "700",
+   "lh": "31.2px",
+   "ff": "Poppins",
+   "top": 49085
+  },
+  {
+   "tag": "H3",
+   "text": "Infraestructura sin I+D: el aeropuerto sin pilotos",
+   "sel": "#b5>header>h3",
+   "fs": "26px",
+   "fw": "700",
+   "lh": "31.2px",
+   "ff": "Poppins",
+   "top": 51586
+  },
+  {
+   "tag": "H3",
+   "text": "La regulación que la gente pide y el Parlamento no agenda",
+   "sel": "#b6>header>h3",
+   "fs": "26px",
+   "fw": "700",
+   "lh": "31.2px",
+   "ff": "Poppins",
+   "top": 54246
+  },
+  {
+   "tag": "H3",
+   "text": "La evaluación que dejó de medir: adopción estudiantil sin regla",
+   "sel": "#b7>header>h3",
+   "fs": "26px",
+   "fw": "700",
+   "lh": "31.2px",
+   "ff": "Poppins",
+   "top": 57061
+  },
+  {
+   "tag": "H2",
+   "text": "Anexo C El CENDIA (Instituto Vidart)El centro nacional de IA: cómo se presentó ante la ind",
+   "sel": "#anexo-c>h2.pl-h",
+   "fs": "46px",
+   "fw": "700",
+   "lh": "49.68px",
+   "ff": "Poppins",
+   "top": 41434
+  },
+  {
+   "tag": "H2",
+   "text": "El CENDIA (Instituto Vidart)",
+   "sel": "div.cap-grid>aside.cap-lado>div.lado-pin>header.cap-tit.entra>h2",
+   "fs": "34.56px",
+   "fw": "700",
+   "lh": "37.3248px",
+   "ff": "Poppins",
+   "top": 0
+  },
+  {
+   "tag": "H3",
+   "text": "01Un país preparado que investiga poco",
+   "sel": "#ac-contexto",
+   "fs": "23.04px",
+   "fw": "700",
+   "lh": "27.648px",
+   "ff": "Poppins",
+   "top": 42190
+  },
+  {
+   "tag": "H3",
+   "text": "02De anuncio a instituto, en siete meses",
+   "sel": "#ac-cronologia",
+   "fs": "23.04px",
+   "fw": "700",
+   "lh": "27.648px",
+   "ff": "Poppins",
+   "top": 42597
+  },
+  {
+   "tag": "H3",
+   "text": "03El modelo: un «Instituto Pasteur» de la IA",
+   "sel": "#ac-modelo",
+   "fs": "23.04px",
+   "fw": "700",
+   "lh": "27.648px",
+   "ff": "Poppins",
+   "top": 43517
+  },
+  {
+   "tag": "H3",
+   "text": "Dos perfiles complementarios",
+   "sel": "#pl-anexo-c>div.pl-int>div.cap-grid>div.cap-cuerpo>h3:nth-of-type(4)",
+   "fs": "25px",
+   "fw": "700",
+   "lh": "30px",
+   "ff": "Poppins",
+   "top": 44168
+  },
+  {
+   "tag": "H3",
+   "text": "04Cómo piensa trabajar con la industria",
+   "sel": "#ac-industria",
+   "fs": "23.04px",
+   "fw": "700",
+   "lh": "27.648px",
+   "ff": "Poppins",
+   "top": 44575
+  },
+  {
+   "tag": "H3",
+   "text": "La relación con el Estado",
+   "sel": "#pl-anexo-c>div.pl-int>div.cap-grid>div.cap-cuerpo>h3:nth-of-type(6)",
+   "fs": "25px",
+   "fw": "700",
+   "lh": "30px",
+   "ff": "Poppins",
+   "top": 45612
+  },
+  {
+   "tag": "H3",
+   "text": "05Lo que le preguntó el ecosistema",
+   "sel": "#ac-preguntas",
+   "fs": "23.04px",
+   "fw": "700",
+   "lh": "27.648px",
+   "ff": "Poppins",
+   "top": 45858
+  },
+  {
+   "tag": "H4",
+   "text": "Tiempos de la industria y tiempos académicos",
+   "sel": "div.cap-grid>div.cap-cuerpo>div.ac-tensiones:nth-of-type(4)>div.ac-tension:nth-of-type(1)>h4",
+   "fs": "16px",
+   "fw": "700",
+   "lh": "20.8px",
+   "ff": "Poppins",
+   "top": 46088
+  },
+  {
+   "tag": "H4",
+   "text": "Publicar o resolver",
+   "sel": "div.cap-grid>div.cap-cuerpo>div.ac-tensiones:nth-of-type(4)>div.ac-tension:nth-of-type(2)>h4",
+   "fs": "16px",
+   "fw": "700",
+   "lh": "20.8px",
+   "ff": "Poppins",
+   "top": 46088
+  },
+  {
+   "tag": "H4",
+   "text": "Qué puede hacer un centro chico frente a los modelos de frontera",
+   "sel": "div.cap-grid>div.cap-cuerpo>div.ac-tensiones:nth-of-type(4)>div.ac-tension:nth-of-type(3)>h4",
+   "fs": "16px",
+   "fw": "700",
+   "lh": "20.8px",
+   "ff": "Poppins",
+   "top": 46342
+  },
+  {
+   "tag": "H4",
+   "text": "Propiedad intelectual, costos y alcance",
+   "sel": "div.cap-grid>div.cap-cuerpo>div.ac-tensiones:nth-of-type(4)>div.ac-tension:nth-of-type(4)>h4",
+   "fs": "16px",
+   "fw": "700",
+   "lh": "20.8px",
+   "ff": "Poppins",
+   "top": 46342
+  },
+  {
+   "tag": "H3",
+   "text": "06Qué pasó después: seguimiento a noviembre",
+   "sel": "#ac-seguimiento",
+   "fs": "23.04px",
+   "fw": "700",
+   "lh": "27.648px",
+   "ff": "Poppins",
+   "top": 46706
+  },
+  {
+   "tag": "H2",
+   "text": "Glosario de siglasLas siglas de instituciones, índices y programas que aparecen en el text",
+   "sel": "#glosario-de-siglas>h2.pl-h",
+   "fs": "46px",
+   "fw": "700",
+   "lh": "49.68px",
+   "ff": "Poppins",
+   "top": 41548
+  },
+  {
+   "tag": "H2",
+   "text": "Glosario de siglas",
+   "sel": "div.cap-grid>aside.cap-lado>div.lado-pin>header.cap-tit.entra>h2",
+   "fs": "34.56px",
+   "fw": "700",
+   "lh": "37.3248px",
+   "ff": "Poppins",
+   "top": 0
+  },
+  {
+   "tag": "H2",
+   "text": "ReferenciasLas fuentes citadas, en formato APA 7, con enlace cuando está disponible. 71 fu",
+   "sel": "#referencias>h2.pl-h",
+   "fs": "46px",
+   "fw": "700",
+   "lh": "49.68px",
+   "ff": "Poppins",
+   "top": 41662
+  },
+  {
+   "tag": "H2",
+   "text": "Referencias",
+   "sel": "div.cap-grid>aside.cap-lado>div.lado-pin>header.cap-tit.entra>h2",
+   "fs": "34.56px",
+   "fw": "700",
+   "lh": "37.3248px",
+   "ff": "Poppins",
+   "top": 0
+  }
+ ],
+ "rootVars": {
+  "--naranja": "#CC4700",
+  "--naranja-vivo": "#FF6614",
+  "--naranja-claro": "#FFA44F",
+  "--bordo": "#910D0D",
+  "--tinta": "#272525",
+  "--tinta-2": "#4f4949",
+  "--tinta-3": "#8c8585",
+  "--linea": "#ECE6E2",
+  "--papel": "#FFFFFF",
+  "--crema": "#FAF6F3",
+  "--crema-2": "#F3EDE8",
+  "--c-bg": "#FFFFFF",
+  "--c-surface": "#FAF6F3",
+  "--c-surface-alt": "#F3EEEA",
+  "--c-border": "#ECE6E2",
+  "--c-border-strong": "#E2DAD4",
+  "--c-text": "#272525",
+  "--c-text-secondary": "#3d3838",
+  "--c-text-muted": "#8c8585",
+  "--c-accent": "#CC4700",
+  "--c-accent-glow": "rgba(255,102,20,.07)",
+  "--c-accent-strong": "rgba(255,102,20,.35)",
+  "--f-display": "'Poppins',system-ui,sans-serif",
+  "--f-body": "'Open Sans',system-ui,sans-serif",
+  "--radius": "4px",
+  "--radius-lg": "8px",
+  "--texto": "720px",
+  "--cab": "64px",
+  "--ancho": "1440px",
+  "--margen": "max(24px,5vw)",
+  "--borde": "max(var(--margen),calc((100% - var(--ancho)) / 2 + var(--margen)))",
+  "--suave": "cubic-bezier(.2,.7,.2,1)",
+  "--telon": "cubic-bezier(.77,0,.18,1)"
+ },
+ "mediaQueries": [
+  "(max-width: 760px)",
+  "(max-width: 820px)",
+  "(max-width: 820px) and (max-height: 700px)",
+  "(max-height: 620px)",
+  "(max-height: 520px)",
+  "(max-width: 900px)",
+  "(prefers-reduced-motion: reduce)",
+  "(min-width: 1001px)",
+  "(max-width: 1000px)",
+  "(max-width: 680px)",
+  "(max-width: 1100px)",
+  "print"
+ ],
+ "sections": [
+  {
+   "tag": "HEADER",
+   "id": "cabecera",
+   "cls": "cabecera sobre-foto en-portada",
+   "sel": "#cabecera",
+   "h": 64,
+   "top": 0
+  },
+  {
+   "tag": "MAIN",
+   "id": "",
+   "cls": "",
+   "sel": "html.js>body.js>main",
+   "h": 41775,
+   "top": 0
+  },
+  {
+   "tag": "SECTION",
+   "id": "inicio",
+   "cls": "portada",
+   "sel": "#inicio",
+   "h": 1096,
+   "top": 0
+  },
+  {
+   "tag": "SECTION",
+   "id": "indice",
+   "cls": "hoja hoja--2col",
+   "sel": "#indice",
+   "h": 1205,
+   "top": 1096
+  },
+  {
+   "tag": "FOOTER",
+   "id": "",
+   "cls": "sobre-firma",
+   "sel": "#indice>div.equipo.sobre.entra:nth-of-type(2)>footer.sobre-firma",
+   "h": 118,
+   "top": 1646
+  },
+  {
+   "tag": "SECTION",
+   "id": "equipo",
+   "cls": "equipo-sec",
+   "sel": "#equipo",
+   "h": 1798,
+   "top": 2301
+  },
+  {
+   "tag": "SECTION",
+   "id": "panorama",
+   "cls": "panorama",
+   "sel": "#panorama",
+   "h": 5107,
+   "top": 4099
+  },
+  {
+   "tag": "SECTION",
+   "id": "introduccion",
+   "cls": "cap cap--foto cap--izq",
+   "sel": "#introduccion",
+   "h": 954,
+   "top": 9206
+  },
+  {
+   "tag": "HEADER",
+   "id": "",
+   "cls": "cap-tit entra",
+   "sel": "#introduccion>div.cap-cuerpo:nth-of-type(2)>header.cap-tit.entra",
+   "h": 93,
+   "top": 9333
+  },
+  {
+   "tag": "SECTION",
+   "id": "resultados",
+   "cls": "cap cap--plano cap--cap",
+   "sel": "#resultados",
+   "h": 916,
+   "top": 10160
+  },
+  {
+   "tag": "HEADER",
+   "id": "",
+   "cls": "cap-tit entra",
+   "sel": "#resultados>div.cap-grid>aside.cap-lado>div.lado-pin>header.cap-tit.entra",
+   "h": 80,
+   "top": 10287
+  },
+  {
+   "tag": "SECTION",
+   "id": "posicionamiento-regional",
+   "cls": "cap cap--foto cap--der",
+   "sel": "#posicionamiento-regional",
+   "h": 3585,
+   "top": 11076
+  },
+  {
+   "tag": "HEADER",
+   "id": "",
+   "cls": "cap-tit entra",
+   "sel": "#posicionamiento-regional>div.cap-cuerpo:nth-of-type(2)>header.cap-tit.entra",
+   "h": 93,
+   "top": 11203
+  },
+  {
+   "tag": "SECTION",
+   "id": "marco-institucional-y-regulatorio",
+   "cls": "cap cap--foto cap--izq",
+   "sel": "#marco-institucional-y-regulatorio",
+   "h": 2408,
+   "top": 14661
+  },
+  {
+   "tag": "HEADER",
+   "id": "",
+   "cls": "cap-tit entra",
+   "sel": "#marco-institucional-y-regulatorio>div.cap-cuerpo:nth-of-type(2)>header.cap-tit.entra",
+   "h": 142,
+   "top": 14788
+  },
+  {
+   "tag": "SECTION",
+   "id": "ecosistema-emprendedor",
+   "cls": "cap cap--foto cap--der",
+   "sel": "#ecosistema-emprendedor",
+   "h": 3399,
+   "top": 17069
+  },
+  {
+   "tag": "HEADER",
+   "id": "",
+   "cls": "cap-tit entra",
+   "sel": "#ecosistema-emprendedor>div.cap-cuerpo:nth-of-type(2)>header.cap-tit.entra",
+   "h": 93,
+   "top": 17196
+  },
+  {
+   "tag": "SECTION",
+   "id": "casos-de-uso-sectoriales",
+   "cls": "cap cap--foto cap--izq",
+   "sel": "#casos-de-uso-sectoriales",
+   "h": 1950,
+   "top": 20469
+  },
+  {
+   "tag": "HEADER",
+   "id": "",
+   "cls": "cap-tit entra",
+   "sel": "#casos-de-uso-sectoriales>div.cap-cuerpo:nth-of-type(2)>header.cap-tit.entra",
+   "h": 93,
+   "top": 20596
+  },
+  {
+   "tag": "SECTION",
+   "id": "formacion-de-talento",
+   "cls": "cap cap--foto cap--der",
+   "sel": "#formacion-de-talento",
+   "h": 1127,
+   "top": 22419
+  },
+  {
+   "tag": "HEADER",
+   "id": "",
+   "cls": "cap-tit entra",
+   "sel": "#formacion-de-talento>div.cap-cuerpo:nth-of-type(2)>header.cap-tit.entra",
+   "h": 93,
+   "top": 22546
+  },
+  {
+   "tag": "SECTION",
+   "id": "los-estudiantes-uso-real-y-efecto-sobre-la-evalu",
+   "cls": "cap cap--foto cap--izq",
+   "sel": "#los-estudiantes-uso-real-y-efecto-sobre-la-evalu",
+   "h": 1589,
+   "top": 23545
+  },
+  {
+   "tag": "HEADER",
+   "id": "",
+   "cls": "cap-tit entra",
+   "sel": "#los-estudiantes-uso-real-y-efecto-sobre-la-evalu>div.cap-cuerpo:nth-of-type(2)>header.cap-tit.entra",
+   "h": 142,
+   "top": 23672
+  },
+  {
+   "tag": "SECTION",
+   "id": "inversion-en-infraestructura",
+   "cls": "cap cap--foto cap--der",
+   "sel": "#inversion-en-infraestructura",
+   "h": 2224,
+   "top": 25134
+  },
+  {
+   "tag": "HEADER",
+   "id": "",
+   "cls": "cap-tit entra",
+   "sel": "#inversion-en-infraestructura>div.cap-cuerpo:nth-of-type(2)>header.cap-tit.entra",
+   "h": 93,
+   "top": 25261
+  },
+  {
+   "tag": "SECTION",
+   "id": "percepcion-publica-y-etica",
+   "cls": "cap cap--foto cap--izq cap--pausa",
+   "sel": "#percepcion-publica-y-etica",
+   "h": 1144,
+   "top": 27358
+  },
+  {
+   "tag": "HEADER",
+   "id": "",
+   "cls": "cap-tit entra",
+   "sel": "#percepcion-publica-y-etica>div.cap-cuerpo:nth-of-type(2)>header.cap-tit.entra",
+   "h": 93,
+   "top": 27485
+  },
+  {
+   "tag": "SECTION",
+   "id": "discusion",
+   "cls": "cap cap--banda cap--cap",
+   "sel": "#discusion",
+   "h": 5318,
+   "top": 28503
+  },
+  {
+   "tag": "HEADER",
+   "id": "",
+   "cls": "cap-tit entra",
+   "sel": "#discusion>div.cap-grid:nth-of-type(2)>aside.cap-lado>div.lado-pin>header.cap-tit.entra",
+   "h": 80,
+   "top": 29158
+  },
+  {
+   "tag": "SECTION",
+   "id": "que-observar-en-los-proximos-doce-meses",
+   "cls": "cap cap--plano cap--cap",
+   "sel": "#que-observar-en-los-proximos-doce-meses",
+   "h": 4700,
+   "top": 33821
+  },
+  {
+   "tag": "HEADER",
+   "id": "",
+   "cls": "cap-tit entra",
+   "sel": "#que-observar-en-los-proximos-doce-meses>div.cap-grid:nth-of-type(1)>aside.cap-lado>div.lado-pin>header.cap-tit.entra",
+   "h": 155,
+   "top": 33948
+  },
+  {
+   "tag": "HEADER",
+   "id": "",
+   "cls": "",
+   "sel": "div.hs.hs--indicadores.hs-fijo:nth-of-type(2)>div.hs-pin>div.hs-pista:nth-of-type(1)>article.hs-panel.indicador:nth-of-type(1)>header",
+   "h": 29,
+   "top": 34687
+  },
+  {
+   "tag": "HEADER",
+   "id": "",
+   "cls": "",
+   "sel": "div.hs.hs--indicadores.hs-fijo:nth-of-type(2)>div.hs-pin>div.hs-pista:nth-of-type(1)>article.hs-panel.indicador:nth-of-type(2)>header",
+   "h": 29,
+   "top": 34687
+  },
+  {
+   "tag": "HEADER",
+   "id": "",
+   "cls": "",
+   "sel": "div.hs.hs--indicadores.hs-fijo:nth-of-type(2)>div.hs-pin>div.hs-pista:nth-of-type(1)>article.hs-panel.indicador:nth-of-type(3)>header",
+   "h": 29,
+   "top": 34687
+  },
+  {
+   "tag": "HEADER",
+   "id": "",
+   "cls": "",
+   "sel": "div.hs.hs--indicadores.hs-fijo:nth-of-type(2)>div.hs-pin>div.hs-pista:nth-of-type(1)>article.hs-panel.indicador:nth-of-type(4)>header",
+   "h": 29,
+   "top": 34687
+  },
+  {
+   "tag": "HEADER",
+   "id": "",
+   "cls": "",
+   "sel": "div.hs.hs--indicadores.hs-fijo:nth-of-type(2)>div.hs-pin>div.hs-pista:nth-of-type(1)>article.hs-panel.indicador:nth-of-type(5)>header",
+   "h": 29,
+   "top": 34687
+  },
+  {
+   "tag": "HEADER",
+   "id": "",
+   "cls": "",
+   "sel": "div.hs.hs--indicadores.hs-fijo:nth-of-type(2)>div.hs-pin>div.hs-pista:nth-of-type(1)>article.hs-panel.indicador:nth-of-type(6)>header",
+   "h": 29,
+   "top": 34687
+  },
+  {
+   "tag": "HEADER",
+   "id": "",
+   "cls": "",
+   "sel": "div.hs.hs--indicadores.hs-fijo:nth-of-type(2)>div.hs-pin>div.hs-pista:nth-of-type(1)>article.hs-panel.indicador:nth-of-type(7)>header",
+   "h": 29,
+   "top": 34687
+  },
+  {
+   "tag": "SECTION",
+   "id": "conclusion",
+   "cls": "cap cap--banda cap--cap",
+   "sel": "#conclusion",
+   "h": 2391,
+   "top": 38521
+  },
+  {
+   "tag": "HEADER",
+   "id": "",
+   "cls": "cap-tit entra",
+   "sel": "#conclusion>div.cap-grid:nth-of-type(2)>aside.cap-lado>div.lado-pin>header.cap-tit.entra",
+   "h": 0,
+   "top": 0
+  },
+  {
+   "tag": "SECTION",
+   "id": "anexo-a",
+   "cls": "cap cap--anexo cap--plegable",
+   "sel": "#anexo-a",
+   "h": 114,
+   "top": 41206
+  },
+  {
+   "tag": "HEADER",
+   "id": "",
+   "cls": "cap-tit entra",
+   "sel": "div.pl-int>div.cap-grid>aside.cap-lado>div.lado-pin>header.cap-tit.entra",
+   "h": 0,
+   "top": 0
+  },
+  {
+   "tag": "SECTION",
+   "id": "anexo-b",
+   "cls": "cap cap--anexo cap--plegable",
+   "sel": "#anexo-b",
+   "h": 114,
+   "top": 41320
+  },
+  {
+   "tag": "HEADER",
+   "id": "",
+   "cls": "cap-tit entra",
+   "sel": "div.pl-int>div.cap-grid>aside.cap-lado>div.lado-pin>header.cap-tit.entra",
+   "h": 0,
+   "top": 0
+  },
+  {
+   "tag": "HEADER",
+   "id": "",
+   "cls": "",
+   "sel": "#b1>header",
+   "h": 81,
+   "top": 42767
+  },
+  {
+   "tag": "HEADER",
+   "id": "",
+   "cls": "",
+   "sel": "#b2>header",
+   "h": 81,
+   "top": 44693
+  },
+  {
+   "tag": "HEADER",
+   "id": "",
+   "cls": "",
+   "sel": "#b3>header",
+   "h": 81,
+   "top": 46775
+  },
+  {
+   "tag": "HEADER",
+   "id": "",
+   "cls": "",
+   "sel": "#b4>header",
+   "h": 81,
+   "top": 49066
+  },
+  {
+   "tag": "HEADER",
+   "id": "",
+   "cls": "",
+   "sel": "#b5>header",
+   "h": 81,
+   "top": 51567
+  },
+  {
+   "tag": "HEADER",
+   "id": "",
+   "cls": "",
+   "sel": "#b6>header",
+   "h": 81,
+   "top": 54227
+  },
+  {
+   "tag": "HEADER",
+   "id": "",
+   "cls": "",
+   "sel": "#b7>header",
+   "h": 81,
+   "top": 57042
+  },
+  {
+   "tag": "SECTION",
+   "id": "anexo-c",
+   "cls": "cap cap--anexo cap--plegable",
+   "sel": "#anexo-c",
+   "h": 114,
+   "top": 41433
+  },
+  {
+   "tag": "HEADER",
+   "id": "",
+   "cls": "cap-tit entra",
+   "sel": "div.pl-int>div.cap-grid>aside.cap-lado>div.lado-pin>header.cap-tit.entra",
+   "h": 0,
+   "top": 0
+  },
+  {
+   "tag": "SECTION",
+   "id": "glosario-de-siglas",
+   "cls": "cap cap--apendice cap--plegable",
+   "sel": "#glosario-de-siglas",
+   "h": 114,
+   "top": 41547
+  },
+  {
+   "tag": "HEADER",
+   "id": "",
+   "cls": "cap-tit entra",
+   "sel": "div.pl-int>div.cap-grid>aside.cap-lado>div.lado-pin>header.cap-tit.entra",
+   "h": 0,
+   "top": 0
+  },
+  {
+   "tag": "SECTION",
+   "id": "referencias",
+   "cls": "cap cap--apendice cap--plegable",
+   "sel": "#referencias",
+   "h": 115,
+   "top": 41661
+  },
+  {
+   "tag": "HEADER",
+   "id": "",
+   "cls": "cap-tit entra",
+   "sel": "div.pl-int>div.cap-grid>aside.cap-lado>div.lado-pin>header.cap-tit.entra",
+   "h": 0,
+   "top": 0
+  },
+  {
+   "tag": "FOOTER",
+   "id": "",
+   "cls": "pie",
+   "sel": "html.js>body.js>footer.pie",
+   "h": 87,
+   "top": 41775
+  }
+ ]
+}

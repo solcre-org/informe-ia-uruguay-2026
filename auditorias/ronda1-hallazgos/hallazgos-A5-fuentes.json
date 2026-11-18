@@ -1,0 +1,710 @@
+{
+ "archivo": "/root/auditoria-informe-ia/diseno/hallazgos-A5-fuentes.md",
+ "conteo": {
+  "total_hallazgos": 67,
+  "por_severidad": {
+   "alta": 7,
+   "media": 22,
+   "baja": 22,
+   "info": 16
+  },
+  "filas_anexoA_evaluadas": 54,
+  "filas_anexoA_por_veredicto": {
+   "CONFIRMADO": 17,
+   "CONFIRMADO — CITA IMPRECISA": 2,
+   "PARCIAL": 6,
+   "NO VERIFICABLE HOY": 1,
+   "NO LOCALIZADA": 16,
+   "DÉBIL": 1,
+   "CIRCULAR": 3,
+   "CONTRADICHO": 1,
+   "CONFIRMADO (CIRCULAR)": 2,
+   "HONESTO — SIN CAMBIO": 3,
+   "NO LOCALIZADA (BIEN DECLARADO)": 1,
+   "SUB-VALIDADO": 1
+  },
+  "referencias_pdf": 71,
+  "referencias_con_url": 29,
+  "referencias_sin_url": 42,
+  "atribuciones_data_source": 76,
+  "data_source_con_url": 0,
+  "urls_probadas": 30,
+  "urls_200": 23,
+  "urls_403_waf": 6,
+  "urls_tls_roto": 1,
+  "resueltas_de_la_auditoria_previa": 8,
+  "filas_no_localizadas": 17
+ },
+ "hallazgos": [
+  {
+   "id": "A-01",
+   "afirmacion": "ILIA 2025: Uruguay 3° regional, 62,32 pts (Chile 70,56 / Brasil 67,39)",
+   "fuente": "PDF oficial ILIA 2025 (CENIA/CEPAL)",
+   "estado_declarado": "CONFIRMADO",
+   "veredicto": "CONFIRMADO",
+   "prueba": "ilia2025.txt L671-673: «70,56 / 70 67,39 / 62,32» (tabla de puntajes totales). El propio PDF dice que evalúa 19 países (L644), por lo que el 3° se sigue del orden Chile>Brasil>Uruguay.",
+   "severidad": "info",
+   "correccion_propuesta": "Sin cambios. Nota: es una sola fuente (el índice), no «dos fuentes independientes»."
+  },
+  {
+   "id": "A-02",
+   "afirmacion": "Gobernanza de IA: 69,43 → 77,67",
+   "fuente": "PDF ILIA 2025, Gráfico 78 (p.157)",
+   "estado_declarado": "CONFIRMADO",
+   "veredicto": "CONFIRMADO — CITA IMPRECISA",
+   "prueba": "Valores OK: ilia2024.txt L16523 «Puntaje Gobernanza 35,19 69,43»; ilia2025.txt L10292 «80 77,67 77,55 76,01 74,36». Pero el índice del PDF dice «Gráfico 78 ... 156» (ilia2025.txt L234): la página es 156, no 157.",
+   "severidad": "baja",
+   "correccion_propuesta": "Cambiar «p.157» por «p.156» en Anexo A y en el data-source de la web."
+  },
+  {
+   "id": "A-03",
+   "afirmacion": "Infraestructura: 65,27 → 70,46; pierde el 1° regional (Brasil 71,43)",
+   "fuente": "PDF ILIA 2024 y 2025",
+   "estado_declarado": "CONFIRMADO",
+   "veredicto": "CONFIRMADO",
+   "prueba": "ilia2024.txt L1402: «de Uruguay (65,27), Chile (67,19) y Brasil»; ilia2025.txt L1281: «Brasil (71,43), Uruguay (70,46)» y L1748 «Brasil (71,43), Uruguay (70,46), Chile (63,81)».",
+   "severidad": "info",
+   "correccion_propuesta": "Sin cambios."
+  },
+  {
+   "id": "A-04",
+   "afirmacion": "Talento humano: 62,11 → 58,86",
+   "fuente": "PDF ILIA 2025 (p.81)",
+   "estado_declarado": "CONFIRMADO",
+   "veredicto": "CONFIRMADO — CITA IMPRECISA",
+   "prueba": "Valores OK: ilia2024.txt L1407 «Chile (74,30), Uruguay (62,11)»; ilia2025.txt L1611 gráfico «Uruguay 70,46 / 61,88 / 58,86». El gráfico está en la p.80 (marcador de página en L1649), no 81.",
+   "severidad": "baja",
+   "correccion_propuesta": "Corregir a «p.80»."
+  },
+  {
+   "id": "A-05",
+   "afirmacion": "GIRAI: Uruguay 22° (56,99); 1ª ed. 2024: 19° (44,09)",
+   "fuente": "PDF oficial GIRAI 2026 (p.81); arXiv 2607.14782",
+   "estado_declarado": "CONFIRMADO",
+   "veredicto": "PARCIAL",
+   "prueba": "22°/56,99 verificado en el PDF: girai.txt L3637 «22 Uruguay Central 56.99 50.6 61.66 49.95 64.32 70.29 53.58 20.43 83.9», con pie de página «GIRAI 2ND EDITION REPORT · 81». El 19°/44,09 de la 1ª edición NO está en ese PDF (no hay ninguna mención a 2024) y global-index.ai solo publica la edición 2026: NO LOCALIZADA.",
+   "severidad": "media",
+   "correccion_propuesta": "O quitar la comparación 2024, o citar el informe GIRAI 2024 con su propia ficha/URL."
+  },
+  {
+   "id": "A-06",
+   "afirmacion": "GARI 2025: Uruguay 55° global, 58,47 pts, 3° LATAM; 2024: 62,21/puesto 47",
+   "fuente": "PDF oficial GARI 2025 (Oxford Insights)",
+   "estado_declarado": "CONFIRMADO",
+   "veredicto": "CONFIRMADO",
+   "prueba": "El dataset embebido en la página oficial da «\"name\":\"Uruguay\" ... \"total\":58.47, \"governance\":84.5, \"public_sector_adoption\":83.22, \"development_diffusion\":31.19» y el texto «Uruguay ranks 55nd (with a score of 58.47)». Cálculo sobre los 195 registros: 1 BR 69,55 / 2 CL 59,30 / 3 UY 58,47 (AR 58,25). Los valores de la edición 2024 (62,21/47) no son verificables hoy: el sitio solo publica la edición vigente.",
+   "severidad": "baja",
+   "correccion_propuesta": "Añadir URL con el dataset o la tabla de 2025; quitar o fechar la comparación 2024."
+  },
+  {
+   "id": "A-07",
+   "afirmacion": "Estrategia Nacional de IA 2024-2030 aprobada 21-nov-2024 por el Comité Estratégico (no por ley)",
+   "fuente": "(AGESIC, 2024); gub.uy",
+   "estado_declarado": "CONFIRMADO",
+   "veredicto": "CONFIRMADO",
+   "prueba": "gub.uy (AGESIC), publicado 22/11/2024: «Durante la sesión del 21 de noviembre de 2024, el Comité Estratégico del Sector Público para la Inteligencia Artificial y Datos aprobó la nueva Estrategia», «de acuerdo con lo establecido en el artículo 74 de la Ley N° 20.212».",
+   "severidad": "baja",
+   "correccion_propuesta": "Añadir la URL de la publicación AGESIC (hoy la referencia no tiene enlace)."
+  },
+  {
+   "id": "A-08",
+   "afirmacion": "Uruguay, primer país de América Latina en firmar el Convenio Marco del Consejo de Europa (sep-2025)",
+   "fuente": "coe.int + AGESIC + El Observador + MercoPress",
+   "estado_declarado": "VERIFICADO 26-AGO",
+   "veredicto": "NO VERIFICABLE HOY",
+   "prueba": "coe.int devuelve 403 Cloudflare tanto por curl como en navegador real («Sorry, you have been blocked», Ray a5c765583859d140) y r.jina.ai recibe CAPTCHA. La existencia de la firma está corroborada por la referencia MercoPress, pero el orden «primer país de LatAm» no se pudo leer en la fuente primaria.",
+   "severidad": "media",
+   "correccion_propuesta": "Citar la ficha del Tratado 225 del COE (lista de firmas) con fecha de consulta, o rebajar a «uno de los primeros»."
+  },
+  {
+   "id": "A-09",
+   "afirmacion": "Decreto 276/2025: sandboxes regulatorios",
+   "fuente": "3/5 fuentes (Poder Ejecutivo, 2025)",
+   "estado_declarado": "CONFIRMADO",
+   "veredicto": "CONFIRMADO",
+   "prueba": "IMPO, Decreto N° 276/025: «Promulgación: 02/12/2025», «REGLAMENTACION DE LOS ARTS. 74 Y 75 DE LA LEY 20.212, RELATIVOS A LA PROMOCION DE PROYECTOS INNOVADORES ... INTELIGENCIA ARTIFICIAL», con «entornos controlados de prueba».",
+   "severidad": "baja",
+   "correccion_propuesta": "Sustituir «3/5 fuentes» por la URL de IMPO; una fuente primaria basta."
+  },
+  {
+   "id": "A-10",
+   "afirmacion": "Renuncia de Mordecki (dic-2025); Zubillaga asume abr-2026",
+   "fuente": "Resolución Presidencia S/N/025",
+   "estado_declarado": "CONFIRMADO",
+   "veredicto": "NO LOCALIZADA",
+   "prueba": "La referencia no tiene URL ni número de resolución identificable («S/N/025» no es un identificador buscable) y no se localizó el acto en gub.uy. No es falsa: es inverificable tal como está citada.",
+   "severidad": "media",
+   "correccion_propuesta": "Citar la resolución con número y enlace (IMPO o gub.uy) y la fecha de asunción de Zubillaga."
+  },
+  {
+   "id": "A-11",
+   "afirmacion": "Sin ley marco de IA en la agenda legislativa (nov-2026)",
+   "fuente": "Presidencia/Uruguay Innova (2026)",
+   "estado_declarado": "CONFIRMADO",
+   "veredicto": "DÉBIL",
+   "prueba": "Es una afirmación negativa sostenida en una fuente de prensa institucional sin URL ni fecha exacta. El propio informe la etiqueta «2 de 5 relevamientos», lo que sugiere que la evidencia es un chequeo interno, no una publicación.",
+   "severidad": "media",
+   "correccion_propuesta": "Citar el listado de proyectos del Parlamento (parlamento.gub.uy) con fecha de corte, o declarar «no se localizó proyecto en el buscador parlamentario al DD-MM-2026»."
+  },
+  {
+   "id": "A-12",
+   "afirmacion": "CENDIA: préstamo BID US$ 30M (UR-L1208); partida inicial US$ 10M",
+   "fuente": "BID (iadb.org) + Presidencia",
+   "estado_declarado": "CONFIRMADO",
+   "veredicto": "PARCIAL",
+   "prueba": "iadb.org/es/proyecto/UR-L1208 (leído vía r.jina.ai por bloqueo Cloudflare): «Fecha de aprobación Noviembre 12, 2025», «Costo Total USD 36,611,000.00», «Financiamiento de Contrapartida del País USD 6,611,000.00», «Cantidad USD 30,000,000.00», operación 6074/OC-UR. Los US$ 10M de «partida inicial» NO figuran en la ficha del proyecto.",
+   "severidad": "media",
+   "correccion_propuesta": "Mantener los US$ 30M con la URL; mover los US$ 10M a «primer tramo» citando la propuesta de préstamo (CCLIP) o el Anexo C."
+  },
+  {
+   "id": "A-13",
+   "afirmacion": "CENDIA: designación oficial de Garagorry y Di Martino (jul-2026)",
+   "fuente": "El Observador + Búsqueda (El Observador, 2026a; El Observador, 2026b)",
+   "estado_declarado": "VALIDADO 2ª RONDA",
+   "veredicto": "CIRCULAR",
+   "prueba": "Las dos referencias que respaldan la fila son del MISMO medio: «El Observador. (2026a) ... 15 de julio de 2026» y «El Observador. (2026b) ... 7 de agosto de 2026». No hay una segunda fuente independiente: la fila no cumple su propio criterio. El hecho sí está corroborado por gub.uy (7-sep-2026), que nombra a Garagorry como director ejecutivo y a Di Martino como director científico.",
+   "severidad": "alta",
+   "correccion_propuesta": "Reemplazar la segunda fuente por gub.uy/Uruguay Innova o por el acto de designación, y corregir la cita (hoy atribuye a «Búsqueda» lo que es otra nota de El Observador)."
+  },
+  {
+   "id": "A-14",
+   "afirmacion": "Consejo Empresarial por la Ética de la IA (UNESCO + AGESIC, may-2026)",
+   "fuente": "UNESCO + AGESIC (UNESCO, 2026; AGESIC, 2026)",
+   "estado_declarado": "VALIDADO 2ª RONDA",
+   "veredicto": "CONFIRMADO",
+   "prueba": "gub.uy/Presidencia, cobertura 24/05/2026 (actualizada 23/05/2026): «[Unesco] presentó, en la Torre Ejecutiva, el Consejo Empresarial por la Ética de la Inteligencia Artificial, capítulo Uruguay».",
+   "severidad": "baja",
+   "correccion_propuesta": "Sustituir la URL raíz de UNESCO por la nota concreta y añadir la de gub.uy."
+  },
+  {
+   "id": "A-15",
+   "afirmacion": "Zapia: US$ 19,3M acumulados",
+   "fuente": "Forbes Uruguay + Prosus (Forbes Uruguay, 2026c)",
+   "estado_declarado": "CONFIRMADO",
+   "veredicto": "NO LOCALIZADA",
+   "prueba": "La referencia citada (Forbes Uruguay, 2026c) es «Zapia captó US$ 7 millones ...» (2-mar-2026): documenta una ronda de 7M, no un acumulado de 19,3M. No hay en el informe ninguna fuente que sume 19,3M.",
+   "severidad": "media",
+   "correccion_propuesta": "Publicar el desglose ronda por ronda (7M + rondas previas) o citar el comunicado que declare el acumulado."
+  },
+  {
+   "id": "A-16",
+   "afirmacion": "Zapia: >7 millones de usuarios y desembarco en Europa",
+   "fuente": "Prosus + El País (Prosus, 2026)",
+   "estado_declarado": "VALIDADO 2ª RONDA",
+   "veredicto": "NO LOCALIZADA",
+   "prueba": "Prosus (9-jun-2026) figura sin URL; El País sin URL ni fecha. No se pudo abrir ninguna de las dos.",
+   "severidad": "baja",
+   "correccion_propuesta": "Añadir URL y fecha de ambas piezas."
+  },
+  {
+   "id": "A-17",
+   "afirmacion": "Zapia vs Meta por WhatsApp: acciones legales y fallos favorables",
+   "fuente": "El Observador + Montevideo Portal (El Observador, 2025)",
+   "estado_declarado": "VALIDADO 2ª RONDA",
+   "veredicto": "NO LOCALIZADA",
+   "prueba": "El Observador (2025) «La startup uruguaya Zapia presenta acciones legales contra Meta. Diciembre 2025» no tiene URL; Montevideo Portal tampoco. El data-source de la web añade un dato que la referencia no respalda: «medidas cautelares AGCM Italia (dic-2025) y CADE Brasil (mar-2026)» atribuidas a una sola nota de El Observador.",
+   "severidad": "media",
+   "correccion_propuesta": "Citar los expedientes/actos de AGCM y CADE (son públicos) en lugar de una nota de prensa."
+  },
+  {
+   "id": "A-18",
+   "afirmacion": "Strike: Serie A US$ 13,5M (FinTech Collective, mar-2025)",
+   "fuente": "Startups Latam + Contxto",
+   "estado_declarado": "CONFIRMADO",
+   "veredicto": "NO LOCALIZADA",
+   "prueba": "Ninguna de las dos referencias tiene URL ni fecha exacta (la fila dice mar-2025). No verificable tal como está citada.",
+   "severidad": "media",
+   "correccion_propuesta": "Añadir URLs y fecha; si no existen, bajar a «una fuente»."
+  },
+  {
+   "id": "A-19",
+   "afirmacion": "Infinia: Serie A US$ 13,5M (Bain Capital + Variant, con Y Combinator)",
+   "fuente": "The SaaS News + El Observador",
+   "estado_declarado": "VALIDADO 2ª RONDA",
+   "veredicto": "NO LOCALIZADA",
+   "prueba": "Ambas referencias sin URL. Además el data-source de la web fecha la operación en «Jul 2026» mientras la fila no da fecha.",
+   "severidad": "baja",
+   "correccion_propuesta": "Añadir URL y fecha."
+  },
+  {
+   "id": "A-20",
+   "afirmacion": "Tryolabs: adquirida por Qubika (12-ago-2026); Descoins chief AI officer",
+   "fuente": "Tryolabs Newsroom + El Observador + El País",
+   "estado_declarado": "VALIDADO 2ª RONDA",
+   "veredicto": "PARCIAL",
+   "prueba": "La adquisición está corroborada por dos notas de El Observador con URL propia (2026c) y por el comunicado de Qubika (qubika.com/press, sin URL completa). El cargo «chief AI officer» no aparece en la fuente: Qubika dice que Descoins «asume el liderazgo de la estrategia de IA» (E-9 de la auditoría previa).",
+   "severidad": "baja",
+   "correccion_propuesta": "Usar la fórmula de la fuente; citar el comunicado con su URL."
+  },
+  {
+   "id": "A-21",
+   "afirmacion": "hiSofi: US$ 1M para hub regional de IA (ago-2026)",
+   "fuente": "Startups Latam + Espacio Tech (Startups Latam, 2026)",
+   "estado_declarado": "VALIDADO 2ª RONDA",
+   "veredicto": "NO LOCALIZADA",
+   "prueba": "Ninguna de las dos referencias tiene URL; la entrada de Referencias es un título sin enlace.",
+   "severidad": "baja",
+   "correccion_propuesta": "Añadir URL."
+  },
+  {
+   "id": "A-22",
+   "afirmacion": "Arkimedes: US$ 2M pre-seed (Newtopia VC, may-2026)",
+   "fuente": "Dealroom + Forbes UY + El País (Dealroom et al., 2026)",
+   "estado_declarado": "VALIDADO 2ª RONDA",
+   "veredicto": "NO LOCALIZADA",
+   "prueba": "La entrada agrupa tres medios en una sola cita sin URL ni fecha por medio; Dealroom no publica una ficha abierta verificable.",
+   "severidad": "baja",
+   "correccion_propuesta": "Citar Dealroom con enlace a la ficha y separar las dos notas de prensa."
+  },
+  {
+   "id": "A-23",
+   "afirmacion": "dLocal: US$ 1.094M de ingresos 2025 (+47% interanual)",
+   "fuente": "Earnings 4Q25 (PDF oficial)",
+   "estado_declarado": "CONFIRMADO",
+   "veredicto": "CONFIRMADO",
+   "prueba": "dlocal-4q25.txt L423: «Total Revenue 337.9 100% 204.5 100% 1,093.6 100% 746.0 100%»; L542: «Revenue ... 1,093.6 746.0 47%».",
+   "severidad": "info",
+   "correccion_propuesta": "Sin cambios."
+  },
+  {
+   "id": "A-24",
+   "afirmacion": "Urucap: >US$ 43M acumulados 2025-2026",
+   "fuente": "El Observador + Ámbito (El Observador, 2026d)",
+   "estado_declarado": "CONFIRMADO",
+   "veredicto": "CONTRADICHO",
+   "prueba": "La fuente citada se titula «Más de US$ 23 millones destinados a startups: lo que invirtieron en lo que va del año los socios de Urucap» (El Observador, indexada; cuerpo con muro de pago). El propio Anexo B.5 admite «desglose discrepante entre El Observador y Ámbito». Un CONFIRMADO cuyo titular dice 23M no se sostiene.",
+   "severidad": "alta",
+   "correccion_propuesta": "Bajar a PARCIALMENTE CONFIRMADO y publicar el rango: 23M publicados por El Observador vs 43M acumulados, con qué incluye cada cifra."
+  },
+  {
+   "id": "A-25",
+   "afirmacion": "Google: data center en Canelones ~US$ 850M; AAP jun-2024; obras casi terminadas (jul-2026)",
+   "fuente": "ambiente.gub.uy + prensa",
+   "estado_declarado": "CONFIRMADO",
+   "veredicto": "NO LOCALIZADA",
+   "prueba": "No se pudo abrir la resolución de ambiente.gub.uy ni una nota que fije la AAP en jun-2024. Los US$ 850M sí están corroborados por el anuncio de Google/Infobae (ago-2024). El dato de los 64 MW de UTE que acompaña la web tampoco tiene fuente citada.",
+   "severidad": "media",
+   "correccion_propuesta": "Citar la resolución de AAP con número y enlace (DINACEA/ambiente.gub.uy) y la nota de UTE para los 64 MW."
+  },
+  {
+   "id": "A-26",
+   "afirmacion": "Vecinos de Canelones: recurso contra la autorización ambiental de Google",
+   "fuente": "La Mañana + Economía Sustentable (La Mañana, 2026)",
+   "estado_declarado": "VALIDADO 2ª RONDA",
+   "veredicto": "NO LOCALIZADA",
+   "prueba": "Ambas referencias sin URL ni fecha exacta (jul-2026).",
+   "severidad": "baja",
+   "correccion_propuesta": "Añadir URL."
+  },
+  {
+   "id": "A-27",
+   "afirmacion": "Antel: data center de IA en Canelones por US$ 70M (11-ago-2026)",
+   "fuente": "Subrayado + MPP + En Perspectiva (Subrayado, 2026)",
+   "estado_declarado": "VALIDADO 2ª RONDA",
+   "veredicto": "CONFIRMADO",
+   "prueba": "La fuente primaria (Presidencia, 11-ago-2026) dice «Antel invertirá 70 millones de dólares»; verificado en la auditoría previa (E-3). El problema no es la fila: es que la web publica «Antel US$ 78M» en 3.7 y en el pasaje B.5 sin ninguna fuente que lo respalde.",
+   "severidad": "alta",
+   "correccion_propuesta": "Unificar en 70M en la web; el 78M no tiene fuente en todo el inventario."
+  },
+  {
+   "id": "A-28",
+   "afirmacion": "77% cree que la IA es peligrosa sin regulación (Factum)",
+   "fuente": "El Observador + PDF Factum (Factum, 2025a)",
+   "estado_declarado": "CONFIRMADO",
+   "veredicto": "CONFIRMADO (CIRCULAR)",
+   "prueba": "El valor está en la fuente primaria: factum-ia.txt L351 «77%» y L328 «8 de cada 10 personas»; 900 casos (L32). Pero la «segunda fuente» (El Observador) reproduce ese mismo estudio: no son independientes.",
+   "severidad": "media",
+   "correccion_propuesta": "Dejar CONFIRMADO por fuente primaria y cambiar el criterio: «CONFIRMADO = fuente primaria disponible»."
+  },
+  {
+   "id": "A-29",
+   "afirmacion": "69,6% apoya regulación por ley (Nómade); 41,8% usa IA generativa (CEPE/UTDT)",
+   "fuente": "Montevideo Portal; Búsqueda",
+   "estado_declarado": "CONFIRMADO",
+   "veredicto": "PARCIAL",
+   "prueba": "41,8% verificado en el PDF primario de CEPE/UTDT/Fundar (repositorio.utdt.edu, Documento de Políticas Públicas N° 37): «El 41.8% de las personas encuestadas declaran usar IA para fines personales» — es uso PERSONAL, no «usa IA generativa» en general. El 69,6% de Nómade no se localizó (ni montevideo.com.uy ni Búsqueda ofrecen la ficha; la encuestadora no publica el informe). La fila mezcla dos encuestas distintas bajo un solo CONFIRMADO.",
+   "severidad": "media",
+   "correccion_propuesta": "Separar en dos filas; precisar «41,8% usa IA generativa para fines personales»; para Nómade citar la ficha técnica o bajar el estado."
+  },
+  {
+   "id": "A-30",
+   "afirmacion": "Deepfakes: ~4.000 anuncios ene-jul 2026; 38× intraperíodo (33→1.244/mes)",
+   "fuente": "(Revelum, 2026)",
+   "estado_declarado": "CONFIRMADO",
+   "veredicto": "CONFIRMADO (CIRCULAR)",
+   "prueba": "revelum.ai: «casi 4.000 anuncios fraudulentos dirigidos a Uruguay entre enero y julio de 2026, con datos hasta el 22 de julio» y «el volumen mensual pasó de 33 anuncios en enero a 1.244 en junio» (1.244/33 = 37,7 ≈ 38×). Es un CONFIRMADO con UNA sola fuente, y esa fuente es la empresa que vende detección: la cobertura de El Observador deriva del mismo informe.",
+   "severidad": "media",
+   "correccion_propuesta": "Declarar «fuente única (informe de la empresa Revelum)»; si se quiere CONFIRMADO, pedir el dataset o una segunda medición independiente."
+  },
+  {
+   "id": "A-31",
+   "afirmacion": "UdelaR (FCS): 20% uso frecuente de IA generativa; brecha 41% vs 4%",
+   "fuente": "FCS-UdelaR (UdelaR-FCS, 2026)",
+   "estado_declarado": "CONFIRMADO",
+   "veredicto": "NO LOCALIZADA",
+   "prueba": "La referencia no tiene URL, ni título del informe, ni fecha, ni autores; dice solo «Encuesta sobre uso de IA generativa en el trabajo. Financiada por ANII». No se localizó la publicación. El data-source de la web la etiqueta «1 de 5 relevamientos», es decir, un relevamiento propio.",
+   "severidad": "alta",
+   "correccion_propuesta": "Publicar el informe o el resumen con URL y ficha técnica; mientras tanto, marcarla NO VERIFICABLE como se hizo con Cuesta Duarte."
+  },
+  {
+   "id": "A-32",
+   "afirmacion": "ASSE: teleultrasonografía con 156 nodos, meta 200 en 2026",
+   "fuente": "Presidencia (gub.uy)",
+   "estado_declarado": "CONFIRMADO",
+   "veredicto": "PARCIAL",
+   "prueba": "asse.com.uy: «ASSE cuenta con 156 nodos de telemedicina distribuidos en todo el territorio nacional, y el objetivo para este año es alcanzar los 200» — son nodos de TELEMEDICINA. En la misma página: «Hoy la red de teleultrasonografía cuenta con tres nodos: dos fijos ... y un nodo móvil». Atribuir los 156 a teleultrasonografía multiplica por 52 la red real.",
+   "severidad": "alta",
+   "correccion_propuesta": "«Red de telemedicina de ASSE: 156 nodos (meta 200 en 2026); la red de teleultrasonografía tiene 3 nodos»."
+  },
+  {
+   "id": "A-33",
+   "afirmacion": "LATU/Latitud/URUPOV: identificación satelital de soja; el 97% es meta declarada, no resultado medido",
+   "fuente": "LATU + Latitud + URUPOV, convenio 5-sep-2025",
+   "estado_declarado": "CONFIRMADO",
+   "veredicto": "CONFIRMADO",
+   "prueba": "latu.org.uy: «un algoritmo ... que sea capaz de detectar con una precisión del 97% la presencia de soja en los campos uruguayos». El informe hace bien en declararlo objetivo y no resultado.",
+   "severidad": "info",
+   "correccion_propuesta": "Sin cambios; añadir URL del convenio."
+  },
+  {
+   "id": "A-34",
+   "afirmacion": "Horizon AI: seed de US$ 3,5M con NXTP Ventures",
+   "fuente": "DPL News + Startups Latam + Funds Society + El Observador + Forbes + Entorno VC",
+   "estado_declarado": "VERIFICADO 27-AGO",
+   "veredicto": "NO LOCALIZADA",
+   "prueba": "Las seis fuentes se listan sin URL ni fecha; no se pudo abrir ninguna.",
+   "severidad": "baja",
+   "correccion_propuesta": "Añadir al menos dos URLs."
+  },
+  {
+   "id": "A-35",
+   "afirmacion": "Foliume: US$ 1M (908.525 €) liderada por Pitchdrive e Íope Ventures",
+   "fuente": "Startups Latam + Forbes + El Observador + elreferente.es + foliume.com",
+   "estado_declarado": "VERIFICADO 27-AGO",
+   "veredicto": "NO LOCALIZADA",
+   "prueba": "Cinco fuentes sin URL ni fecha.",
+   "severidad": "baja",
+   "correccion_propuesta": "Añadir URLs."
+  },
+  {
+   "id": "A-36",
+   "afirmacion": "Tryolabs se asocia con Google Cloud para adopción de IA empresarial (22-abr-2026)",
+   "fuente": "Tryolabs Newsroom",
+   "estado_declarado": "CONFIRMADO",
+   "veredicto": "NO LOCALIZADA",
+   "prueba": "«Tryolabs Newsroom, comunicado ... 22-abr-2026» sin URL. Es una fuente corporativa única para un anuncio que también debería estar en Google Cloud.",
+   "severidad": "baja",
+   "correccion_propuesta": "Enlazar el comunicado y, si existe, el post de Google Cloud."
+  },
+  {
+   "id": "A-37",
+   "afirmacion": "Alan Descoins (Tryolabs) en la lista TIME100 AI 2025",
+   "fuente": "TIME (time.com, ficha oficial) + Tryolabs Newsroom",
+   "estado_declarado": "VERIFICADO 27-AGO",
+   "veredicto": "NO LOCALIZADA",
+   "prueba": "Sin URL: la ficha de TIME no se enlaza.",
+   "severidad": "baja",
+   "correccion_propuesta": "Enlazar la ficha de time.com."
+  },
+  {
+   "id": "A-38",
+   "afirmacion": "Uruguay traspasa la presidencia del Grupo de Trabajo Regional de Ética de la IA (3ª Cumbre, Santo Domingo)",
+   "fuente": "UNESCO confirma la Tercera Cumbre; el traspaso no se localizó",
+   "estado_declarado": "PARCIALMENTE CONFIRMADO",
+   "veredicto": "HONESTO — SIN CAMBIO",
+   "prueba": "El estado es correcto y el data-source lo explica. Buena práctica: mantener.",
+   "severidad": "info",
+   "correccion_propuesta": "Sin cambios; si se consigue el acta de la cumbre, subir el estado."
+  },
+  {
+   "id": "A-39",
+   "afirmacion": "Ceibal: 25% de adolescentes usa IA para estudiar (12% en 2024); ~60% la usa para algo",
+   "fuente": "Ceibal (2025), datos preliminares difundidos por El Observador",
+   "estado_declarado": "PARCIALMENTE CONFIRMADO",
+   "veredicto": "NO LOCALIZADA (BIEN DECLARADO)",
+   "prueba": "La fila declara «una sola fuente pública» y no tiene URL. La nota de El Observador está indexada pero con muro de pago; no se pudo leer el 12→25% ni el ~60%.",
+   "severidad": "baja",
+   "correccion_propuesta": "Añadir la URL de la nota y la fecha de campo del relevamiento Ceibal."
+  },
+  {
+   "id": "A-40",
+   "afirmacion": "Factum: 18-34 años, 64% declara usar IA (88% con ejemplos); 63% uso diario",
+   "fuente": "Factum, Monitor Social IA (campo ago-2025, 900 casos)",
+   "estado_declarado": "VERIFICADO 27-AGO",
+   "veredicto": "CONFIRMADO",
+   "prueba": "factum-ia.txt L96: «aún más (64%→88%, +24 pp)»; L125: «el uso diario llega a 63%»; L32: «900 casos en todo el país».",
+   "severidad": "info",
+   "correccion_propuesta": "Sin cambios."
+  },
+  {
+   "id": "A-41",
+   "afirmacion": "Facultad de Psicología (Udelar): «excelente» pasa de 11,9% (2024) a 48,3% (2025)",
+   "fuente": "El Observador + Búsqueda + Infobae + psico.edu.uy",
+   "estado_declarado": "VERIFICADO 27-AGO",
+   "veredicto": "NO LOCALIZADA",
+   "prueba": "Ninguna de las cuatro referencias tiene URL. Los porcentajes no aparecen en ninguna fuente abierta que haya podido leer.",
+   "severidad": "media",
+   "correccion_propuesta": "Enlazar la resolución/comunicado de psico.edu.uy, que es el documento que contiene los porcentajes."
+  },
+  {
+   "id": "A-42",
+   "afirmacion": "Uruguay podría alojar 2 o 3 data centers más; instalaciones de 200-400 MW serían presión considerable",
+   "fuente": "Bruno Gili en Búsqueda + Prensa Mercosur + Ámbito",
+   "estado_declarado": "VERIFICADO 27-AGO",
+   "veredicto": "CIRCULAR",
+   "prueba": "Las tres «fuentes» son tres coberturas de declaraciones del MISMO consultor (Bruno Gili) en la misma entrevista de Búsqueda (n5411507); Prensa Mercosur y Ámbito la reproducen. Contar tres no equivale a tres fuentes independientes.",
+   "severidad": "media",
+   "correccion_propuesta": "Citar «Gili, B., entrevista en Búsqueda, 9-ago-2026» como fuente única y bajar el estado."
+  },
+  {
+   "id": "A-43",
+   "afirmacion": "Generación privada: ~2.000 MW (~40% del total), más de US$ 4.000M invertidos",
+   "fuente": "Prensa Mercosur + Ámbito",
+   "estado_declarado": "VERIFICADO 27-AGO",
+   "veredicto": "CIRCULAR",
+   "prueba": "Mismo patrón: dos coberturas de la misma entrevista (n6248171 de Ámbito y su reelaboración en Prensa Mercosur). El respaldo primario sería UTE/URSEA/MIEM, que no se cita.",
+   "severidad": "media",
+   "correccion_propuesta": "Citar el dato de generación privada a la fuente regulatoria (URSEA/MIEM) o declarar fuente única."
+  },
+  {
+   "id": "A-44",
+   "afirmacion": "Plan de generación de 1,6 GW y transmisión en 500 kV (jul-2026)",
+   "fuente": "BNamericas (29-jul-2026)",
+   "estado_declarado": "PARCIALMENTE CONFIRMADO",
+   "veredicto": "HONESTO — SIN CAMBIO",
+   "prueba": "El estado y la nota («cuerpo del artículo tras muro de pago») son correctos.",
+   "severidad": "info",
+   "correccion_propuesta": "Sin cambios."
+  },
+  {
+   "id": "A-45",
+   "afirmacion": "Instituto Cuesta Duarte: 600.000 empleos; 26% a 38% de puestos expuestos",
+   "fuente": "Una sola fuente secundaria (Medios Públicos)",
+   "estado_declarado": "NO VERIFICABLE",
+   "veredicto": "HONESTO — SIN CAMBIO",
+   "prueba": "Bien manejado y excluido del cuerpo (M-5 de la auditoría previa). Ejemplo a replicar.",
+   "severidad": "info",
+   "correccion_propuesta": "Sin cambios."
+  },
+  {
+   "id": "A-46",
+   "afirmacion": "ILIA 2026: Uruguay 3° regional, 67,0 pts (Chile 71,4 / Brasil 68,4)",
+   "fuente": "CENIA (20-oct-2026) + Bloomberg Línea + la diaria",
+   "estado_declarado": "VERIFICADO NOV-2026",
+   "veredicto": "CONFIRMADO",
+   "prueba": "ilia2026.txt L773-776: «Chile 71,4 ... Brasil 68,4 ... Uruguay 67,0»; L536: «amplía su cobertura a 20 países».",
+   "severidad": "info",
+   "correccion_propuesta": "Sin cambios."
+  },
+  {
+   "id": "A-47",
+   "afirmacion": "ILIA 2026: lidera la adopción empresarial en los tres tamaños; ~50% de las grandes (regional 27,6%)",
+   "fuente": "Prensa Latina + la diaria",
+   "estado_declarado": "VERIFICADO NOV-2026",
+   "veredicto": "CONFIRMADO",
+   "prueba": "ilia2026.txt L6104-6105: «La tasa de adopción promedio entre las grandes empresas de la región es de 27,6%. El país con una mayor adopción en este tramo es Uruguay ... (49,8%)»; L549: «En promedio, el 27,6%». Medianas: Uruguay 23% vs Chile 19,5% (L6110 ss.).",
+   "severidad": "info",
+   "correccion_propuesta": "Sin cambios."
+  },
+  {
+   "id": "A-48",
+   "afirmacion": "ILIA 2026: gobernanza 79,4; infraestructura 67,5; avance de tres posiciones en I+D+A",
+   "fuente": "la diaria (20-oct-2026); una sola fuente",
+   "estado_declarado": "PARCIALMENTE CONFIRMADO",
+   "veredicto": "SUB-VALIDADO",
+   "prueba": "Los tres puntajes están en el PDF primario del ILIA 2026: L776 «Uruguay 67,0 61,0 65,1 79,4» y L1650 «Brasil (72,2), Uruguay (67,5) y Chile (64,5)». No hace falta la diaria: la fila puede subir a CONFIRMADO.",
+   "severidad": "baja",
+   "correccion_propuesta": "Subir a CONFIRMADO citando CENIA/CEPAL (2026), PDF LC/TS.2026/97."
+  },
+  {
+   "id": "A-49",
+   "afirmacion": "Lanzamiento del Instituto Vidart (CENDIA), 7-sep-2026; líneas visión, lenguaje, IA y sociedad, seguridad y explicabilidad",
+   "fuente": "Uruguay Innova + Presidencia + El Observador",
+   "estado_declarado": "VERIFICADO NOV-2026",
+   "veredicto": "CONFIRMADO",
+   "prueba": "gub.uy 07/09/2026: «Se llevó a cabo el lanzamiento del Instituto Vidart ... iniciativa conjunta de Uruguay Innova (U+I), la SENCI y Agesic con apoyo de ANII»; «líneas de investigación en áreas clave como Visión, Lenguaje, IA y Sociedad, y Seguridad y Explicabilidad».",
+   "severidad": "info",
+   "correccion_propuesta": "Sin cambios."
+  },
+  {
+   "id": "A-50",
+   "afirmacion": "Instituto Vidart: tres llamados para investigadores (oct-2026)",
+   "fuente": "El Observador; bases en el portal de ANII",
+   "estado_declarado": "PARCIALMENTE CONFIRMADO",
+   "veredicto": "PARCIAL",
+   "prueba": "Solo una nota de prensa con URL (n6059090) y la remisión a ANII sin enlace a la convocatoria. El estado declarado es correcto.",
+   "severidad": "baja",
+   "correccion_propuesta": "Enlazar las tres convocatorias en anii.org.uy."
+  },
+  {
+   "id": "A-51",
+   "afirmacion": "Solaria: US$ 5.700M en centros de datos y planta solar; construcción desde 2027",
+   "fuente": "Infobae (14-oct-2026) + MercoPress (16-oct-2026)",
+   "estado_declarado": "VERIFICADO NOV-2026",
+   "veredicto": "CONFIRMADO",
+   "prueba": "infobae.com (200): «Uruguay anunció una inversión de 5.700 millones de dólares en centros de datos»; en.mercopress.com (200): «Uruguay signs a US$ 5.7 billion data centre investment with Spain's Solaria».",
+   "severidad": "info",
+   "correccion_propuesta": "Sin cambios."
+  },
+  {
+   "id": "A-52",
+   "afirmacion": "Ley de deepfakes sexuales: aprobada en Diputados, de nuevo en comisión del Senado (nov-2026)",
+   "fuente": "Búsqueda (2-nov-2026) + Montevideo Portal",
+   "estado_declarado": "VERIFICADO NOV-2026",
+   "veredicto": "CONFIRMADO",
+   "prueba": "busqueda.com.uy (200) devuelve la nota del 2-nov-2026 sobre el reclamo de Gurméndez; el título y la fecha coinciden con lo citado.",
+   "severidad": "info",
+   "correccion_propuesta": "Sin cambios; añadir el número de expediente parlamentario."
+  },
+  {
+   "id": "A-53",
+   "afirmacion": "Memorando España–Uruguay en digitalización, IA y conectividad (4-nov-2026)",
+   "fuente": "Ministerio para la Transformación Digital de España + DPL News",
+   "estado_declarado": "VERIFICADO NOV-2026",
+   "veredicto": "CONFIRMADO",
+   "prueba": "digital.gob.es (200) y dplnews.com/?p=336045 (200, canónica /espana-uruguay-cooperacion-digital/).",
+   "severidad": "info",
+   "correccion_propuesta": "Sin cambios."
+  },
+  {
+   "id": "A-54",
+   "afirmacion": "Roma AI: ronda de US$ 1,2M liderada por Invexor (Chile), ago-2026",
+   "fuente": "El Observador + Forbes Uruguay",
+   "estado_declarado": "VERIFICADO NOV-2026",
+   "veredicto": "CONFIRMADO",
+   "prueba": "Ambas URLs devuelven 200 y los slugs coinciden («roma-ai-cerro-una-ronda-inversion-us-12-millones-n6055438»; «roma-ai-...-cerro-ronda-us-12-m-comprometio-duplicar-facturacion-n96588»).",
+   "severidad": "info",
+   "correccion_propuesta": "Sin cambios."
+  },
+  {
+   "id": "REF-01",
+   "afirmacion": "La web «incluye las fuentes de cada dato» (cierre del PDF) y publica 76 atribuciones data-source",
+   "fuente": "index.html (página publicada)",
+   "estado_declarado": "—",
+   "veredicto": "INCUMPLIDO",
+   "prueba": "De los 76 atributos data-source, 0 contienen una URL. La página entera tiene 5 enlaces externos: solcre.tech (x2), el DOI de Umpiérrez et al., la nota de lanzamiento del Instituto Vidart y la nota de los tres llamados. Ningún dato cuantitativo es clicable a su fuente.",
+   "severidad": "alta",
+   "correccion_propuesta": "Convertir cada data-source en una cita con enlace (o al menos las 20 afirmaciones centrales). Sin eso, la promesa de verificabilidad del PDF no se cumple."
+  },
+  {
+   "id": "REF-02",
+   "afirmacion": "Sección Referencias del PDF: 71 entradas",
+   "fuente": "Referencias, informe.txt L2314-2472",
+   "estado_declarado": "—",
+   "veredicto": "INCOMPLETO",
+   "prueba": "71 entradas; 29 con URL (41%) y 42 sin ninguna (59%). De las 29, 7 apuntan solo a la portada de un dominio (global-index.ai, publications.iadb.org, indicelatam.cl, factum.uy, council.science, minciencia.gob.cl, unesco.org). Quedan 22 enlaces profundos para 71 referencias.",
+   "severidad": "media",
+   "correccion_propuesta": "Añadir URL estable (o DOI/identificador) a las 42 entradas sin enlace; sustituir las 7 portadas por la página del documento."
+  },
+  {
+   "id": "REF-03",
+   "afirmacion": "Referencias sin autor, fecha o título identificable",
+   "fuente": "varias",
+   "estado_declarado": "—",
+   "veredicto": "DEFICIENTE",
+   "prueba": "Casos: «Advice/CUTI (2026). Monitor Laboral TI» (sin autoría ni URL); «La Mañana y Economía Sustentable (2026)» (dos medios fundidos, sin autor ni URL); «Gili, B. (2026). Declaraciones ... en Búsqueda y Prensa Mercosur» (testimonio, sin pieza concreta); «UdelaR-FCS (2026)» (sin título del informe, autores ni fecha); «Cifra (2026)» (sin URL y sin uso visible en el cuerpo); «Dealroom, Forbes Uruguay y El País (2026)» (tres fuentes en una cita).",
+   "severidad": "media",
+   "correccion_propuesta": "Una entrada por pieza, con autor, fecha completa, medio y URL."
+  },
+  {
+   "id": "REF-04",
+   "afirmacion": "Autocitas: Solcre (2025), Solcre (2026a) y Solcre (2026b) como fuente de afirmaciones centrales",
+   "fuente": "Solcre (2025; 2026a; 2026b)",
+   "estado_declarado": "—",
+   "veredicto": "INAPROPIADO",
+   "prueba": "«Solcre (2026a). Informe Académico Unificado julio 2026. Síntesis de 5 relevamientos asistidos por IA» es un documento interno sin URL que el propio informe usa como respaldo; los data-source «1 de 5 relevamientos» / «5 de 5 relevamientos» remiten a ese material no publicado (14 atribuciones).",
+   "severidad": "media",
+   "correccion_propuesta": "Sustituir la autocita por los 5 relevamientos en sí (con ficha técnica) o retirar la atribución."
+  },
+  {
+   "id": "REF-05",
+   "afirmacion": "Criterio «CONFIRMADO = al menos dos fuentes independientes» (Anexo A)",
+   "fuente": "Definición del Anexo A",
+   "estado_declarado": "—",
+   "veredicto": "INCUMPLIDO",
+   "prueba": "En 6 de 54 filas las dos fuentes no son independientes: A-13 (dos notas del mismo medio, El Observador), A-28 (Factum + la cobertura de Factum), A-30 (Revelum + la cobertura del informe de Revelum), A-42 y A-43 (tres coberturas de la misma entrevista a Bruno Gili), A-39 (una sola fuente, aunque declarada).",
+   "severidad": "alta",
+   "correccion_propuesta": "Renombrar el criterio: «CONFIRMADO = existe fuente primaria»; «CORROBORADO = dos fuentes de origen distinto». Reclasificar las 6 filas."
+  },
+  {
+   "id": "REF-06",
+   "afirmacion": "Ceibal (2026): URL citada para «tres de cada cuatro docentes»",
+   "fuente": "https://ceibal.edu.uy/institucional/articulos/tres-de-cada-cuatro-docentes-.../",
+   "estado_declarado": "—",
+   "veredicto": "MUERTA",
+   "prueba": "La URL devuelve la página 404 del propio sitio («No podemos encontrar la página que buscas») en navegador real; por curl devuelve 403 del WAF. El contenido existe: la diaria (12-may-2026) titula «Tres de cada cuatro docentes uruguayos usan IA ... Encuesta Nacional Docente 2025» y Ceibal publicó la gacetilla en documentos.ceibal.edu.uy (2026/05).",
+   "severidad": "media",
+   "correccion_propuesta": "Reemplazar por la gacetilla (documentos.ceibal.edu.uy/portal/2026/05/Gacetilla-Informes-uso-de-IA-en-educacion.pdf) o por la URL viva del artículo."
+  },
+  {
+   "id": "REF-07",
+   "afirmacion": "ClusterUY (cluster.uy) como fuente de «2.240 CPU / 100.352 GPU / 602 TFlops»",
+   "fuente": "https://cluster.uy/",
+   "estado_declarado": "—",
+   "veredicto": "DEGRADADA",
+   "prueba": "El certificado no envía la cadena intermedia: «openssl s_client ... Verify return code: 21 (unable to verify the first certificate)», y curl falla con «SSL certificate problem: unable to get local issuer certificate» (HTTP 000). Con -k responde 200 y el texto confirma «2240 núcleos de cómputo CPU ... 100.352 núcleos de cómputo GPU ... 602 TFLOPS».",
+   "severidad": "media",
+   "correccion_propuesta": "Citar con http:// o con la ficha académica; avisar al operador. Y precisar en el data-source que son núcleos de GPU, no GPU (el texto visible ya lo hace bien)."
+  },
+  {
+   "id": "REF-08",
+   "afirmacion": "GARI 2025 «circula en dos versiones» (dic-2025: 52°/56,77/26,86 vs ene-2026: 55°/58,47/31,19)",
+   "fuente": "Nota del Anexo A + Oxford Insights (2025)",
+   "estado_declarado": "—",
+   "veredicto": "NO VERIFICABLE HOY",
+   "prueba": "La versión vigente está confirmada (58,47 / 55° / gobernanza 84,50 / adopción pública 83,22 / desarrollo y difusión 31,19). La versión de diciembre no se pudo leer: el sitio solo publica la actual y archive.org devuelve 429 desde este host. Evidencia indirecta de que el archivo se reemplazó: el PDF enlazado pesaba «pdf / 10 MB» en la captura del 21-dic-2025 y hoy declara «pdf / 8 MB».",
+   "severidad": "media",
+   "correccion_propuesta": "Citar la versión con fecha y URL de descarga, y guardar copia (o DOI) de cada versión; si no hay copia, quitar los números de diciembre."
+  },
+  {
+   "id": "REF-09",
+   "afirmacion": "«1 de 5 relevamientos», «3/5 fuentes», «✅ Validado 31-jul-2026» visibles en la página",
+   "fuente": "data-source de la web",
+   "estado_declarado": "—",
+   "veredicto": "FUGA INTERNA",
+   "prueba": "14 atribuciones usan la fórmula «N de 5 relevamientos» y 8 llevan «✅»; el lector no sabe qué son esos 5 relevamientos ni quién valida. Es jerga de control interno expuesta en la versión pública.",
+   "severidad": "baja",
+   "correccion_propuesta": "Traducir a lenguaje de fuente: «Encuesta propia (Solcre, jul-2026), n=...» o eliminarlo."
+  },
+  {
+   "id": "REF-10",
+   "afirmacion": "Orden y consistencia de la lista de Referencias",
+   "fuente": "Referencias",
+   "estado_declarado": "—",
+   "veredicto": "DEFECTO DE FORMA",
+   "prueba": "BNamericas aparece entre Jung & Katz y La Mañana (fuera de orden alfabético); El Observador (2026e) y (2026f), Forbes Uruguay (2026d), Infobae, la diaria, MercoPress, el Ministerio español, Prensa Latina y Uruguay Innova están en un segundo bloque tras Oxford Insights; Oxford Insights se repite como entrada de página 55.",
+   "severidad": "baja",
+   "correccion_propuesta": "Reordenar alfabéticamente y unificar el criterio de fecha (hoy convive «2026a» con «(2026, 14 de octubre)»)."
+  },
+  {
+   "id": "REF-11",
+   "afirmacion": "«Solo el 6% de los CEOs reporta ingresos por IA (30% global)» y «22,5% de la población» en la misma serie",
+   "fuente": "PwC Uruguay (2026) + PwC (2026) + Microsoft (2025)",
+   "estado_declarado": "—",
+   "veredicto": "CONFUSO",
+   "prueba": "Verificado: PwC Uruguay dice «solo 6% de los CEO locales reporta mayores ingresos derivados del uso de la IA ... un 19% sí indica disminución de costos»; el global lo describe como «cerca de un tercio» (30% es redondeo aceptable). Pero 22,5% mide población que usó IA generativa y 6% mide CEOs que atribuyen ingresos a la IA: son magnitudes distintas puestas en la misma lista de «siete cifras».",
+   "severidad": "media",
+   "correccion_propuesta": "Rotular cada cifra con su universo («población» / «CEOs») y evitar la serie única."
+  },
+  {
+   "id": "REF-12",
+   "afirmacion": "Microsoft AI for Good Lab: US$ 800.000/año",
+   "fuente": "Forbes Uruguay (2026a) + «validado»",
+   "estado_declarado": "—",
+   "veredicto": "DÉBIL",
+   "prueba": "Forbes Uruguay (2026a) no tiene URL ni fecha exacta («Marzo 2026»); el dato solo aparece en el data-source («✅ Validado: Forbes Uruguay confirma US$ 800K/año») y en el Anexo B («US$ 400K del gobierno + US$ 400K en cómputo»). No se pudo abrir la nota.",
+   "severidad": "baja",
+   "correccion_propuesta": "Enlazar la nota y declarar el desglose 400K+400K en el cuerpo, no solo en el anexo."
+  },
+  {
+   "id": "REF-13",
+   "afirmacion": "URLs que hoy devuelven 403 por WAF (no son enlaces muertos)",
+   "fuente": "varias",
+   "estado_declarado": "—",
+   "veredicto": "NO VERIFICABLE DESDE ESTE HOST",
+   "prueba": "cepal.org, coe.int, publications.iadb.org, ceibal.edu.uy (artículo), council.science y pubs.aeaweb.org responden 403 a curl y a Chrome real; iadb.org y coe.int bloquean por Cloudflare («Sorry, you have been blocked»). No se computan como referencias caídas.",
+   "severidad": "info",
+   "correccion_propuesta": "Ninguna acción; se verificaron por vías alternativas (r.jina.ai para el BID, PDF local para CEPAL)."
+  }
+ ]
+}
