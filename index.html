@@ -560,6 +560,10 @@ tbody tr:hover{background:rgba(255,102,20,.04)}
   box-shadow:0 12px 34px rgba(39,37,37,.28);border-left:3px solid var(--naranja-vivo)}
 [data-source]:hover::after,[data-source]:focus::after{opacity:1;transform:translateX(-50%) translateY(0)}
 .hs [data-source]::after{bottom:auto;top:calc(100% + 10px)}
+/* tablas: el tooltip va DEBAJO de la celda y alineado a su izquierda,
+   para no tapar el título de la tabla (antes aparecía arriba y lo enmascaraba) */
+.table-wrap [data-source]::after{top:calc(100% + 8px);bottom:auto;left:0;transform:translateY(6px);max-width:min(300px,78vw)}
+.table-wrap [data-source]:hover::after,.table-wrap [data-source]:focus::after{transform:translateY(0)}
 
 /* referencias y glosario */
 .refs{font-size:13.5px;color:var(--tinta-2);line-height:1.7;columns:2 380px;column-gap:44px}

@@ -38,3 +38,10 @@ que encontró la segunda auditoría (3 agentes, 50 hallazgos, corroborados uno p
 - **Solaria**: «multiplica por seis» → **«casi siete»** (5.700/850 = 6,7).
 - **Gobernanza**: «la única dimensión que mejora» → **«la que más mejora (+8,24); la infraestructura también sube (+5,19)»**.
 - **BID**: se aclara que **el detalle de la ampliación no está publicado** (el desglose suma 4.200, no 5.000).
+
+## 2026-11-18 · Tooltips de las tablas
+
+El tooltip de fuente de las celdas aparecía **arriba** del dato y en la primera fila tapaba el título
+de la tabla («Tabla 2. Rondas de inversión verificadas…»). En `.table-wrap` ahora se abre **debajo** de
+la celda, alineado a su izquierda y con ancho máximo 300 px, así que el título queda libre y el globo
+no se sale por el borde. Verificado en el navegador con hover real sobre la primera y la última celda.
