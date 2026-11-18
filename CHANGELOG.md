@@ -18,3 +18,23 @@
 - Psicología: «las notas se dispararon» → **proporción de «excelente» 11,9% → 48,3%**.
 - Centros de datos: el «entran dos o tres más» pasa a **estimación de Bruno Gili**.
 - Menores: «multiplica por seis» → «casi siete»; «(PIII)» fuera; «seis análisis» → siete; «primer sector» → único; ANII como socio implementador en todas las menciones; contador del Anexo A desglosado (Confirmado 23 · Validado 2ª ronda 10); +192% con su año; refrigeración «sin consumo de agua».
+
+## 2026-11-18 · Ronda 2 de correcciones (residuos y contradicciones)
+
+18 reemplazos que cierran lo que la ronda 1 había dejado a medias, más las contradicciones
+que encontró la segunda auditoría (3 agentes, 50 hallazgos, corroborados uno por uno):
+
+- **Anexo A, ficha de infraestructura**: «pierde el 1° regional» → **2° en ambas ediciones** (2024 Chile 67,19; 2025 Brasil 71,43). El cuerpo ya lo decía; la ficha no.
+- **Convenio del Consejo de Europa**: «suscribió obligaciones internacionales» → **firmó el convenio; sin ratificación no hay obligación exigible** (2 lugares, incluida la Tensión 2 y el calco «legislación doméstica» → «nacional»).
+- **Figura 1**: se elimina la justificación falsa «la última con desglose oficial» — el ILIA 2026 sí publica el desglose; lo que cambió es que pasó a tres dimensiones.
+- **I+D**: «estancamiento» → **«una I+D que no superó el 0,71% del PIB de 2023»** (el último dato disponible).
+- **«Cascada de conversión»** → **tres mediciones de poblaciones distintas**, no una tasa de conversión (contradecía el aviso del cuerpo).
+- **Adopción empresarial**: «cerca de la mitad la usa» → **«la usaría, según la estimación del ILIA»** (no hay estadísticas oficiales; el propio informe lo estima).
+- **Frase rota** «subió de 65,27 a 70,46 ; en 2025 Brasil…» → reescrita con paréntesis y «mientras que».
+- **Anexo B.5**: el nivel 1 seguía en ~US$ 800K/año → **~US$ 400K de inversión pública**.
+- **Rondas**: «US$ 57,6M» y «~US$ 11,3M» → **US$ 56,3M y US$ 10,0M** (la tabla publica metaBIX en ~1M).
+- **I+D regional**: 0,56% → **0,31% del PIB (ILIA 2026)**.
+- **Generación privada**: «40% de la generación nacional» → **«de la potencia instalada»** (MW no son GWh), en el texto y en el data-source.
+- **Solaria**: «multiplica por seis» → **«casi siete»** (5.700/850 = 6,7).
+- **Gobernanza**: «la única dimensión que mejora» → **«la que más mejora (+8,24); la infraestructura también sube (+5,19)»**.
+- **BID**: se aclara que **el detalle de la ampliación no está publicado** (el desglose suma 4.200, no 5.000).
