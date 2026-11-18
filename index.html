@@ -2101,9 +2101,19 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
   /* copiar la dirección de contacto (los enlaces mailto no siempre funcionan dentro de un artefacto) */
   $$('.copiar').forEach(b => b.addEventListener('click', () => {
     const txt = b.dataset.copiar, original = b.innerHTML;
-    const hecho = () => { b.classList.add('ok'); b.textContent = '¡Copiado!'; setTimeout(() => { b.innerHTML = original; b.classList.remove('ok'); }, 1600); };
+    const restaurar = () => setTimeout(() => { b.innerHTML = original; b.classList.remove('ok'); }, 1800);
+    const hecho = () => { b.classList.add('ok'); b.textContent = '¡Copiado!'; restaurar(); };
+    /* si el navegador bloquea el portapapeles, se selecciona el texto y se avisa qué hacer */
+    const aviso = () => { b.classList.add('ok'); b.textContent = 'Copiá con ⌘C / Ctrl+C'; restaurar(); };
     const elegir = () => { const r = document.createRange(); r.selectNodeContents(b); const s = getSelection(); s.removeAllRanges(); s.addRange(r); };
-    if (navigator.clipboard) navigator.clipboard.writeText(txt).then(hecho, elegir); else elegir();
+    /* fallback en dos pasos: si el portapapeles moderno está bloqueado (Safari, sin permiso,
+       contextos embebidos), se intenta el copiado clásico y, si tampoco, se selecciona el texto. */
+    const clasico = () => { try { elegir(); return document.execCommand('copy'); } catch (e) { return false; } };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(txt).then(hecho, () => { if (clasico()) hecho(); else { elegir(); aviso(); } });
+    } else {
+      if (clasico()) hecho(); else { elegir(); aviso(); }
+    }
   }));
 
   /* Descargar PDF: dentro de claude.ai se ofrece con el permiso de descargas; si no está disponible,

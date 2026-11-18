@@ -91,3 +91,18 @@ que posiciona un script:
 
 Verificado en el navegador: sin solapamiento con el elemento **ni con su bloque** en el título de B.1,
 en un párrafo y en una celda de la Tabla 2; scroll horizontal **0**.
+
+## 2026-11-18 · Recorrido de usuario y enlaces
+
+Prueba de la página como la usa un visitante:
+
+- **132 enlaces internos** (anclas): todos con destino existente. **0 rotos.**
+- Archivos internos (favicons, póster, PDF): todos 200.
+- **7 enlaces externos**: doi.org, El Observador, gub.uy y solcre.com/es responden 200; los dos
+  `preconnect` a Google Fonts son de origen, no enlaces navegables.
+- Botón «Leer el informe»: scrollea (0 → 4012 px). Menú de capítulos: abre y cierra.
+  Índice: navega. Rail: 9 ítems, todos con destino. Anexos A/B/C: abren y cierran por separado.
+- Filtros: 33/15/5/1/54. Buscador: filtra y avisa cuando no hay resultados.
+- PDF: 200, `application/pdf`, 6,28 MB, `target=_blank` con `rel=noopener`.
+- **Copiar el correo**: si el navegador bloquea el portapapeles, ahora dice «Copiá con ⌘C / Ctrl+C»
+  en vez de no dar ninguna señal.
