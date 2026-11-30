@@ -1,0 +1,96 @@
+{
+ "cifras_solo_en_web": {
+  "pct": [
+   "21,2%",
+   "24,5%",
+   "49,8%"
+  ],
+  "usd": [
+   "US$ 1,2 M",
+   "US$ 1.093,6M",
+   "US$ 200M",
+   "US$ 3M",
+   "US$ 5.500M",
+   "US$ 746,0M",
+   "US$ 800 mil",
+   "US$ 8M"
+  ]
+ },
+ "cifras_solo_en_pdf": {},
+ "balance_etiquetas": {
+  "div": {
+   "abre": 397,
+   "cierra": 397,
+   "ok": true
+  },
+  "span": {
+   "abre": 724,
+   "cierra": 724,
+   "ok": true
+  },
+  "section": {
+   "abre": 22,
+   "cierra": 22,
+   "ok": true
+  },
+  "article": {
+   "abre": 78,
+   "cierra": 78,
+   "ok": true
+  },
+  "p": {
+   "abre": 334,
+   "cierra": 334,
+   "ok": true
+  },
+  "table": {
+   "abre": 6,
+   "cierra": 6,
+   "ok": true
+  },
+  "tr": {
+   "abre": 41,
+   "cierra": 41,
+   "ok": true
+  },
+  "td": {
+   "abre": 126,
+   "cierra": 126,
+   "ok": true
+  },
+  "script": {
+   "abre": 5,
+   "cierra": 5,
+   "ok": true
+  },
+  "style": {
+   "abre": 1,
+   "cierra": 1,
+   "ok": true
+  },
+  "button": {
+   "abre": 42,
+   "cierra": 42,
+   "ok": true
+  },
+  "details": {
+   "abre": 0,
+   "cierra": 0,
+   "ok": true
+  }
+ },
+ "anclas_rotas": [],
+ "total_anclas": 46,
+ "cambios_de_hoy": {
+  "70 fuentes presente": 1,
+  "71 fuentes ausente": true,
+  "US$ 6.500M x2": 3,
+  "US$ 6.550M ausente": true,
+  "Colombia 56,8 en tooltip": 1,
+  "frase nueva": 1,
+  "frase vieja ausente": true
+ },
+ "referencias_entradas_detectadas": 70,
+ "largo_texto_web": 127145,
+ "largo_texto_pdf": 118177
+}
