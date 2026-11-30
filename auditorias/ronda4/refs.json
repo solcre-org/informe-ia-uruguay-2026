@@ -1,0 +1,424 @@
+[
+ {
+  "n": 1,
+  "text": "Adams, R., Adeleke, F., et al. (2026). Global Index on Responsible AI: 2026 report. arXiv:2607.14782. https://www.global-index.ai/",
+  "urls": [],
+  "url": "https://www.global-index.ai/"
+ },
+ {
+  "n": 2,
+  "text": "Advice/CUTI. (2026). Monitor Laboral TI, primer trimestre 2026.",
+  "urls": [],
+  "url": null
+ },
+ {
+  "n": 3,
+  "text": "AGESIC. (2024). Estrategia Nacional de Inteligencia Artificial 2024-2030. Aprobada por el Comité Estratégico del Sector Público para la IA y Datos (art. 74 de la Ley 20.212/2023), 21 de noviembre de 2024.",
+  "urls": [],
+  "url": null
+ },
+ {
+  "n": 4,
+  "text": "AGESIC. (2026). Uruguay presentó el primer Consejo Empresarial para promover la ética de la IA. 22 de mayo de 2026. gub.uy",
+  "urls": [],
+  "url": null
+ },
+ {
+  "n": 5,
+  "text": "ANII. (2023). Indicadores de inversión en I+D: Uruguay 2023.",
+  "urls": [],
+  "url": null
+ },
+ {
+  "n": 6,
+  "text": "BID. (2026a). Estrategia País Uruguay 2026-2030.",
+  "urls": [],
+  "url": null
+ },
+ {
+  "n": 7,
+  "text": "BID. (2026b). fAIr LAC: Responsible and widespread adoption of AI in Latin America and the Caribbean. https://publications.iadb.org/",
+  "urls": [],
+  "url": "https://publications.iadb.org/"
+ },
+ {
+  "n": 8,
+  "text": "Bloomberg Línea. (2026, 22 de octubre). Los países de América Latina más preparados para la inteligencia artificial, según ranking de Cepal. https://www.bloomberglinea.com/tecnologia/los-paises-de-america-latina-mas-preparados-para-la-inteligencia-artificial-segun-ranking-de-cepal/",
+  "urls": [],
+  "url": "https://www.bloomberglinea.com/tecnologia/los-paises-de-america-latina-mas-preparados-para-la-inteligencia-artificial-segun-ranking-de-cepal/"
+ },
+ {
+  "n": 9,
+  "text": "BNamericas. (2026). Uruguay sets out 1.6GW generation, 500kV transmission plan. 29 de julio de 2026.",
+  "urls": [],
+  "url": null
+ },
+ {
+  "n": 10,
+  "text": "Brynjolfsson, E., Rock, D. y Syverson, C. (2021). The Productivity J-Curve: How Intangibles Complement General Purpose Technologies. American Economic Journal: Macroeconomics, 13(1), 333-372. https://doi.org/10.1257/mac.20180386",
+  "urls": [],
+  "url": "https://doi.org/10.1257/mac.20180386"
+ },
+ {
+  "n": 11,
+  "text": "Búsqueda. (2026, 2 de noviembre). Gurméndez reclama aprobar la ley contra los «deepfakes» sexuales y advierte que pueden ocurrir «hechos graves». https://www.busqueda.com.uy/informacion/gurmendez-reclama-aprobar-la-ley-contra-los-deepfakes-sexuales-y-advierte-que-pueden-ocurrir-hechos-graves-n5418917",
+  "urls": [],
+  "url": "https://www.busqueda.com.uy/informacion/gurmendez-reclama-aprobar-la-ley-contra-los-deepfakes-sexuales-y-advierte-que-pueden-ocurrir-hechos-graves-n5418917"
+ },
+ {
+  "n": 12,
+  "text": "Ceibal. (2025). Relevamiento sobre uso de inteligencia artificial en estudiantes (datos preliminares; más de 6.500 alumnos de 6.º de primaria a bachillerato). Difundido por El Observador, 2025.",
+  "urls": [],
+  "url": null
+ },
+ {
+  "n": 13,
+  "text": "Ceibal. (2026). Tres de cada cuatro docentes en Uruguay ya utilizan inteligencia artificial en sus prácticas educativas. https://ceibal.edu.uy/institucional/articulos/tres-de-cada-cuatro-docentes-en-uruguay-ya-utilizan-inteligencia-artificial-en-sus-practicas-educativas/",
+  "urls": [],
+  "url": "https://ceibal.edu.uy/institucional/articulos/tres-de-cada-cuatro-docentes-en-uruguay-ya-utilizan-inteligencia-artificial-en-sus-practicas-educativas/"
+ },
+ {
+  "n": 14,
+  "text": "CENIA/CEPAL. (2025). Índice Latinoamericano de Inteligencia Artificial (ILIA) 2025. https://indicelatam.cl/",
+  "urls": [],
+  "url": "https://indicelatam.cl/"
+ },
+ {
+  "n": 15,
+  "text": "CENIA/CEPAL. (2026). Índice Latinoamericano de Inteligencia Artificial (ILIA) 2026. Presentado el 20 de octubre de 2026. https://cenia.cl/2026/10/20/ilia-2026-4ta-edicion-revela-que-america-latina-y-el-caribe-se-juegan-su-futuro-en-ia-en-la-colaboracion-regional-para-datos-talento-y-computo/",
+  "urls": [],
+  "url": "https://cenia.cl/2026/10/20/ilia-2026-4ta-edicion-revela-que-america-latina-y-el-caribe-se-juegan-su-futuro-en-ia-en-la-colaboracion-regional-para-datos-talento-y-computo/"
+ },
+ {
+  "n": 16,
+  "text": "CEPE/UTDT/Fundar. (2025). Encuesta sobre uso de IA en Uruguay (panel online, ago-sep 2025). Repositorio UTDT; con apoyo del BID.",
+  "urls": [],
+  "url": null
+ },
+ {
+  "n": 17,
+  "text": "Cifra. (2026). Encuesta de aprobación de la gestión presidencial, agosto 2026.",
+  "urls": [],
+  "url": null
+ },
+ {
+  "n": 18,
+  "text": "Consejo de Europa. (2025). Uruguay firma el Convenio Marco sobre inteligencia artificial y derechos humanos, democracia y Estado de derecho. Septiembre de 2025. https://www.coe.int/es/web/portal/-/uruguay-signs-council-of-europe-s-global-ai-treaty",
+  "urls": [],
+  "url": "https://www.coe.int/es/web/portal/-/uruguay-signs-council-of-europe-s-global-ai-treaty"
+ },
+ {
+  "n": 19,
+  "text": "Dealroom, Forbes Uruguay y El País. (2026). Arkimedes: US$ 2 millones para automatizar el due diligence de private equity con IA. Mayo 2026.",
+  "urls": [],
+  "url": null
+ },
+ {
+  "n": 20,
+  "text": "Deloitte Uruguay. (2026). Estado de la adopción de IA en empresas (The State of AI in the Enterprise). Enero 2026 (Davos).",
+  "urls": [],
+  "url": null
+ },
+ {
+  "n": 21,
+  "text": "DPL News. (2026, noviembre). España y Uruguay acuerdan reforzar la cooperación digital. https://dplnews.com/?p=336045",
+  "urls": [],
+  "url": "https://dplnews.com/?p=336045"
+ },
+ {
+  "n": 22,
+  "text": "El Observador. (2025). La startup uruguaya Zapia presenta acciones legales contra Meta. Diciembre 2025.",
+  "urls": [],
+  "url": null
+ },
+ {
+  "n": 23,
+  "text": "El Observador. (2026a). Gobierno designa autoridades del nuevo Centro Nacional de Inteligencia Artificial. 15 de julio de 2026.",
+  "urls": [],
+  "url": null
+ },
+ {
+  "n": 24,
+  "text": "El Observador. (2026b). El nuevo director del Centro Nacional de IA se reunió con el ecosistema emprendedor. 7 de agosto de 2026.",
+  "urls": [],
+  "url": null
+ },
+ {
+  "n": 25,
+  "text": "El Observador. (2026c). La pionera en IA Tryolabs fue adquirida por la empresa uruguaya Qubika. 12 de agosto de 2026; Tryolabs Newsroom.",
+  "urls": [],
+  "url": null
+ },
+ {
+  "n": 26,
+  "text": "El Observador. (2026d). Más de US$ 23 millones: la cifra que invirtieron en lo que va del año los socios de Urucap en startups uruguayas. 3 de junio de 2026.",
+  "urls": [],
+  "url": null
+ },
+ {
+  "n": 27,
+  "text": "El Observador. (2026e). Empresa uruguaya Roma AI cerró una ronda de inversión por US$ 1,2 millones. Agosto de 2026. https://www.elobservador.com.uy/cafe-y-negocios/empresa-uruguaya-roma-ai-cerro-una-ronda-inversion-us-12-millones-n6055438",
+  "urls": [],
+  "url": "https://www.elobservador.com.uy/cafe-y-negocios/empresa-uruguaya-roma-ai-cerro-una-ronda-inversion-us-12-millones-n6055438"
+ },
+ {
+  "n": 28,
+  "text": "El Observador. (2026f). El nuevo Centro Nacional de Inteligencia Artificial abrió tres llamados para investigadores. Octubre de 2026. https://www.elobservador.com.uy/cafe-y-negocios/el-nuevo-centro-nacional-inteligencia-artificial-abrio-tres-llamados-investigadores-sueldos-183000-los-detalles-n6059090",
+  "urls": [],
+  "url": "https://www.elobservador.com.uy/cafe-y-negocios/el-nuevo-centro-nacional-inteligencia-artificial-abrio-tres-llamados-investigadores-sueldos-183000-los-detalles-n6059090"
+ },
+ {
+  "n": 29,
+  "text": "El Observador, Búsqueda e Infobae. (2025). Docentes de la Facultad de Psicología (Udelar) piden anular parciales por uso masivo de inteligencia artificial. 3 de junio de 2025.",
+  "urls": [],
+  "url": null
+ },
+ {
+  "n": 30,
+  "text": "Factum. (2025a). Encuesta sobre percepción de IA en Uruguay. Septiembre 2025 (campo: agosto 2025).",
+  "urls": [],
+  "url": null
+ },
+ {
+  "n": 31,
+  "text": "Factum. (2025b). Monitor Social: inteligencia artificial. Informe público, campo agosto de 2025, 900 casos. https://factum.uy/",
+  "urls": [],
+  "url": "https://factum.uy/"
+ },
+ {
+  "n": 32,
+  "text": "FMI. (2025). Staff Country Report N° 25/288: Uruguay.",
+  "urls": [],
+  "url": null
+ },
+ {
+  "n": 33,
+  "text": "Forbes Uruguay. (2026a). El Microsoft AI for Good Lab en el LATU. Marzo 2026.",
+  "urls": [],
+  "url": null
+ },
+ {
+  "n": 34,
+  "text": "Forbes Uruguay. (2026b). Centinel: automatización contable con IA. Abril 2026.",
+  "urls": [],
+  "url": null
+ },
+ {
+  "n": 35,
+  "text": "Forbes Uruguay. (2026c). Zapia captó US$ 7 millones para acelerar el lanzamiento de Zapia Max. 2 de marzo de 2026.",
+  "urls": [],
+  "url": null
+ },
+ {
+  "n": 36,
+  "text": "Forbes Uruguay. (2026d). Roma AI: la startup uruguaya que crea agentes de IA para trabajar con empresas, cerró ronda de US$ 1,2 M. https://www.forbesuruguay.com/negocios/roma-ai-startup-uruguaya-crea-agentes-ia-trabajar-empresas-cerro-ronda-us-12-m-comprometio-duplicar-facturacion-n96588",
+  "urls": [],
+  "url": "https://www.forbesuruguay.com/negocios/roma-ai-startup-uruguaya-crea-agentes-ia-trabajar-empresas-cerro-ronda-us-12-m-comprometio-duplicar-facturacion-n96588"
+ },
+ {
+  "n": 37,
+  "text": "Gili, B. (2026). Declaraciones sobre capacidad energética y data centers, en Búsqueda y Prensa Mercosur. Agosto de 2026.",
+  "urls": [],
+  "url": null
+ },
+ {
+  "n": 38,
+  "text": "Infobae. (2026, 14 de octubre). Uruguay anunció una inversión de 5.700 millones de dólares en centros de datos. https://www.infobae.com/america/america-latina/2026/10/14/uruguay-anuncio-una-inversion-de-5700-millones-de-dolares-en-centros-de-datos/",
+  "urls": [],
+  "url": "https://www.infobae.com/america/america-latina/2026/10/14/uruguay-anuncio-una-inversion-de-5700-millones-de-dolares-en-centros-de-datos/"
+ },
+ {
+  "n": 39,
+  "text": "Instituto Cuesta Duarte. (2025). Impacto de la IA en el empleo en Uruguay. Diciembre 2025.",
+  "urls": [],
+  "url": null
+ },
+ {
+  "n": 40,
+  "text": "International Science Council. (2025). AI paper, case study Uruguay. https://council.science/",
+  "urls": [],
+  "url": "https://council.science/"
+ },
+ {
+  "n": 41,
+  "text": "Jobin, A., Ienca, M. y Vayena, E. (2019). The global landscape of AI ethics guidelines. Nature Machine Intelligence, 1, 389-399. https://doi.org/10.1038/s42256-019-0088-2",
+  "urls": [],
+  "url": "https://doi.org/10.1038/s42256-019-0088-2"
+ },
+ {
+  "n": 42,
+  "text": "Jung, J. y Katz, R. L. (2026). Impacto económico de la inteligencia artificial en América Latina: transformación tecnológica y rezago en materia de inversión y capacidades laborales. CEPAL, LC/TS.2025/37/Rev.2. https://www.cepal.org/es/publicaciones/81909-impacto-economico-la-inteligencia-artificial-america-latina-transformacion",
+  "urls": [],
+  "url": "https://www.cepal.org/es/publicaciones/81909-impacto-economico-la-inteligencia-artificial-america-latina-transformacion"
+ },
+ {
+  "n": 43,
+  "text": "la diaria. (2026, 20 de octubre). Uruguay integra el grupo de países pioneros en IA y lidera la adopción empresarial en la región, según estudio. https://ladiaria.com.uy/futuro/articulo/2026/10/uruguay-integra-el-grupo-de-paises-pioneros-en-ia-y-lidera-la-adopcion-empresarial-en-la-region-segun-estudio/",
+  "urls": [],
+  "url": "https://ladiaria.com.uy/futuro/articulo/2026/10/uruguay-integra-el-grupo-de-paises-pioneros-en-ia-y-lidera-la-adopcion-empresarial-en-la-region-segun-estudio/"
+ },
+ {
+  "n": 44,
+  "text": "La Mañana y Economía Sustentable. (2026). Vecinos de Canelones recurren contra el data center de Google. Julio 2026.",
+  "urls": [],
+  "url": null
+ },
+ {
+  "n": 45,
+  "text": "Maslej, N., et al. (2026). Stanford AI Index Report 2026. Stanford HAI. https://hai.stanford.edu/ai-index/2026-ai-index-report",
+  "urls": [],
+  "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report"
+ },
+ {
+  "n": 46,
+  "text": "MCTI Brasil. (2025). Plano Brasileiro de Inteligência Artificial (PBIA). https://www.gov.br/mcti/",
+  "urls": [],
+  "url": "https://www.gov.br/mcti/"
+ },
+ {
+  "n": 47,
+  "text": "MercoPress. (2026, 16 de octubre). Uruguay signs a US$ 5.7 billion data centre investment with Spain's Solaria. https://en.mercopress.com/2026/10/16/uruguay-signs-a-us-5.7-billion-data-centre-investment-with-spain-s-solaria",
+  "urls": [],
+  "url": "https://en.mercopress.com/2026/10/16/uruguay-signs-a-us-5.7-billion-data-centre-investment-with-spain-s-solaria"
+ },
+ {
+  "n": 48,
+  "text": "Microsoft. (2025). AI Economy Index, segundo semestre 2025.",
+  "urls": [],
+  "url": null
+ },
+ {
+  "n": 49,
+  "text": "Ministerio de Ciencia, Chile. (2025). Política Nacional de Inteligencia Artificial. https://www.minciencia.gob.cl/",
+  "urls": [],
+  "url": "https://www.minciencia.gob.cl/"
+ },
+ {
+  "n": 50,
+  "text": "Ministerio para la Transformación Digital y de la Función Pública. (2026, 4 de noviembre). España y Uruguay acuerdan intensificar la cooperación en digital. https://digital.gob.es/comunicacion/notas-prensa/mtdfp/2026/11/espana-y-uruguay-acuerdan-intensificar-la-cooperacion-en-digital",
+  "urls": [],
+  "url": "https://digital.gob.es/comunicacion/notas-prensa/mtdfp/2026/11/espana-y-uruguay-acuerdan-intensificar-la-cooperacion-en-digital"
+ },
+ {
+  "n": 51,
+  "text": "Nómade. (2025). Encuesta sobre regulación de IA. Agosto 2025.",
+  "urls": [],
+  "url": null
+ },
+ {
+  "n": 52,
+  "text": "Oxford Insights. (2025). Government AI Readiness Index 2025 (versión validada, enero 2026). Uruguay: puesto 55 global, 58,47 pts, 3° LATAM. https://oxfordinsights.com/ai-readiness/government-ai-readiness-index-2025/",
+  "urls": [],
+  "url": "https://oxfordinsights.com/ai-readiness/government-ai-readiness-index-2025/"
+ },
+ {
+  "n": 53,
+  "text": "Poder Ejecutivo, Uruguay. (2025). Decreto 276/2025, sandboxes regulatorios para inteligencia artificial. 2 de diciembre de 2025.",
+  "urls": [],
+  "url": null
+ },
+ {
+  "n": 54,
+  "text": "Prensa Latina. (2026, 21 de octubre). Uruguay destaca por incorporación de IA a nivel empresarial. https://www.prensa-latina.cu/2026/10/21/uruguay-destaca-por-incorporacion-de-ia-a-nivel-empresarial/",
+  "urls": [],
+  "url": "https://www.prensa-latina.cu/2026/10/21/uruguay-destaca-por-incorporacion-de-ia-a-nivel-empresarial/"
+ },
+ {
+  "n": 55,
+  "text": "Prensa Mercosur. (2026). Uruguay: la carrera por los data centers entra en una nueva etapa. 9 de agosto de 2026.",
+  "urls": [],
+  "url": null
+ },
+ {
+  "n": 56,
+  "text": "Prosus. (2026). From apps to agents: why Prosus is betting on Zapia. 9 de junio de 2026.",
+  "urls": [],
+  "url": null
+ },
+ {
+  "n": 57,
+  "text": "PwC. (2025). Global Workforce Hopes and Fears Survey 2025. Noviembre 2025. Encuesta a 49.843 trabajadores de 48 países.",
+  "urls": [],
+  "url": null
+ },
+ {
+  "n": 58,
+  "text": "PwC. (2026). 29th Annual Global CEO Survey. Enero 2026. Encuesta a 4.454 CEOs de 95 países y territorios.",
+  "urls": [],
+  "url": null
+ },
+ {
+  "n": 59,
+  "text": "PwC Uruguay. (2026). Encuesta anual de CEOs. Enero 2026.",
+  "urls": [],
+  "url": null
+ },
+ {
+  "n": 60,
+  "text": "República Argentina. (2025). Política Nacional de Inteligencia Artificial (PENIA). Diciembre 2025. argentina.gob.ar",
+  "urls": [],
+  "url": null
+ },
+ {
+  "n": 61,
+  "text": "Revelum. (2026). Informe de deepfakes publicitarios en Uruguay, enero-julio 2026.",
+  "urls": [],
+  "url": null
+ },
+ {
+  "n": 62,
+  "text": "SGAE, Know Media y Universidad Carlos III de Madrid. (2025). Impacto de la IA generativa en los derechos de autor musicales en España. Septiembre 2025. Republicado por AGADU.",
+  "urls": [],
+  "url": null
+ },
+ {
+  "n": 63,
+  "text": "Solcre. (2025). Inteligencia Artificial en Uruguay: Informe abril 2025. Primera edición.",
+  "urls": [],
+  "url": null
+ },
+ {
+  "n": 64,
+  "text": "Solcre. (2026). El Centro Nacional de Inteligencia Artificial (CENDIA): diseño institucional, gobernanza y expectativas del ecosistema. Análisis del relevamiento CUTI (3 ago 2026). Actualizado a noviembre de 2026 como Anexo C de este informe.",
+  "urls": [
+   "#anexo-c"
+  ],
+  "url": null
+ },
+ {
+  "n": 65,
+  "text": "Startups Latam y Espacio Tech. (2026). hiSofi levanta US$ 1M y vuelve a Uruguay para instalar su hub regional de IA y ciencia de datos. Agosto 2026.",
+  "urls": [],
+  "url": null
+ },
+ {
+  "n": 66,
+  "text": "Subrayado. (2026). Ejecutivo anunció creación de data center de IA en Canelones con inversión de USD 70 millones. 11 de agosto de 2026.",
+  "urls": [],
+  "url": null
+ },
+ {
+  "n": 67,
+  "text": "Umpiérrez, S., Pérez, B. y Cabrera, C. (2025). Uso de inteligencia artificial en estudiantes de enseñanza superior uruguaya. Educación y Educadores, 27(3), e2732. https://doi.org/10.5294/edu.2024.27.3.2",
+  "urls": [],
+  "url": "https://doi.org/10.5294/edu.2024.27.3.2"
+ },
+ {
+  "n": 68,
+  "text": "UNESCO. (2026). Uruguay lanza el primer Consejo Empresarial por la Ética de la IA. Mayo 2026. https://www.unesco.org/",
+  "urls": [],
+  "url": "https://www.unesco.org/"
+ },
+ {
+  "n": 69,
+  "text": "Universidad de la República, Facultad de Ciencias Sociales. (2026). Encuesta sobre uso de IA generativa en el trabajo. Financiada por ANII.",
+  "urls": [],
+  "url": null
+ },
+ {
+  "n": 70,
+  "text": "Uruguay Innova. (2026, 7 de septiembre). Se lanzó el Instituto Vidart, el Centro Nacional de Inteligencia Artificial. https://www.gub.uy/uruguay-innova/noticias/se-lanzo-el-instituto-vidart-el-centro-nacional-de-inteligencia-artificial",
+  "urls": [],
+  "url": "https://www.gub.uy/uruguay-innova/noticias/se-lanzo-el-instituto-vidart-el-centro-nacional-de-inteligencia-artificial"
+ }
+]
