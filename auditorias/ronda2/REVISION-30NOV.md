@@ -95,6 +95,19 @@ inversión anunciada en infraestructura, incluida la generación solar».
 - **p. 30 y 32** la leyenda define «Confirmado = al menos dos fuentes independientes» y hay filas
   CONFIRMADO con una sola (deepfakes, ASSE, dLocal, UdelaR-FCS).
 - **p. 37** «arrastra el total (64,98 → 62,3)»: el resto del informe usa **62,32**.
+- **pp. 15-16** la fila «Educación» de la Tabla 3 dice «Ceibal: pensamiento computacional e IA (96%
+  de escuelas urbanas; 70% de rurales)», pero el texto presenta el caso de los «tres de cada cuatro
+  docentes»: son dos indicadores distintos y las cifras 96/70 no se explican en el cuerpo.
+- **p. 11 y p. 47** «con la Secretaría Nacional de Ciencia (SENCI) y la ANII como socio
+  implementador» — dos sujetos, atributo en singular.
+- **p. 40** «Zapia: seed US$ 7,5M en mar-2025 + extensión US$ 7M» no cierra con los **US$ 19,3M**
+  acumulados que le asignan la Tabla 2 y la Figura 3: falta explicar US$ 4,8M.
+- **p. 50** «El capítulo 4 propone tres señales»: la Tabla 4 tiene siete; las tres del CENDIA son un
+  subconjunto.
+- **p. 47** «en siete meses»: de marzo a septiembre de 2026 son seis.
+- **p. 37** «13/19 países» / «11/19» convive con «20 países» del ILIA 2026 (pp. 4 y 7); la p. 4 aclara
+  que la edición amplió la medición, pero los denominadores distintos quedan sin explicar.
+- **p. 22** el total de deepfakes cubre enero-julio y la serie mensual que lo acompaña termina en junio.
 
 ---
 
@@ -103,11 +116,16 @@ inversión anunciada en infraestructura, incluida la generación solar».
 1. **Cuatro líneas de fuente con dos paréntesis pegados** — pp. 38, 41, 42 y 43:
    `Fuente: (Microsoft, 2025; …)(UdelaR-FCS, 2026)`. Falta el separador entre las dos citas.
 2. **Referencias fuera de orden alfabético** — p. 52: `Solcre. (2026)` está entre `ANII` y `BID`;
-   además `Ceibal. (2026)` va antes que `Ceibal. (2025)`.
-3. **Siglas sin desarrollar en su primera aparición**: CENIA y CEPAL (p. 4, pie de la primera cifra),
+   además `Ceibal. (2026)` va antes que `Ceibal. (2025)` y `BNamericas` aparece después de `Jung`.
+3. **El aparato de fuentes no cierra en las dos direcciones** — siete entradas nunca se citan en el
+   cuerpo (FMI 2025, MCTI Brasil 2025, Ministerio de Ciencia de Chile 2025, República Argentina 2025,
+   Maslej et al. 2026, International Science Council 2025, Búsqueda 2-nov-2026) y cinco fuentes
+   citadas no tienen entrada (CUTI/CPA Ferrere en la p. 39, ClusterUY en la 41, los montos de la
+   p. 46, la transcripción de la reunión con la CUTI en la 47).
+4. **Siglas sin desarrollar en su primera aparición**: CENIA y CEPAL (p. 4, pie de la primera cifra),
    ANII / LATU / BID (pp. 4 y 11), ANEP (p. 26, única aparición en todo el informe), FCS (pp. 9 y 17).
    El glosario de la p. 51 no reemplaza la primera mención.
-4. **Estilo interno inconsistente**: `Udelar` / `UdelaR` (4 apariciones), `sólo` con y sin tilde en la
+5. **Estilo interno inconsistente**: `Udelar` / `UdelaR` (4 apariciones), `sólo` con y sin tilde en la
    misma página 6, «data centers» en la Tabla 1 y «centros de datos» en el cuerpo, y `US$ 850 millones`
    en el texto frente a `US$ 850M` en tablas y recuadros.
 
@@ -124,6 +142,11 @@ inversión anunciada en infraestructura, incluida la generación solar».
 Todo lo demás coincide: mismas 18 secciones en el mismo orden, mismas 5 tablas y 4 figuras, las 54
 filas del Anexo A con su mismo estado de validación, las 70 referencias, el glosario de 16 siglas,
 los 4 cargos del equipo y las 41 fechas.
+
+Además, las notas al pasar el cursor de la web publican tres cifras que el PDF no trae y que cambian
+la magnitud: una **ronda seed posterior de US$ 3M** para metaBIX (la Tabla 2 dice ~1M), **1,2 millones
+de euros** para Centinel (la Tabla 2 dice ~1,5M US$) y **US$ 800 mil anuales** de Forbes para el
+Microsoft AI for Good Lab (la p. 20 dice US$ 400.000). No contradicen el PDF, pero tampoco están en él.
 
 ---
 
