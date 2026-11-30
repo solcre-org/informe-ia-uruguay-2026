@@ -63,15 +63,21 @@ la p. 33 da **67,5** en infraestructura. La consecuencia aparece en la conclusi�
 La única de las tres áreas que el índice propio muestra en retroceso (70,46 → 67,5) es justamente la
 que la frase presenta como avance. **Corrección:** rotular el párrafo de la p. 7 como el tramo
 2024-2025 y, en la p. 28, decir «avances en inversión en infraestructura» o reconocer la caída del
-puntaje.
+puntaje. **Salvedad que hay que citar:** el propio informe advierte en la p. 8 que la edición 2026
+amplió la medición a 126 subindicadores y que las cifras no son directamente comparables. Eso no
+salva la contradicción —si la serie no es comparable, tampoco lo es la suba total de 62,32 a 67,0 que
+el informe presenta como buena noticia—; el arreglo honesto es aplicar la misma vara a las subas y a
+las bajas.
 
 ### 3.2 Los «US$ 6.500M en centros de datos» incluyen US$ 200M de una planta solar · alta
 
 La p. 21 descompone el proyecto de Solaria: US$ 5.500M de centros de datos + US$ 200M de planta solar
 en Florida. La suma con Google (850) da 6.350M en centros de datos; los 6.500 sólo se alcanzan
 contando la planta solar. El rótulo «en centros de datos» aparece cuatro veces (pp. 20, 21, 24 y en la
-matriz de la p. 33). **Corrección:** «más de US$ 6.400M en centros de datos» o «más de US$ 6.500M de
-inversión anunciada en infraestructura, incluida la generación solar».
+matriz de la p. 33). **Corrección:** «más de US$ 6.400M en centros de datos (Google, Solaria y
+Antel)» —850 + 5.500 + 70 = 6.420, y el Antel ya está contado en la p. 20— o «unos US$ 6.350M en
+centros de datos (Google y Solaria)». En la p. 24 hay que reescribir la oración completa, porque ahí
+la suma está escrita de forma explícita.
 
 ---
 
@@ -79,7 +85,7 @@ inversión anunciada en infraestructura, incluida la generación solar».
 
 | # | Pág. | Frase | Problema |
 |---|---|---|---|
-| 1 | 25 | «…sin un criterio público sobre a cambio de qué.» | Frase rota: quedaron pegados dos giros. Última frase del capítulo 3, antes de la caja de síntesis. |
+| 1 | 25 | «…sin un criterio público sobre a cambio de qué.» | Frase torpe: quedaron pegados dos giros. Se entiende, pero suena a error. Última frase del capítulo 3, antes de la caja de síntesis. |
 | 2 | 26 | «A noviembre de 2026, cuatro meses después del cierre de la tabla, ya se ven los primeros movimientos.» | La tabla que se acaba de presentar cierra en **noviembre de 2027**: la referencia temporal es imposible. |
 | 3 | 12 | «En todo el ecosistema, no solo en IA, los socios de Urucap … invirtieron más de US$ 43 millones» | El «total del ecosistema» queda por debajo de los US$ 56M que el párrafo anterior atribuye sólo a IA. Son 43M de los socios de Urucap, no del ecosistema. |
 | 4 | 20 | «En el período se construyó el data center de Google … cuyas obras … estaban prácticamente terminadas» | «Se construyó» afirma obra terminada y la misma oración dice que no lo está. |
@@ -95,18 +101,19 @@ inversión anunciada en infraestructura, incluida la generación solar».
 - **p. 30 y 32** la leyenda define «Confirmado = al menos dos fuentes independientes» y hay filas
   CONFIRMADO con una sola (deepfakes, ASSE, dLocal, UdelaR-FCS).
 - **p. 37** «arrastra el total (64,98 → 62,3)»: el resto del informe usa **62,32**.
-- **pp. 15-16** la fila «Educación» de la Tabla 3 dice «Ceibal: pensamiento computacional e IA (96%
-  de escuelas urbanas; 70% de rurales)», pero el texto presenta el caso de los «tres de cada cuatro
-  docentes»: son dos indicadores distintos y las cifras 96/70 no se explican en el cuerpo.
 - **p. 11 y p. 47** «con la Secretaría Nacional de Ciencia (SENCI) y la ANII como socio
   implementador» — dos sujetos, atributo en singular.
-- **p. 40** «Zapia: seed US$ 7,5M en mar-2025 + extensión US$ 7M» no cierra con los **US$ 19,3M**
-  acumulados que le asignan la Tabla 2 y la Figura 3: falta explicar US$ 4,8M.
+- **p. 40** «Zapia: seed US$ 7,5M en mar-2025 + extensión US$ 7M» frente a los **US$ 19,3M**
+  acumulados de la Tabla 2: la diferencia son ~US$ 5M de la ronda de BrainLogic de **agosto de 2023**,
+  que la p. 13 sí explica. El problema real no es la suma, es que esa ronda de 2023 queda contada
+  dentro de un período que la Tabla 2 titula «2025-2026».
 - **p. 50** «El capítulo 4 propone tres señales»: la Tabla 4 tiene siete; las tres del CENDIA son un
   subconjunto.
-- **p. 47** «en siete meses»: de marzo a septiembre de 2026 son seis.
-- **p. 37** «13/19 países» / «11/19» convive con «20 países» del ILIA 2026 (pp. 4 y 7); la p. 4 aclara
-  que la edición amplió la medición, pero los denominadores distintos quedan sin explicar.
+- **p. 47** «en siete meses»: son seis hasta el lanzamiento y siete si se cuenta hasta los llamados
+  del 1-oct.
+- **pp. 15-16** la fila «Educación» de la Tabla 3 («Ceibal: pensamiento computacional e IA, 96% de
+  escuelas urbanas y 70% de rurales») mide cobertura del programa, no el uso docente que cuenta el
+  texto del 2.4; el dato se explica recién en la p. 25, en el capítulo de la brecha territorial.
 - **p. 22** el total de deepfakes cubre enero-julio y la serie mensual que lo acompaña termina en junio.
 
 ---
@@ -117,6 +124,8 @@ inversión anunciada en infraestructura, incluida la generación solar».
    `Fuente: (Microsoft, 2025; …)(UdelaR-FCS, 2026)`. Falta el separador entre las dos citas.
 2. **Referencias fuera de orden alfabético** — p. 52: `Solcre. (2026)` está entre `ANII` y `BID`;
    además `Ceibal. (2026)` va antes que `Ceibal. (2025)` y `BNamericas` aparece después de `Jung`.
+   No es sólo esa entrada: hay un bloque entero de referencias agregado al final de la lista, fuera
+   de la secuencia.
 3. **El aparato de fuentes no cierra en las dos direcciones** — siete entradas nunca se citan en el
    cuerpo (FMI 2025, MCTI Brasil 2025, Ministerio de Ciencia de Chile 2025, República Argentina 2025,
    Maslej et al. 2026, International Science Council 2025, Búsqueda 2-nov-2026) y cinco fuentes
@@ -125,9 +134,10 @@ inversión anunciada en infraestructura, incluida la generación solar».
 4. **Siglas sin desarrollar en su primera aparición**: CENIA y CEPAL (p. 4, pie de la primera cifra),
    ANII / LATU / BID (pp. 4 y 11), ANEP (p. 26, única aparición en todo el informe), FCS (pp. 9 y 17).
    El glosario de la p. 51 no reemplaza la primera mención.
-5. **Estilo interno inconsistente**: `Udelar` / `UdelaR` (4 apariciones), `sólo` con y sin tilde en la
-   misma página 6, «data centers» en la Tabla 1 y «centros de datos» en el cuerpo, y `US$ 850 millones`
-   en el texto frente a `US$ 850M` en tablas y recuadros.
+5. **Estilo interno inconsistente**: `Udelar` / `UdelaR` —con la salvedad de que 7 de las 9 apariciones
+   de `UdelaR` son la clave de cita `UdelaR-FCS`, así que el texto corrido es más parejo de lo que
+   parece—; `sólo` con y sin tilde en la misma página 6; «data center», que aparece unas 20 veces en el
+   cuerpo y no sólo en la Tabla 1; y `US$ 850 millones` en el texto frente a `US$ 850M` en tablas.
 
 ---
 
@@ -185,3 +195,41 @@ editar esa fuente, regenerar el PDF y volver a publicarlo; después, este repo r
 con su md5 nuevo. Los tres datos de §6 son de la web y se pueden corregir acá.
 
 Mientras tanto, el PDF servido tiene el contenido del 23-nov-2026 y los marcadores arreglados.
+
+---
+
+## 9. Verificación externa de esta revisión (30-nov-2026)
+
+Antonio pasó esta lista a un verificador independiente (artifact «Verificación de los apuntes de
+revisión»). Resultado sobre 24 puntos: **15 se confirman, 6 son correctos con algún dato a ajustar y
+3 son falsos positivos** (C2, C5 y C6 de la numeración original). Lo verificado se aplicó a este
+documento.
+
+**Falsos positivos retirados, comprobados contra el texto del informe:**
+
+| Punto | Por qué se retira |
+|---|---|
+| Zapia: «faltan US$ 4,8M» | Los ~US$ 5M son la ronda de BrainLogic de agosto de 2023, que la p. 13 explica («Zapia incluye la ronda de BrainLogic AI, ~US$ 5M»). 7,5 + 7 + 5 ≈ 19,3. El problema real es otro y quedó registrado: esa ronda de 2023 cae dentro de un período que la Tabla 2 titula «2025-2026». |
+| 19 vs 20 países | Son ediciones distintas del índice: el ILIA 2025 midió 19 países y el 2026 mide 20. La p. 4 ya lo aclara. |
+| Ceibal 96% / 70% | Es la cobertura del programa Pensamiento Computacional e IA y se explica en la p. 25. Se mantiene sólo el desajuste con el texto del 2.4, no la falta de explicación. |
+
+**Correcciones a lo que esta revisión decía mal:**
+
+1. **§3.2 — la cuenta estaba mal.** Google + Solaria dan 6.350, y 6.350 no llega a «más de 6.400».
+   Para llegar a 6.400 hay que sumar Antel (US$ 70M), que el propio informe cuenta en la p. 20:
+   850 + 5.500 + 70 = 6.420.
+2. **§4 — B1 no era una frase rota.** Es torpe y suena a error, pero se entiende.
+3. **§4 — el arreglo de B2 con «julio de 2026» es una inferencia.** Esa fecha no figura en el informe;
+   conviene «al empezar el seguimiento».
+4. **§5 — D2 se quedaba corto:** además de `Solcre`, hay un bloque entero de referencias fuera de la
+   secuencia alfabética.
+5. **§5 — D4 tenía datos imprecisos:** 7 de las 9 apariciones de `UdelaR` son la clave `UdelaR-FCS`, y
+   «data center» aparece unas 20 veces en el cuerpo, no sólo en la Tabla 1.
+6. **§3.1 — faltaba la salvedad metodológica** que el propio informe da en la p. 8 (126 subindicadores,
+   series no comparables).
+
+**Errores del informe que esta revisión no detectó.** El verificador encontró nueve. Dos de peso, que
+ya están incorporados arriba: la mezcla de dimensiones y subdimensiones del ILIA (p. 8) y la ronda de
+Zapia de 2023 contada dentro de «2025-2026». El detalle de los otros siete está en la pestaña
+«Verificación final» del artifact, que no se pudo leer completa desde el servidor; quedan pendientes
+de incorporar a este documento.
