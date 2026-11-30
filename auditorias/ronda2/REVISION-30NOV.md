@@ -233,3 +233,70 @@ ya están incorporados arriba: la mezcla de dimensiones y subdimensiones del ILI
 Zapia de 2023 contada dentro de «2025-2026». El detalle de los otros siete está en la pestaña
 «Verificación final» del artifact, que no se pudo leer completa desde el servidor; quedan pendientes
 de incorporar a este documento.
+
+---
+
+## 10. Segunda pasada: la pestaña «Verificación final» (30-nov-2026)
+
+Antonio pasó el detalle. Son cinco agentes sobre 536 afirmaciones (272 correctas, 36 incorrectas,
+114 imprecisas, 114 sin verificar), 17 correcciones de gravedad alta y 40 medias. **No se aplicó nada
+sin comprobarlo contra la fuente primaria.** Lo que sigue está verificado por mí, con el archivo y la
+línea; lo que no pude comprobar quedó fuera y está listado al final como pendiente.
+
+### 10.1 Verificado contra el PDF oficial del índice
+
+**El ILIA siempre tuvo tres dimensiones, no cuatro.** El informe (p. 8) dice «pasó a tres dimensiones
+en lugar de cuatro, así que no se grafica en la misma serie». Las fuentes lo desmienten:
+
+- `ilia2024.txt`, línea 311: «el ILIA organiza los elementos y variables que inciden en el desarrollo de
+  los ecosistemas de IA en torno a **tres dimensiones: Factores Habilitantes, I+D+A, y Gobernanza**».
+- `ilia2025.txt`, línea 651: «El ILIA se compone de **tres dimensiones**: A) Factores Habilitantes,
+  B) Investigación, Desarrollo y Adopción, y C) Gobernanza».
+
+Y las que el informe trata como dimensiones —infraestructura, talento humano— son **subdimensiones**
+de Factores Habilitantes: el Cuadro 1 del ILIA 2025 se titula «Composición de la dimensión: Factores
+Habilitantes» y agrupa Infraestructura, Datos y Talento Humano. La frase del informe no es un matiz: es
+un dato falso sobre la metodología del índice, en el párrafo que explica cómo leerlo.
+
+**El desglose de 2026 está mal rotulado.** Tabla oficial del ILIA 2026 (`ilia2026.txt`, línea 776):
+
+| | ILIA | Factores habilitantes | I+D+A | Gobernanza |
+|---|---|---|---|---|
+| Uruguay | 67,0 | **61,0** | 65,1 | 79,4 |
+
+El informe publica «gobernanza 79,4; infraestructura 67,5; I+D y adopción 65,1» (pp. 7, 8 y 33). Los
+67,5 son la **subdimensión** Infraestructura (`ilia2026.txt`, línea 1650: «Brasil 72,2, Uruguay 67,5 y
+Chile 64,5»), y falta la dimensión Factores Habilitantes, que es 61,0. El lector que compare con el
+índice no encuentra 67,5 entre las dimensiones.
+
+### 10.2 Verificado contra el propio informe
+
+**Infinia no es una startup de IA.** El texto la cuenta dentro de «nueve rondas de inversión en
+startups uruguayas de IA» (p. 12) y suma sus US$ 13,5M al total de US$ 56M, pero la Tabla 2 del mismo
+informe la describe como «Infraestructura bancaria · Serie A (Bain + Y Combinator, jul 2026)».
+
+**La cita del Anexo B.2 no es literal, y cambia el sentido.** El informe (p. 38) escribe, entre
+comillas y marcado TEXTUAL: «las estrategias nacionales carecen de presupuesto, implementación y
+evaluación, declaraciones sin acción». Lo que dice el ILIA 2025 (`ilia2025.txt`, línea 10114) es:
+
+> «se corre el riesgo de que estos documentos se conviertan en visiones declarativas con escasa
+> vinculación presupuestaria, sin indicadores de impacto ni mecanismos de evaluación»
+
+No es una cita textual —el original plantea un riesgo y habla de los documentos, no de las
+estrategias— y en un anexo que clasifica cada línea como TEXTUAL o INFERIDO, presentarla así daña la
+trazabilidad de todo el apartado.
+
+### 10.3 Corrige una afirmación de esta revisión
+
+**Colombia 56,8 es un dato correcto.** Está en la tabla oficial del ILIA 2026. Lo que falta no es el
+dato sino la fuente en la tarjeta de la web: el tooltip que la respalda lista Chile, Brasil y Uruguay,
+sin Colombia.
+
+### 10.4 Pendiente de verificar (no incorporado)
+
+El verificador señala además, y yo **no pude comprobar** desde acá porque no tengo la fuente a mano:
+las cifras de Advice/CUTI (+192%, +174%, −5,8% de vacantes), la biografía de Matías Di Martino y parte
+de la de Diego Garagorry, el salto del 12% al 25% en estudiantes de Ceibal, las 15 filas marcadas
+«Confirmado» que tendrían una sola fuente, el monto exacto de las rondas una vez sacadas las de fuera
+de período, y las 40 correcciones de gravedad media (M1–M40). No se incorporan hasta verificarlas una
+por una.
