@@ -300,3 +300,34 @@ de la de Diego Garagorry, el salto del 12% al 25% en estudiantes de Ceibal, las 
 «Confirmado» que tendrían una sola fuente, el monto exacto de las rondas una vez sacadas las de fuera
 de período, y las 40 correcciones de gravedad media (M1–M40). No se incorporan hasta verificarlas una
 por una.
+
+---
+
+## 11. Aplicado en la web (30-nov-2026)
+
+Con el OK de Antonio («el informe es nuestro, si están 100 % validados aplicalos»), se aplicaron a
+`index.html` las cuatro correcciones que no obligan a recalcular ninguna otra cifra. Script
+idempotente: `tools/corregir-30nov.py` (falla si los textos viejos sobreviven o si el archivo cambia
+de tamaño fuera de lo esperado).
+
+| Cambio | Antes | Ahora | Respaldo |
+|---|---|---|---|
+| Contador de referencias | «71 fuentes» | «70 fuentes» | la lista tiene 70, las mismas del PDF |
+| Paneles de cifras (2) | «US$ 6.550M» | «US$ 6.500M» | el texto del informe dice 6.500 cinco veces |
+| Tooltip de la tarjeta del ILIA | sin Colombia | «…Uruguay 67,0; Colombia 56,8; 20 países» | tabla oficial del ILIA 2026 |
+| Frase del capítulo 3 | «sobre a cambio de qué» | «sobre qué se gana y a cambio de qué» | frase torpe por dos versiones pegadas |
+
+**Verificado desde afuera:** HTTP 200, `md5 602487c0` idéntico al del repo, los cuatro centinelas
+presentes y los cuatro textos viejos ausentes, los assets (og, PDF, imágenes) responden 200, la página
+renderiza sin errores JS y el texto visible sigue completo (116.561 caracteres). Respaldo del archivo
+anterior en CASE: `index.html.bak-30nov`.
+
+**No aplicado todavía, y por qué:** las correcciones que cambian cifras y obligan a propagarlas
+—el desglose del ILIA (67,5 es subdimensión; la dimensión es Factores Habilitantes 61,0), la exclusión
+de Infinia y de la ronda de 2023 del total de rondas de IA, y el rótulo «en centros de datos» de los
+US$ 6.500M— siguen en verificación con una ronda de siete validadores que corre en paralelo sobre el
+PDF y la web. Se aplican cuando cada reemplazo esté cerrado con su fuente y su propagación completa.
+
+**El PDF no se puede corregir desde acá:** su fuente vive en la PC de trabajo (Windows) y se compone
+con Chrome headless. La web y el PDF ya no son idénticos: la web tiene las cuatro correcciones de
+arriba y el PDF no.
