@@ -1,0 +1,98 @@
+{
+ "anexoA": {
+  "filas_con_estado": 54,
+  "confirmado": 33,
+  "confirmado_con_una_sola_fuente": 9,
+  "detalle": [
+   {
+    "pagina": 31,
+    "linea": "Estrategia Nacional de IA 2024-2030 | CONFIRMADO | (AGESIC, 2024); gub.uy",
+    "fuentes_detectadas": [
+     "Estrategia Nacional de IA 2024-2030 |   | (AGESIC"
+    ]
+   },
+   {
+    "pagina": 31,
+    "linea": "Decreto 276/2025: sandboxes | CONFIRMADO | 3/5 fuentes (Poder Ejecutivo, 2025)",
+    "fuentes_detectadas": [
+     "Decreto 276/2025: sandboxes |   | 3/5 fuentes (Poder Ejecutivo"
+    ]
+   },
+   {
+    "pagina": 31,
+    "linea": "Sin ley marco de IA en la agenda | CONFIRMADO | Presidencia/Uruguay Innova (2026)",
+    "fuentes_detectadas": [
+     "Sin ley marco de IA en la agenda |   | Presidencia/Uruguay Innova (2026)"
+    ]
+   },
+   {
+    "pagina": 32,
+    "linea": "dLocal: US$ 1.094M de ingresos 2025 | CONFIRMADO | Earnings 4Q25 (PDF oficial)",
+    "fuentes_detectadas": [
+     "dLocal: US$ 1.094M de ingresos 2025 |   | Earnings 4Q25 (PDF oficial)"
+    ]
+   },
+   {
+    "pagina": 32,
+    "linea": "Google: data center en Canelones | CONFIRMADO | ambiente.gub.uy + prensa",
+    "fuentes_detectadas": [
+     "Google: data center en Canelones |   | ambiente.gub.uy"
+    ]
+   },
+   {
+    "pagina": 32,
+    "linea": "Deepfakes: ~4.000 anuncios ene-jul | CONFIRMADO | (Revelum, 2026)",
+    "fuentes_detectadas": [
+     "Deepfakes: ~4.000 anuncios ene-jul |   | (Revelum"
+    ]
+   },
+   {
+    "pagina": 32,
+    "linea": "UdelaR (FCS): 20% uso frecuente de | CONFIRMADO | FCS-UdelaR (UdelaR-FCS, 2026)",
+    "fuentes_detectadas": [
+     "UdelaR (FCS): 20% uso frecuente de |   | FCS-UdelaR (UdelaR-FCS"
+    ]
+   },
+   {
+    "pagina": 32,
+    "linea": "ASSE: red de telemedicina con 156 | CONFIRMADO | Presidencia (gub.uy)",
+    "fuentes_detectadas": [
+     "ASSE: red de telemedicina con 156 |   | Presidencia (gub.uy)"
+    ]
+   },
+   {
+    "pagina": 32,
+    "linea": "Tryolabs se asocia con Google Cloud | CONFIRMADO | Tryolabs Newsroom. La versión anterior decía",
+    "fuentes_detectadas": [
+     "Tryolabs se asocia con Google Cloud |   | Tryolabs Newsroom. La versión anterior decía"
+    ]
+   }
+  ]
+ },
+ "anexoB": {
+  "citas": 50,
+  "con_fuente_local": 46,
+  "sin_fuente_local": [
+   {
+    "pagina": 38,
+    "cita": "La complacencia del top-3",
+    "fuente_local": null
+   },
+   {
+    "pagina": 39,
+    "cita": "La adopción individual precede naturalmente a la empresarial",
+    "fuente_local": null
+   },
+   {
+    "pagina": 40,
+    "cita": "Fundar para vender a un jugador global es el camino natural",
+    "fuente_local": null
+   },
+   {
+    "pagina": 44,
+    "cita": "Alfabetizar en IA es enseñar a usarla",
+    "fuente_local": null
+   }
+  ]
+ }
+}
