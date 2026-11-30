@@ -4,14 +4,16 @@ Sitio de una sola página con la segunda edición del informe «Inteligencia Art
 (Solcre Technology Solutions) y el PDF descargable.
 
 - **Publicado en:** https://tarsterminal.duckdns.org/informe-ia-2026/
-- **Este repo es la fuente de verdad de la versión WEB.** El PDF se genera aparte con `build.py`
-  (no vive en este repo, ver «Pendientes»).
+- **Este repo es la fuente de verdad del sitio publicado**, web y PDF: el repo contiene el
+  `index.html` que se sirve (md5 verificado contra CASE) y el `informe-ia-uruguay-2026.pdf`
+  descargable, que es el archivo exacto que la página entrega.
 
 ## Estructura
 
 ```
 index.html                 la página publicada (autocontenida: CSS y JS embebidos)
 img/                       imágenes, posters y los 8 videos referenciados por la página
+informe-ia-uruguay-2026.pdf el PDF descargable (54 páginas, A4)
 tools/corregir-landing.py  aplica las correcciones del cliente sobre un index.html (idempotente)
 tools/verificar.sh         comprueba que lo servido sea idéntico a este repo + centinelas
 auditorias/                qué se auditó, qué se corrigió y qué quedó afuera
@@ -24,6 +26,7 @@ sin autenticación.
 
 ```bash
 scp -i /root/.ssh/tars_key index.html root@100.76.81.111:/root/caddy/data/informe-ia-2026/index.html
+scp -i /root/.ssh/tars_key informe-ia-uruguay-2026.pdf root@100.76.81.111:/root/caddy/data/informe-ia-2026/
 bash tools/verificar.sh
 ```
 
@@ -37,13 +40,24 @@ quedado texto viejo). Sin eso no se da por publicado.
   `auditorias/INFORME-DE-CORRECCION-2026-11-18.md` y en `tools/corregir-landing.py`.
 - **18-nov-2026 · segunda auditoría en curso** (datos, información, redacción). Sus hallazgos se
   agregan en `auditorias/ronda2/`.
+- **30-nov-2026 · PDF incorporado al repo y revisado a fondo.** El PDF que entrega la web
+  (54 páginas, generado el 23-nov-2026 con Chrome headless en la PC de trabajo) quedó versionado
+  con su md5. Se corrigieron los marcadores del PDF —27 de 48 entradas venían con las palabras
+  pegadas y los números de rótulo duplicados— y se completaron `Author`, `Subject` y `Keywords`;
+  las 54 páginas renderizan idénticas al original. La revisión de corrección completa —ortografía,
+  gramática, consistencia de cifras y cotejo PDF↔web— está en `auditorias/ronda2/REVISION-30NOV.md`,
+  con los defectos de texto que todavía no están corregidos en el PDF.
 
 ## Pendientes conocidos
 
-1. **El PDF publicado está desactualizado**: se genera con `build.py` en la PC de trabajo (Windows),
-   que hoy está apagada. Las correcciones de esta ronda están sólo en la web hasta que se regenere.
-2. **La copia fuente del escritorio** (`10-landing-2026/index.html`) sigue con el texto anterior:
+1. **Defectos de texto del PDF sin corregir** (lista cerrada en `auditorias/ronda2/REVISION-30NOV.md`).
+   Se corrigen en la fuente con la que se genera el PDF (PC de trabajo, Windows) y se regenera; no
+   se pueden arreglar desde el repo porque el PDF no se produce acá.
+2. **Tres datos no coinciden entre la web y el PDF**: `US$ 6.550M` en dos paneles de la web contra
+   «más de US$ 6.500M» del texto de ambas piezas; el puntaje «Colombia 56,8» que sólo publica el
+   gráfico de la web y no tiene fuente declarada; y «71 fuentes» en la web cuando la lista tiene 70.
+3. **La copia fuente del escritorio** (`10-landing-2026/index.html`) sigue con el texto anterior:
    al prenderse esa máquina hay que correr `tools/corregir-landing.py` sobre ella para no pisar la
    web con una versión vieja.
-3. Sin `canonical` ni `twitter:title/description` (hallazgos A4-14 y A4-15 de la ronda 1): cambios
+4. Sin `canonical` ni `twitter:title/description` (hallazgos A4-14 y A4-15 de la ronda 1): cambios
    de metadatos, no de contenido.
