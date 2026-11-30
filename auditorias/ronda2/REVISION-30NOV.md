@@ -150,7 +150,34 @@ Microsoft AI for Good Lab (la p. 20 dice US$ 400.000). No contradicen el PDF, pe
 
 ---
 
-## 7. Qué falta para dar el PDF por cerrado
+## 7. En qué pieza está cada defecto (para no corregir una y dejar la otra)
+
+El cuerpo de la web es copia del texto del PDF, así que **casi todos los defectos de redacción y de
+cifras están en las dos piezas**. Se verificó hallazgo por hallazgo contra el `index.html` publicado:
+
+| Defecto | PDF | Web |
+|---|:--:|:--:|
+| ILIA: «subió de 65,27 a 70,46» junto al 67,5 de 2026 (§3.1) | sí | sí |
+| Conclusión «avances reales … en infraestructura» (§3.1) | sí | sí |
+| «más de US$ 6.500M en centros de datos» que incluyen la planta solar (§3.2) | sí | sí |
+| US$ 43M del «ecosistema entero» por debajo de los 56M de IA | sí | sí |
+| «sin un criterio público sobre a cambio de qué» | sí | sí |
+| «se construyó» + «prácticamente terminadas» | sí | sí |
+| 62,3 · Zapia 7,5+7 · «tres señales» · «en siete meses» · 13/19 · «socio implementador» · «se le dan» · Tabla de Educación | sí | sí |
+| **«cuatro meses después del cierre de la tabla»** | **sí** | **no** (la web dice otra cosa en ese párrafo) |
+| **Lista de referencias desordenada** (`Solcre` entre ANII y BID) | **sí** | **no** (en la web el orden alfabético está bien) |
+| **Marcadores y metadatos del archivo** | **sí** | no aplica |
+| **US$ 6.550M** en dos paneles | no | **sí** |
+| **Colombia 56,8** sin fuente en el gráfico | no | **sí** |
+| **«71 fuentes»** cuando la lista tiene 70 | no | **sí** |
+
+Conclusión operativa: las dos piezas no salen hoy del mismo texto —comparten el 95%, pero hay
+párrafos tocados en una sola—. Corregir pieza por pieza multiplica el trabajo y deja diferencias
+nuevas; lo correcto es corregir la fuente de la que salen ambas y regenerar.
+
+---
+
+## 8. Qué falta para dar el PDF por cerrado
 
 Los defectos de §3, §4 y §5 están en el texto, y el PDF **no se genera desde este repo**: su fuente
 vive en la PC de trabajo (Windows) y se compone con Chrome headless. Para corregirlos hay que
