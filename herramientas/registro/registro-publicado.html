@@ -7,7 +7,7 @@
 <meta name="description" content="Cada corrección del informe, con qué decía, qué dice, por qué y con qué fuente. Más lo que se evaluó y se rechazó, y lo que quedó sin verificar.">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Registro de cambios · Inteligencia Artificial en Uruguay 2026">
-<meta property="og:description" content="102 correcciones con su fuente, 12 hallazgos rechazados con motivo y 7 datos que ningún equipo externo puede verificar.">
+<meta property="og:description" content="106 correcciones con su fuente, 12 hallazgos rechazados con motivo y 7 datos que ningún equipo externo puede verificar.">
 <meta property="og:url" content="https://tarsterminal.duckdns.org/informe-ia-2026/cambios/">
 <meta property="og:image" content="https://tarsterminal.duckdns.org/informe-ia-2026/cambios/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -80,20 +80,20 @@ footer a{color:var(--naranja)}
   <a class="volver" href="/informe-ia-2026/">← Volver al informe</a>
 
   <div class="cifras">
-    <div class="cif"><b>102</b><span>correcciones aplicadas</span></div>
-    <div class="cif"><b>41</b><span>de datos, con fuente</span></div>
+    <div class="cif"><b>106</b><span>correcciones aplicadas</span></div>
+    <div class="cif"><b>43</b><span>de datos, con fuente</span></div>
     <div class="cif"><b>12</b><span>rechazos con motivo</span></div>
     <div class="cif"><b>7</b><span>puntos sin verificar</span></div>
   </div>
 </header>
 
 <div class="filtros">
-  <button type="button" data-f="todo" aria-pressed="true">Todo (102)</button>
-  <button type="button" data-f="dato" aria-pressed="false">Datos (41)</button>
-  <button type="button" data-f="etiqueta" aria-pressed="false">Etiquetas (16)</button>
-  <button type="button" data-f="redaccion" aria-pressed="false">Redacción (42)</button>
+  <button type="button" data-f="todo" aria-pressed="true">Todo (106)</button>
+  <button type="button" data-f="dato" aria-pressed="false">Datos (43)</button>
+  <button type="button" data-f="etiqueta" aria-pressed="false">Etiquetas (17)</button>
+  <button type="button" data-f="redaccion" aria-pressed="false">Redacción (43)</button>
   <button type="button" data-f="interfaz" aria-pressed="false">Interfaz (3)</button>
-  <span class="cuenta" id="cuenta">102 de 102</span>
+  <span class="cuenta" id="cuenta">106 de 106</span>
 </div>
 
 <h2 class="sec-tit">Lo que se corrigió</h2>
@@ -1528,6 +1528,62 @@ footer a{color:var(--naranja)}
       </div>
       <p class="porque"><b>Por qué</b> Dos rótulos iguales en el mismo anexo confunden la navegación.</p>
       <p class="fuente"><b>Fuente</b> —</p>
+    </article>
+    <article class="c" data-tipo="dato">
+      <header>
+        <span class="tag t-dato">Dato</span>
+        <span class="sec">Anexo B.3</span>
+        <span class="org">panel de lectores</span>
+      </header>
+      <h3>La síntesis daba como uruguayo un dato global</h3>
+      <div class="diff">
+        <div class="lado antes"><span>Antes</span><p>«solo el 25% de las empresas trasladó más del 40% de sus pilotos a producción»</p></div>
+        <div class="lado ahora"><span>Ahora</span><p>«a nivel global, solo el 25% de las empresas trasladó más del 40% de sus pilotos a producción (Deloitte, sin dato equivalente para Uruguay)»</p></div>
+      </div>
+      <p class="porque"><b>Por qué</b> El cuerpo, en 2.1, sí aclara que es global; la síntesis de B.3 lo omitía y se leía como cifra uruguaya. Lo marcó el panel de cinco lectores.</p>
+      <p class="fuente"><b>Fuente</b> Deloitte, promedio global</p>
+    </article>
+    <article class="c" data-tipo="redaccion">
+      <header>
+        <span class="tag t-redaccion">Redacción</span>
+        <span class="sec">En pocas palabras</span>
+        <span class="org">panel de lectores</span>
+      </header>
+      <h3>Una afirmación que excede el dato</h3>
+      <div class="diff">
+        <div class="lado antes"><span>Antes</span><p>«Las empresas usan la IA para automatizar tareas y bajar costos; casi ninguna creó con ella una línea de negocio nueva»</p></div>
+        <div class="lado ahora"><span>Ahora</span><p>«…el 19% de los CEO uruguayos redujo costos con ella, mientras solo el 6% dice haber facturado algo gracias a la IA»</p></div>
+      </div>
+      <p class="porque"><b>Por qué</b> PwC mide ingresos y reducción de costos, no creación de líneas de negocio. La frase afirmaba más de lo que el dato sostiene.</p>
+      <p class="fuente"><b>Fuente</b> PwC Uruguay, encuesta anual de CEOs (enero de 2026)</p>
+    </article>
+    <article class="c" data-tipo="etiqueta">
+      <header>
+        <span class="tag t-etiqueta">Etiqueta</span>
+        <span class="sec">Anexo B</span>
+        <span class="org">panel de lectores</span>
+      </header>
+      <h3>Cinco citas decían TEXTUAL y eran inferencia</h3>
+      <div class="diff">
+        <div class="lado antes"><span>Antes</span><p>cinco bloques marcados TEXTUAL: la suma de la Tabla 2, el único actor local, la cuenta de 1,55×, la comparación de avance legislativo y la lectura de la Ley 18.331</p></div>
+        <div class="lado ahora"><span>Ahora</span><p>los cinco pasan a INFERIDO</p></div>
+      </div>
+      <p class="porque"><b>Por qué</b> TEXTUAL significa que la frase está copiada del documento citado. En estos cinco casos el contenido es una operación aritmética, una comparación o una interpretación del equipo. Los marcó el lector pro en la misma pasada.</p>
+      <p class="fuente"><b>Fuente</b> —</p>
+    </article>
+    <article class="c" data-tipo="dato">
+      <header>
+        <span class="tag t-dato">Dato</span>
+        <span class="sec">Anexo B.6</span>
+        <span class="org">panel de lectores</span>
+      </header>
+      <h3>Una afirmación con fecha de más que su fuente</h3>
+      <div class="diff">
+        <div class="lado antes"><span>Antes</span><p>«a noviembre de 2026 no existe un proyecto de ley marco de IA en la agenda legislativa»</p></div>
+        <div class="lado ahora"><span>Ahora</span><p>«y a noviembre de 2026 no había ingresado un proyecto de ley marco de IA»</p></div>
+      </div>
+      <p class="porque"><b>Por qué</b> La fuente que lo sostiene es de julio de 2026. La observación de noviembre es del equipo, no de la fuente.</p>
+      <p class="fuente"><b>Fuente</b> Gobierno (jul-2026)</p>
     </article>
 </div>
 
