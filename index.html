@@ -384,6 +384,7 @@ html.cargando .portada *,html.cargando .cabecera *{animation-play-state:paused!i
 .t-dato i{font-style:normal;font-family:var(--f-display);font-size:11px;font-weight:600;color:var(--tinta-3);padding-bottom:20px}
 .cap .tension .t-texto{columns:2 300px;column-gap:44px;column-fill:balance}
 .cap .tension .t-texto p{font-size:var(--fs);line-height:1.66;color:var(--tinta-2);margin:0 0 .8em}
+.cap .tension .t-texto p:last-child{margin-bottom:0}
 /* ícono de cada tensión: ocupa el espacio libre y se mueve solo mientras las tarjetas se desplazan */
 .tension{overflow:hidden}
 /* marca de agua: grande y en naranja claro, recortada entre el título y la línea de las cifras */
@@ -2191,10 +2192,13 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
     if (fijar) {
       const m = Math.max(...ts.map(c => c.offsetHeight)); ts.forEach(c => c.style.minHeight = m + 'px');
       ts.forEach(c => {
-        const t = $('.t-texto p', c), s = getComputedStyle(c);
+        const t = $('.t-texto', c), s = getComputedStyle(c);
         if (!t) return;
         t.style.height = (c.clientHeight - parseFloat(s.paddingTop) - parseFloat(s.paddingBottom)) + 'px';
         t.style.columnFill = 'auto';
+        // si con el alto fijo el texto pide una tercera columna, achica un poco la letra hasta que entre en dos
+        let fs = parseFloat(c.style.getPropertyValue('--fs')) || 15.5;
+        while (t.scrollWidth > t.clientWidth + 2 && fs > 12.5) { fs -= .25; c.style.setProperty('--fs', fs + 'px'); }
         // si la tarjeta es angosta y entra una sola columna, el texto se iría de costado: vuelve al reparto normal
         if (t.scrollWidth > t.clientWidth + 2) { t.style.height = ''; t.style.columnFill = ''; }
       });
