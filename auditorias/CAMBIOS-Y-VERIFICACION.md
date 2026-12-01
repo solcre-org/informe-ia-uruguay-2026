@@ -3,7 +3,42 @@
 Este documento acompaña la landing publicada. Para cada cambio: **qué decía, qué dice, por qué
 se cambió y con qué fuente**. Para cada afirmación del informe: **cuánta evidencia la sostiene**.
 
-Última actualización: 2026-12-01 · Landing: https://tarsterminal.duckdns.org/informe-ia-2026/
+**Registro navegable: https://tarsterminal.duckdns.org/informe-ia-2026/cambios/**
+Informe: https://tarsterminal.duckdns.org/informe-ia-2026/
+
+Última actualización: 2026-12-01 · ocho iteraciones del loop cerradas.
+
+---
+
+## 0. El loop de corrección (ocho iteraciones)
+
+| Iteración | Evaluadores | Hallazgos | Aplicados | Rechazados |
+|---|---|---|---|---|
+| 1 | pro, luna | 6 | 4 | 2 |
+| 2 | pro, luna | 8 | 5 | 3 |
+| 3 | + Claude Sonnet (Mac) | 6 | 2 | 4 |
+| 4 | los tres | 3 | 3 | 0 |
+| 5 | los tres | 8 | 4 | 4 |
+| 6 | los tres | 8 | 5 | 3 |
+| 7 | los tres | 10 | **13** | 0 |
+| 8 | los tres | 2 | 2 | 0 |
+
+Los **13 rechazos** quedan en `falsos-positivos.json` y se inyectan en el prompt de cada
+evaluador para que no los repita.
+
+**Lo que cada capa encontró y las otras no:**
+
+- **Claude** halló las diez filas del Anexo A que decían «Confirmado» con una sola fuente, las
+  dos citas rotas (Ceibal 2026 apuntando a otro estudio, Pasteur sin entrada) y las dos
+  contradicciones que introdujeron las correcciones de la iteración 7.
+- **Luna** detectó que la corrección del préstamo del BID había quedado en un solo lugar y los
+  otros cinco decían otra cosa.
+- **Pro** aportó las inconsistencias numéricas y de frecuencia, pero necesita la evaluación por
+  bloques: con 118 KB de texto devuelve vacío porque el razonamiento consume el presupuesto.
+- **Yo** rompí dos cosas: rechacé un hallazgo real (el 70/71) con una verificación defectuosa, y
+  el extractor de texto inventaba espacios antes de la puntuación que los evaluadores reportaban
+  como errores del informe.
+
 
 ---
 
