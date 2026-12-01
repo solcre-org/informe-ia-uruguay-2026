@@ -1,4 +1,4 @@
-import asyncio, json, re, subprocess, sys
+import asyncio, json, os, re, subprocess, sys
 from pathlib import Path
 from PIL import Image
 from playwright.async_api import async_playwright
@@ -71,8 +71,19 @@ def gen(*extra):
     print(r.stdout.strip())
 
 
+# Cada peso de Poppins declarado por su nombre instalado: en Linux, Chrome no distingue los pesos
+# de una familia local y dibuja 500, 600 y 800 con la Bold. En Windows resuelve a las mismas fuentes.
+PESOS = [(500, "normal", "Medium"), (600, "normal", "SemiBold"), (700, "normal", "Bold"),
+         (800, "normal", "ExtraBold"), (500, "italic", "Medium Italic")]
+FUENTES = "".join(
+    f"@font-face{{font-family:'Poppins';font-weight:{w};font-style:{st};"
+    f"src:local('Poppins {n}'),local('Poppins-{n.replace(' ', '')}')}}" for w, st, n in PESOS)
+
+
 async def pdf(pg, html, out, **kw):
-    await pg.goto((W / html).as_uri()); await pg.evaluate("document.fonts.ready")
+    await pg.goto((W / html).as_uri())
+    await pg.add_style_tag(content=FUENTES)
+    await pg.evaluate("document.fonts.ready")
     await pg.pdf(path=str(W / out), prefer_css_page_size=True, print_background=True, **kw)
 
 
@@ -83,7 +94,9 @@ def page_texts(path):
 
 async def main():
     async with async_playwright() as p:
-        b = await p.chromium.launch(executable_path="/usr/bin/google-chrome", args=["--no-sandbox"])
+        # detrás de un proxy (HTTPS_PROXY), Chrome lo necesita explícito para bajar Poppins y Open Sans de Google Fonts
+        proxy = {"server": os.environ["HTTPS_PROXY"]} if os.environ.get("HTTPS_PROXY") else None
+        b = await p.chromium.launch(executable_path="/usr/bin/google-chrome", args=["--no-sandbox"], proxy=proxy)
         pg = await b.new_page()
         await pdf(pg, "_portada.html", "_portada.pdf")
         # pasada 1: medir en qué página cae cada sección

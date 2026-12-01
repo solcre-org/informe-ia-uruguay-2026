@@ -13,7 +13,8 @@ Sitio de una sola página con la segunda edición del informe «Inteligencia Art
 ```
 index.html                 la página publicada (autocontenida: CSS y JS embebidos)
 img/                       imágenes, posters y los 8 videos referenciados por la página
-informe-ia-uruguay-2026.pdf el PDF descargable (54 páginas, A4)
+informe-ia-uruguay-2026.pdf el PDF descargable: versión artículo (49 páginas, A4), generada desde pdf-articulo/
+pdf-articulo/              el informe diagramado para PDF, editable, y el generador (ver su README)
 tools/corregir-landing.py  aplica las correcciones del cliente sobre un index.html (idempotente)
 tools/verificar.sh         comprueba que lo servido sea idéntico a este repo + centinelas
 auditorias/                qué se auditó, qué se corrigió y qué quedó afuera
@@ -47,6 +48,11 @@ quedado texto viejo). Sin eso no se da por publicado.
   las 54 páginas renderizan idénticas al original. La revisión de corrección completa —ortografía,
   gramática, consistencia de cifras y cotejo PDF↔web— está en `auditorias/ronda2/REVISION-30NOV.md`,
   con los defectos de texto que todavía no están corregidos en el PDF.
+- **1-dic-2026 · PDF reemplazado por la versión artículo.** `informe-ia-uruguay-2026.pdf` pasa a
+  ser la versión artículo (49 páginas, A4) generada con `pdf-articulo/generador/build_full.py` desde
+  el `index.html` actual: incluye las correcciones de redacción, gráficas y aclaración de fuentes de
+  ese día. Reemplaza al PDF de 54 páginas del 23-nov-2026. El punto 1 de pendientes se refería a
+  ese PDF viejo; el nuevo sale del mismo texto que la web.
 
 ## Pendientes conocidos
 
